@@ -1,23 +1,264 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mode Gelap (Default) */
+html.dark, :root {
+  /* Palet Warna Kyoto Editorial (Hitam obsidian + sentuhan aksen kalem) */
+  --bg: #050505;          /* background utama */
+  --surface: #0F0F0F;     /* card / section */
+  --border: #1F1F1F;      /* border tipis */
+  --text: #EDEDED;        /* teks utama */
+  --muted: #8A8A8A;       /* teks redup */
+  --btn-bg: #D4A373;      /* tombol utama: Warm Amber */
+  --btn-text: #050505;    /* teks tombol utama */
+  --hover: #FFFFFF;       /* hover link/tombol */
+
+  /* Warna Aksen Kalem Harmonis (Palet A) */
+  --accent-warm: #D4A373;  /* Warm Amber: tombol aksi, border aktif, skor */
+  --accent-clay: #C87D65;  /* Terracotta: badge level, tag materi */
+  --accent-sage: #52A36E;  /* Sage Grey: tag sekunder, info kecil, status */
+
+  /* Font Families */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Inter', 'Noto Sans JP', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-jp: 'Noto Sans JP', 'Inter', sans-serif;
+}
+
+/* Mode Terang Bersih & Normal (Tanpa Warna Aneh) */
+html:not(.dark) {
+  --bg: #FFFFFF;
+  --surface: #F8F8F8;
+  --border: #E5E5E5;
+  --text: #111111;
+  --muted: #666666;
+  --btn-bg: #221D18;
+  --btn-text: #FFFFFF;
+  --hover: #000000;
+
+  --accent-warm: #B07D4F;
+  --accent-clay: #A85A42;
+  --accent-sage: #5F7360;
+}
+
 body { 
-  font-family: 'Plus Jakarta Sans', sans-serif; 
+  font-family: var(--font-sans); 
+  background-color: var(--bg);
+  color: var(--text);
   transition: background-color 0.2s ease, color 0.2s ease; 
 }
-.mono-font { 
-  font-family: 'JetBrains Mono', monospace; 
+
+/* Judul (h1, h2, h3, nama): Instrument Serif, weight 400 */
+h1, h2, h3, #hero-nama, .heading-serif { 
+  font-family: var(--font-serif); 
+  font-weight: 400; 
 }
+
+/* Kutipan: Instrument Serif italic */
+blockquote, q, #hero-quote, .quote-serif { 
+  font-family: var(--font-serif); 
+  font-style: italic; 
+}
+
+/* Menu, label, tag, tombol kecil: JetBrains Mono */
+.tab-item, #bottom-navbar-mobile, .mono-font, kbd, code, .tag-item, .label-mono, button, #ambient-audio-widget, footer { 
+  font-family: var(--font-mono); 
+}
+
+/* Logo di header: font sans-serif tebal & tegas (Inter), ukuran lebih besar, bukan serif */
+.site-logo {
+  font-family: var(--font-sans) !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1 !important;
+  font-size: 2.15rem !important;
+}
+
+/* Proteksi background dark & light mode dengan iOS Liquid Glass ("air-air") */
+nav, .site-header {
+  background: rgba(10, 10, 10, 0.55) !important;
+  backdrop-filter: blur(26px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(190%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+}
+
+html:not(.dark) nav, html:not(.dark) .site-header {
+  background: rgba(255, 255, 255, 0.65) !important;
+  backdrop-filter: blur(26px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(190%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.75) !important;
+  box-shadow: 0 8px 32px rgba(140, 100, 60, 0.06), inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Semua Kartu: iOS Liquid Glass Transparan Berair (Dark & Light) */
+.site-card, #quote-card, #modal-anon > div {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.025) 100%) !important;
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.45), inset 0 1px 1px 0 rgba(255, 255, 255, 0.2), inset 0 -1px 1px 0 rgba(255, 255, 255, 0.04) !important;
+  color: var(--text) !important;
+}
+
+html:not(.dark) .site-card,
+html:not(.dark) #quote-card,
+html:not(.dark) #modal-anon > div {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.45) 100%) !important;
+  backdrop-filter: blur(24px) saturate(185%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(185%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  box-shadow: 0 12px 32px -10px rgba(140, 100, 60, 0.1), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 1px 0 rgba(0, 0, 0, 0.03) !important;
+  color: #111111 !important;
+}
+
+/* Tombol & Pill Navigasi iOS Liquid Glass */
+nav button,
+nav .hidden.md\:flex,
+.liquid-glass-pill,
+#blog-kategori-bar button,
+#blog-search,
+#blog-load-more-box button {
+  background: rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(18px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(180%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.18), 0 4px 14px rgba(0, 0, 0, 0.2) !important;
+}
+html:not(.dark) nav button,
+html:not(.dark) nav .hidden.md\:flex,
+html:not(.dark) .liquid-glass-pill,
+html:not(.dark) #blog-kategori-bar button,
+html:not(.dark) #blog-search,
+html:not(.dark) #blog-load-more-box button {
+  background: rgba(255, 255, 255, 0.65) !important;
+  border: 1px solid rgba(255, 255, 255, 0.88) !important;
+  box-shadow: inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95), 0 4px 14px rgba(140, 100, 60, 0.07) !important;
+}
+
+/* Efek Kilau Air Halus untuk Tombol Aksi & Modul */
+.btn-primary,
+#eksplor .site-card a {
+  box-shadow: inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.45), 0 6px 18px rgba(0, 0, 0, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+}
+
+#blog-kategori-bar button.bg-\[\#D4A373\] {
+  background: rgba(212, 163, 115, 0.88) !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  color: #050505 !important;
+}
+
+#ambient-audio-widget > div {
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(22px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(190%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.25) !important;
+  color: var(--text) !important;
+}
+
+html:not(.dark) #ambient-audio-widget > div {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 10px 28px rgba(140, 100, 60, 0.12), inset 0 1.5px 1px rgba(255, 255, 255, 0.95) !important;
+  color: #111111 !important;
+}
+
+#bottom-navbar-mobile {
+  position: fixed !important;
+  bottom: 1rem !important;
+  left: 1rem !important;
+  right: 1rem !important;
+  z-index: 40 !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, visibility 0.25s ease;
+}
+
+#bottom-navbar-mobile.navbar-keyboard-hidden {
+  transform: translateY(140px) !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+#bottom-navbar-mobile > div {
+  background: rgba(20, 20, 20, 0.72) !important;
+  backdrop-filter: blur(26px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(190%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.22) !important;
+}
+
+html:not(.dark) #bottom-navbar-mobile > div {
+  background: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(26px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(190%) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.16), 0 4px 12px rgba(0, 0, 0, 0.06), inset 0 1.5px 1px rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Penyesuaian Elegan Mode Terang */
+html:not(.dark) .text-\[\#F5E6D3\] {
+  color: #1A1A1A !important;
+}
+html:not(.dark) .text-white {
+  color: #111111 !important;
+}
+html:not(.dark) .site-logo {
+  color: #111111 !important;
+}
+html:not(.dark) .bg-\[\#0F0F0F\] {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+}
+html:not(.dark) .bg-\[\#050505\] {
+  background-color: #FAF7F2 !important;
+}
+html:not(.dark) .border-\[\#1F1F1F\] {
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+html:not(.dark) .mobile-nav-link.text-\[\#D4A373\] {
+  color: #8C4E1A !important;
+}
+
+/* Teks Jepang (modul JLPT): Noto Sans JP sebagai fallback */
+[lang="ja"], .jp-font, ruby, rt { 
+  font-family: var(--font-jp); 
+}
+
 .mushaf-font { 
   font-family: 'Scheherazade New', serif; 
   word-spacing: 0.35rem; 
 }
-.bg-dots-dark { 
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px); 
-  background-size: 26px 26px; 
-}
-.bg-dots-light { 
-  background-image: radial-gradient(rgba(14, 165, 233, 0.1) 1px, transparent 1px); 
-  background-size: 26px 26px; 
+
+/* Hover link/tombol: ubah ke putih penuh (#FFFFFF), tanpa warna lain */
+a:hover:not(.btn-primary), button:hover:not(.btn-primary) {
+  color: var(--hover);
 }
 
+a:hover:not(.btn-primary) svg, button:hover:not(.btn-primary) svg {
+  color: var(--hover);
+  stroke: currentColor;
+}
+
+.btn-primary {
+  background-color: var(--btn-bg) !important;
+  color: var(--btn-text) !important;
+}
+
+.btn-primary:hover {
+  background-color: #FFFFFF !important;
+  color: var(--btn-text) !important;
+  opacity: 0.92;
+}
+
+/* Clean Background (Tanpa Pola Batik Ramai) */
+.bg-dots-dark,
+.bg-dots-light { 
+  background-image: none !important;
+}
+
+/* Animasi */
 @keyframes slowFloat { 
   0%, 100% { transform: translate3d(0, 0, 0); } 
   50% { transform: translate3d(0, -9px, 0); } 
@@ -27,14 +268,9 @@ body {
   will-change: transform; 
 }
 
-@keyframes movingGlowFast { 
-  0%, 100% { transform: translate3d(0,0,0) scale(1); opacity: 0.5; } 
-  33% { transform: translate3d(18px,-16px,0) scale(1.12); opacity: 0.8; } 
-  66% { transform: translate3d(-16px,14px,0) scale(0.92); opacity: 0.6; } 
-}
+/* Tanpa gradasi, glow, bayangan berwarna, atau efek neon */
 .animate-moving-glow { 
-  animation: movingGlowFast 6s ease-in-out infinite; 
-  will-change: transform, opacity; 
+  display: none !important; 
 }
 
 @keyframes tabSpringEnter { 
@@ -46,11 +282,16 @@ body {
 }
 
 .smooth-zoom-card { 
-  transition: transform 0.25s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.25s cubic-bezier(0.25, 1, 0.5, 1); 
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease; 
 }
 .smooth-zoom-card:hover { 
-  transform: translate3d(0, -5px, 0) scale(1.008); 
-  box-shadow: 0 16px 30px -10px rgba(14, 165, 233, 0.16); 
+  transform: translate3d(0, -4px, 0) scale(1.006); 
+  border-color: rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.5), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.3) !important; 
+}
+html:not(.dark) .smooth-zoom-card:hover {
+  border-color: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 16px 36px -10px rgba(140, 100, 60, 0.14), inset 0 2px 1px 0 rgba(255, 255, 255, 1) !important;
 }
 
 #nav-indicator { 
@@ -78,7 +319,6 @@ body {
   gap: 3.5rem; 
 }
 
-
 .eka-avatar-box {
   position: relative;
   width: 340px;
@@ -88,7 +328,7 @@ body {
   justify-content: center;
   cursor: crosshair;
   user-select: none;
-  filter: drop-shadow(0 20px 30px rgba(56, 189, 248, 0.18));
+  filter: none;
 }
 
 .eka-avatar-wrapper { 
@@ -112,7 +352,6 @@ body {
   z-index: 1;
 }
 
-
 .eka-img-spidey {
   position: absolute;
   top: 0;
@@ -133,3 +372,601 @@ body {
   .eka-avatar-wrapper { width: 280px; height: 375px; } 
   .eka-img-spidey { height: 112%; transform: translateY(-29px); }
 }
+
+/* Enforce monochrome tab navigation */
+.tab-item {
+  color: var(--muted) !important;
+  transition: color 0.15s ease;
+}
+.tab-item:hover,
+.tab-item.active,
+.tab-item.text-white,
+[aria-current="page"] {
+  color: var(--accent-warm) !important;
+}
+
+/* ==========================================================================
+   NETRALISASI TOTAL NUANSA BIRU SLATE DI SELURUH WEBSITE
+   ========================================================================== */
+html.dark [class*="bg-slate-9"],
+html.dark [class*="bg-slate-8"],
+html.dark [class*="dark:bg-slate-9"],
+html.dark [class*="dark:bg-slate-8"],
+html.dark [class*="bg-cardDark"],
+html.dark [class*="dark:bg-cardDark"] {
+  background-color: var(--surface) !important;
+}
+
+html.dark [class*="border-slate-8"],
+html.dark [class*="border-slate-7"],
+html.dark [class*="dark:border-slate-8"],
+html.dark [class*="dark:border-slate-7"],
+html.dark [class*="border-borderDark"],
+html.dark [class*="dark:border-borderDark"] {
+  border-color: var(--border) !important;
+}
+
+/* ==========================================================================
+   MODE TERANG: NORMAL, BERSIH, MONOKROM & SESUAI (TANPA WARNA ANEH)
+   ========================================================================== */
+html:not(.dark) body {
+  background-color: #FFFFFF !important;
+  color: #111111 !important;
+}
+
+html:not(.dark) nav,
+html:not(.dark) .site-header {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(26px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(190%) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+
+html:not(.dark) .site-logo {
+  color: #111111 !important;
+}
+html:not(.dark) .site-logo span {
+  color: #666666 !important;
+}
+
+html:not(.dark) body {
+  background-color: #FAFAFA !important;
+  color: #111111 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+html:not(.dark) .smooth-zoom-card,
+html:not(.dark) #eksplor-detail-display,
+html:not(.dark) [class*="bg-[#0F0F0F]"]:not(body),
+html:not(.dark) [class*="bg-cardDark"]:not(body) {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.95) !important;
+  color: #111111 !important;
+}
+
+html:not(.dark) [class*="bg-[#1F1F1F]"],
+html:not(.dark) [class*="bg-[#181818]"],
+html:not(.dark) [class*="bg-[#14120E]"],
+html:not(.dark) [class*="bg-[#12100E]"],
+html:not(.dark) [class*="bg-[#1A1A1A]"],
+html:not(.dark) [class*="bg-[#1A1612]"],
+html:not(.dark) [class*="bg-[#151310]"],
+html:not(.dark) [class*="bg-[#15110E]"],
+html:not(.dark) [class*="bg-[#151515]"],
+html:not(.dark) [class*="bg-[#222222]"],
+html:not(.dark) [class*="bg-[#25201A]"],
+html:not(.dark) [class*="bg-[#26221A]"],
+html:not(.dark) [class*="bg-[#262626]"],
+html:not(.dark) [class*="bg-[#0E1210]"] {
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(16px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+  color: #111111 !important;
+  border-color: rgba(0, 0, 0, 0.1) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+html:not(.dark) [class*="border-[#2A2A2A]"],
+html:not(.dark) [class*="border-[#1F1F1F]"] {
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+html:not(.dark) [class*="text-white"],
+html:not(.dark) [class*="text-[#EDEDED]"] {
+  color: #111111 !important;
+}
+
+html:not(.dark) [class*="text-[#8A8A8A]"],
+html:not(.dark) [class*="text-slate-400"],
+html:not(.dark) [class*="text-slate-500"] {
+  color: #555555 !important;
+}
+
+html:not(.dark) .btn-primary {
+  background-color: #111111 !important;
+  color: #FFFFFF !important;
+}
+
+html:not(.dark) .btn-primary:hover {
+  background-color: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+html:not(.dark) textarea,
+html:not(.dark) input {
+  background-color: #FFFFFF !important;
+  border-color: #E5E5E5 !important;
+  color: #111111 !important;
+}
+
+
+
+/* ==========================================================================
+   KOMPONEN KUIS, PILIHAN JAWABAN & BADGE AKSEN (PALET A)
+   ========================================================================== */
+.opsi-jawaban {
+  background-color: #0F0F0F !important;
+  border: 1px solid #1F1F1F !important;
+  color: #EDEDED !important;
+}
+.opsi-jawaban:hover {
+  background-color: #151310 !important;
+  border-color: var(--accent-warm) !important;
+  color: #FFFFFF !important;
+}
+.opsi-badge {
+  background-color: #1F1F1F !important;
+  color: var(--accent-warm) !important;
+}
+.opsi-jawaban:hover .opsi-badge {
+  background-color: var(--accent-warm) !important;
+  color: #050505 !important;
+}
+
+.btn-speaker, [title*="Dengarkan"] {
+  background-color: #1F1F1F !important;
+  border: 1px solid #1F1F1F !important;
+  color: #EDEDED !important;
+}
+.btn-speaker:hover, [title*="Dengarkan"]:hover {
+  background-color: var(--accent-warm) !important;
+  border-color: var(--accent-warm) !important;
+  color: #050505 !important;
+}
+
+/* Badge Aksen Khusus */
+.badge-warm {
+  background-color: #8A5E35 !important;
+  color: #FCEEE2 !important;
+}
+.badge-clay {
+  background-color: #7A3F2F !important;
+  color: #FCEEEA !important;
+}
+.badge-sage {
+  background-color: #2A5E3A !important;
+  color: #E5F5EA !important;
+}
+
+/* Light mode support for quiz options */
+html:not(.dark) .opsi-jawaban {
+  background-color: #F8F8F8 !important;
+  border: 1px solid #E5E5E5 !important;
+  color: #111111 !important;
+}
+html:not(.dark) .opsi-jawaban:hover {
+  background-color: #F3ECE4 !important;
+  border-color: var(--accent-warm) !important;
+  color: #000000 !important;
+}
+html:not(.dark) .opsi-badge {
+  background-color: #EAEAEA !important;
+  color: #111111 !important;
+}
+html:not(.dark) .btn-speaker, html:not(.dark) [title*="Dengarkan"] {
+  background-color: #F0F0F0 !important;
+  border: 1px solid #E5E5E5 !important;
+  color: #111111 !important;
+}
+
+
+/* ==========================================================================
+   TIPOGRAFI & WARNA JEPANG (FURIGANA, KANJI & KOTOBA) - PALET A
+   ========================================================================== */
+ruby {
+  ruby-position: over;
+}
+ruby rt {
+  color: var(--accent-warm) !important; /* Furigana beraksen Warm Amber */
+  font-family: var(--font-jp), var(--font-sans) !important;
+  font-weight: 500 !important;
+  font-size: 0.65em !important;
+  letter-spacing: 0.02em !important;
+}
+
+/* Penanda Serial Number (#1, #2...) beraksen Amber */
+.badge-serial, span:is([class*="text-slate-500"]):is(:contains("#")) {
+  color: var(--accent-warm) !important;
+  opacity: 0.85;
+}
+
+/* Badge Minggu / Somatome / Level di kartu belajar */
+.badge-minggu {
+  background-color: rgba(212, 163, 115, 0.15) !important;
+  border: 1px solid rgba(212, 163, 115, 0.35) !important;
+  color: var(--accent-warm) !important;
+}
+
+/* Box Makna Pola / Arti Materi */
+.box-makna {
+  background-color: #12100E !important;
+  border: 1px solid rgba(212, 163, 115, 0.25) !important;
+}
+html:not(.dark) .box-makna {
+  background-color: #FAF5F0 !important;
+  border: 1px solid rgba(176, 125, 79, 0.25) !important;
+}
+.box-makna .label-makna {
+  color: var(--accent-clay) !important;
+}
+
+/* Box Contoh Kalimat */
+.box-contoh {
+  background-color: #0E1210 !important;
+  border: 1px solid rgba(82, 163, 110, 0.25) !important;
+}
+html:not(.dark) .box-contoh {
+  background-color: #F2F8F4 !important;
+  border: 1px solid rgba(82, 163, 110, 0.25) !important;
+}
+.box-contoh .label-contoh {
+  color: #52A36E !important;
+}
+
+/* Tombol Tandai Hafal aktif */
+.btn-hafal-aktif {
+  background-color: var(--accent-warm) !important;
+  color: #050505 !important;
+}
+
+#nav-indicator {
+  background-color: var(--accent-warm) !important;
+  opacity: 0.9;
+}
+.active-tab-glow {
+  color: var(--accent-warm) !important;
+}
+
+/* ==========================================================================
+   MINIMALIST ORGANIC PEBBLE-WAVE BATIK (KHUSUS SEBAGIAN SEKSI, SPASI LUAS)
+   ========================================================================== */
+.pattern-organic-calm {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280"%3E%3Cpath d="M0 55 C120 20, 240 90, 360 55 C420 38, 450 48, 480 55 M0 190 C130 155, 250 225, 370 190 C425 174, 455 182, 480 190 M65 82 C60 48, 95 28, 132 34 C168 40, 178 72, 168 102 C158 130, 118 136, 86 122 C66 112, 68 98, 65 82 Z M290 212 C286 180, 320 162, 358 168 C394 174, 405 205, 392 232 C380 256, 338 262, 308 248 C292 240, 293 226, 290 212 Z" fill="none" stroke="rgba(200,210,225,0.065)" stroke-width="1.2" stroke-linecap="round"/%3E%3C/svg%3E');
+  background-size: 480px 280px;
+}
+html:not(.dark) .pattern-organic-calm {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280"%3E%3Cpath d="M0 55 C120 20, 240 90, 360 55 C420 38, 450 48, 480 55 M0 190 C130 155, 250 225, 370 190 C425 174, 455 182, 480 190 M65 82 C60 48, 95 28, 132 34 C168 40, 178 72, 168 102 C158 130, 118 136, 86 122 C66 112, 68 98, 65 82 Z M290 212 C286 180, 320 162, 358 168 C394 174, 405 205, 392 232 C380 256, 338 262, 308 248 C292 240, 293 226, 290 212 Z" fill="none" stroke="rgba(140,100,60,0.08)" stroke-width="1.2" stroke-linecap="round"/%3E%3C/svg%3E');
+  background-size: 480px 280px;
+}
+
+/* Staggered Scroll Reveal Smooth */
+.scroll-item-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.scroll-item-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline Vertical Line */
+.timeline-vertical-stem {
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 21px;
+  width: 2px;
+  background: linear-gradient(180deg, rgba(212, 163, 115, 0.45) 0%, rgba(212, 163, 115, 0.08) 100%);
+  border-radius: 9999px;
+}
+html:not(.dark) .timeline-vertical-stem {
+  background: linear-gradient(180deg, rgba(140, 78, 26, 0.35) 0%, rgba(140, 78, 26, 0.08) 100%);
+}
+
+/* ==========================================================================
+   TIMELINE STEP LIQUID GLASS HIGHLIGHT (SOFT IOS WATER, TANPA NEON)
+   ========================================================================== */
+.timeline-step-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.timeline-step-card.step-active {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.05) 100%) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.5), inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.3) !important;
+  transform: translateY(-3px);
+}
+html:not(.dark) .timeline-step-card.step-active {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.8) 100%) !important;
+  border-color: rgba(255, 255, 255, 1) !important;
+  box-shadow: 0 14px 32px -10px rgba(0, 0, 0, 0.08), inset 0 2px 1px 0 rgba(255, 255, 255, 1) !important;
+}
+
+.timeline-step-num {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.timeline-step-num.step-active {
+  background-color: #D4A373 !important;
+  color: #050505 !important;
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+  transform: scale(1.12);
+}
+html:not(.dark) .timeline-step-num.step-active {
+  background-color: #8C4E1A !important;
+  color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* ==========================================================================
+   FAN-OUT 3D FOLDER KEAHLIAN (LEBAR PROPORSIONAL + FROSTED MATTE BUREM)
+   ========================================================================== */
+.fan-folder-box {
+  position: relative;
+  width: 268px;
+  height: 215px;
+  cursor: pointer;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+  margin-top: 24px;
+  perspective: 900px;
+}
+.fan-folder-box:hover {
+  transform: translateY(-3px);
+}
+
+.fan-folder-tab {
+  position: absolute;
+  top: -14px;
+  left: 0;
+  width: 98px;
+  height: 24px;
+  border-radius: 12px 12px 0 0;
+  background: rgba(34, 34, 34, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  z-index: 1;
+}
+html:not(.dark) .fan-folder-tab {
+  background: rgba(235, 232, 228, 0.9);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-left: 1px solid rgba(0, 0, 0, 0.06);
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.fan-folder-back {
+  position: absolute;
+  inset: 0;
+  border-radius: 0 22px 22px 22px;
+  background: linear-gradient(160deg, rgba(32, 32, 34, 0.9) 0%, rgba(18, 18, 20, 0.95) 100%);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.14);
+  z-index: 2;
+}
+html:not(.dark) .fan-folder-back {
+  background: linear-gradient(160deg, rgba(242, 239, 235, 0.95) 0%, rgba(226, 222, 217, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.1), inset 0 1.5px 1px rgba(255, 255, 255, 0.95);
+}
+
+/* Kartu Logo Keahlian Proporsional Hampir Selebar Folder (216px di dalam 268px) */
+.fan-paper {
+  position: absolute;
+  width: 216px;
+  height: 152px;
+  left: 50%;
+  top: 14px;
+  margin-left: -108px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.98);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, box-shadow 0.4s ease;
+  transform: translate(var(--tx-rest, 0px), var(--ty-rest, 4px)) rotate(var(--rot-rest, 0deg)) scale(0.95);
+  z-index: var(--z-rest, 3);
+}
+
+/* Hover: Peek / Mekar Halus */
+.fan-folder-box:hover .fan-paper {
+  transform: translate(var(--tx-hover, 0px), var(--ty-hover, -32px)) rotate(var(--rot-hover, 0deg)) scale(0.97);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3);
+}
+
+/* Diklik (is-fanned): Semua Kartu Mekar Lebar Menampilkan Logo */
+.fan-folder-box.is-fanned .fan-paper {
+  transform: translate(var(--tx-open, 0px), var(--ty-open, -68px)) rotate(var(--rot-open, 0deg)) scale(0.92);
+  z-index: var(--z-open, 12);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.36);
+}
+
+.fan-folder-box.is-fanned .fan-paper:hover {
+  transform: translate(var(--tx-open, 0px), calc(var(--ty-open, -68px) - 12px)) rotate(var(--rot-open, 0deg)) scale(1.0);
+  z-index: 30 !important;
+}
+
+@media (max-width: 639px) {
+  .fan-folder-box.is-fanned .fan-paper {
+    transform: translate(calc(var(--tx-open, 0px) * 0.55), var(--ty-open, -62px)) rotate(var(--rot-open, 0deg)) scale(0.82);
+  }
+}
+
+/* Sampul Depan Frosted Matte Glass (Ada Buremnya + Efek Buka 3D ke Depan) */
+.fan-folder-front {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 132px;
+  border-radius: 16px 16px 22px 22px;
+  background: linear-gradient(180deg, rgba(28, 28, 30, 0.72) 0%, rgba(16, 16, 18, 0.86) 100%);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.28);
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.35), inset 0 1.5px 1px rgba(255, 255, 255, 0.22);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+  transform-origin: bottom center;
+  transform: perspective(800px) rotateX(0deg);
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease, border-color 0.3s ease, box-shadow 0.4s ease;
+}
+.fan-folder-box:hover .fan-folder-front {
+  transform: perspective(800px) rotateX(-18deg);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4), inset 0 1.5px 1px rgba(255, 255, 255, 0.28);
+}
+.fan-folder-box.is-fanned .fan-folder-front {
+  transform: perspective(800px) rotateX(-30deg) translateY(4px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.48), inset 0 1.5px 1px rgba(255, 255, 255, 0.32);
+}
+html:not(.dark) .fan-folder-front {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.74) 0%, rgba(246, 245, 242, 0.88) 100%);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.96);
+  border-left: 1px solid rgba(255, 255, 255, 0.8);
+  border-right: 1px solid rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.06), inset 0 2px 1px rgba(255, 255, 255, 1);
+}
+html:not(.dark) .fan-folder-box:hover .fan-folder-front {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.09), inset 0 2px 1px rgba(255, 255, 255, 1);
+}
+html:not(.dark) .fan-folder-box.is-fanned .fan-folder-front {
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12), inset 0 2px 1px rgba(255, 255, 255, 1);
+}
+
+/* ==========================================================================
+   CLEAN NEUTRAL BANDS & ARTISTIC HORIZON DIVIDERS (ALA FOTO 5 BLOGSPOT)
+   ========================================================================== */
+:root {
+  --band-beranda: #FAFAFA;
+  --band-tentang: #FFFFFF;
+  --band-keahlian: #FAFAFA;
+  --band-catatan: #FFFFFF;
+  --band-eksplor: #FAFAFA;
+}
+html.dark {
+  --band-beranda: #050505;
+  --band-tentang: #080808;
+  --band-keahlian: #050505;
+  --band-catatan: #080808;
+  --band-eksplor: #050505;
+}
+
+.band-beranda { background-color: var(--band-beranda); }
+.band-tentang { background-color: var(--band-tentang); }
+.band-keahlian { background-color: var(--band-keahlian); }
+.band-catatan { background-color: var(--band-catatan); }
+.band-eksplor { background-color: var(--band-eksplor); }
+
+.fullbleed-wave-wrap {
+  width: 100%;
+  overflow: visible;
+  line-height: 0;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+.fullbleed-wave-wrap svg {
+  display: block;
+  width: 100%;
+  height: 76px;
+}
+@media (min-width: 768px) {
+  .fullbleed-wave-wrap svg {
+    height: 112px;
+  }
+}
+
+/* ==========================================================================
+   KINETIC EDITORIAL MARQUEE STRIP (TRANSISI BERANDA -> TENTANG)
+   ========================================================================== */
+.kyoto-marquee-bar {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 13px 0;
+  position: relative;
+  z-index: 5;
+}
+html:not(.dark) .kyoto-marquee-bar {
+  background: rgba(255, 255, 255, 0.72);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(140, 100, 60, 0.1);
+}
+
+.kyoto-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: kyotoMarqueeScroll 34s linear infinite;
+}
+.kyoto-marquee-bar:hover .kyoto-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes kyotoMarqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ==========================================================================
+   ACTIVE SCROLL PILL NAVIGASI (LIQUID GLASS TANPA NEON GLOW)
+   ========================================================================== */
+.active-nav-pill-glow {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #D4A373 !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.28), 0 4px 12px rgba(0, 0, 0, 0.18) !important;
+}
+html:not(.dark) .active-nav-pill-glow {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: #8C4E1A !important;
+  border: 1px solid rgba(255, 255, 255, 1) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 1), 0 4px 12px rgba(140, 100, 60, 0.08) !important;
+}
+
+/* ==========================================================================
+   AMBIENT CHILL FLOATING AUDIO WIDGET (AUTO-HIDE ON SCROLL DOWN)
+   ========================================================================== */
+#ambient-audio-widget {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease, visibility 0.4s ease;
+  will-change: transform, opacity;
+}
+#ambient-audio-widget.audio-hidden {
+  transform: translateY(96px) scale(0.92) !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden;
+}
+
+

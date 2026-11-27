@@ -21,9 +21,9 @@ window.sesiGoiAktifN5 = {
 };
 
 const SVG_ICONS_N5 = {
-  kanji: `<svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg>`,
-  book: `<svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>`,
-  vocab: `<svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>`,
+  kanji: `<svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg>`,
+  book: `<svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>`,
+  vocab: `<svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>`,
   chat: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>`,
   flashcard: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>`,
   check: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>`,
@@ -42,8 +42,8 @@ function aturVisibilitasNavigasiMobileN5(sembunyikan) {
 window.renderFuriganaHtmlN5 = function(text) {
   if (!text) return "";
   let parsed = String(text);
-  parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\[([^\x00-\x7F]+?)\]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-sky-400 font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
-  parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\(([^\x00-\x7F]+?)\)/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-sky-400 font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
+  parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\[([^\x00-\x7F]+?)\]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-[#D4A373] font-medium font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
+  parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\(([^\x00-\x7F]+?)\)/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-[#D4A373] font-medium font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
   return parsed;
 };
 
@@ -65,11 +65,11 @@ window.bukaModulN5 = function() {
   display.classList.remove("hidden");
   display.innerHTML = `
     <div class="w-full max-w-md lg:max-w-4xl mx-auto px-1 pb-16 transition-all">
-      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-6">
-        <a href="/eksplor/" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+      <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-6">
+        <a href="/eksplor/" class="px-3.5 py-1.5 rounded-xl bg-[#181818] border border-[#2A2A2A] hover:bg-[#8A5E35] hover:border-[#A67545] hover:text-[#FCEEE2] text-[#EDEDED] font-mono font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
           <span>←</span> <span>Kembali ke Eksplor</span>
         </a>
-        <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold tracking-wide">JLPT N5</span>
+        <span class="px-3 py-1 rounded-full bg-[#5EB8C0] text-[#050505] text-xs font-mono font-black tracking-wide">JLPT N5</span>
       </div>
 
       <div class="text-center space-y-2 mb-8">
@@ -82,57 +82,57 @@ window.bukaModulN5 = function() {
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1">
-        <div onclick="window.ambilDataSheetN5('N5_Kanji', 'Kanji N5')" class="p-5 lg:p-6 rounded-3xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800/90 hover:border-sky-500 cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
+        <div onclick="window.ambilDataSheetN5('N5_Kanji', 'Kanji N5')" class="p-5 lg:p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
           <div>
-            <div class="w-11 h-11 rounded-2xl bg-sky-500/10 flex items-center justify-center mb-3 group-hover:bg-sky-500/20 transition">
+            <div class="w-11 h-11 rounded-2xl bg-[#D4A373] text-[#050505] flex items-center justify-center mb-3 shadow-md font-black">
               ${SVG_ICONS_N5.kanji}
             </div>
-            <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Kanji N5</h4>
+            <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#D4A373] transition">Kanji N5</h4>
             <p class="text-xs text-slate-400 mt-1 leading-relaxed">Kosakata Kanji tingkat pemula (angka, waktu, arah, alam, aktivitas).</p>
           </div>
-          <span class="mt-4 text-xs text-sky-400 font-bold inline-flex items-center gap-1">Buka Kanji →</span>
+          <span class="mt-4 text-xs text-white font-bold inline-flex items-center gap-1"><span class="text-[#D4A373] font-medium group-hover:translate-x-0.5 inline-block transition">Buka Kanji →</span></span>
         </div>
 
-        <div onclick="window.bukaPilihanBabBunpouN5()" class="p-5 lg:p-6 rounded-3xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800/90 hover:border-sky-500 cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
+        <div onclick="window.bukaPilihanBabBunpouN5()" class="p-5 lg:p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
           <div>
-            <div class="w-11 h-11 rounded-2xl bg-sky-500/10 flex items-center justify-center mb-3 group-hover:bg-sky-500/20 transition">
+            <div class="w-11 h-11 rounded-2xl bg-[#C87D65] text-[#FFFFFF] flex items-center justify-center mb-3 shadow-md font-black">
               ${SVG_ICONS_N5.book}
             </div>
-            <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Tata Bahasa (Bunpou)</h4>
+            <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#C87D65] transition">Tata Bahasa (Bunpou)</h4>
             <p class="text-xs text-slate-400 mt-1 leading-relaxed">
               Pola kalimat Minna no Nihongo 1<br>
               <span class="whitespace-nowrap font-medium text-slate-400">Bab 1 sampai Bab 25.</span>
             </p>
           </div>
-          <span class="mt-4 text-xs text-sky-400 font-bold inline-flex items-center gap-1">Buka Bunpou →</span>
+          <span class="mt-4 text-xs text-white font-bold inline-flex items-center gap-1"><span class="text-[#C87D65] font-medium group-hover:translate-x-0.5 inline-block transition">Buka Bunpou →</span></span>
         </div>
 
-        <div onclick="window.bukaPilihanBabKotobaN5()" class="p-5 lg:p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800/90 hover:border-sky-500 cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
+        <div onclick="window.bukaPilihanBabKotobaN5()" class="p-5 lg:p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
           <div>
-            <div class="w-11 h-11 rounded-2xl bg-sky-500/10 flex items-center justify-center mb-3 group-hover:bg-sky-500/20 transition">
+            <div class="w-11 h-11 rounded-2xl bg-[#52A36E] text-[#050505] flex items-center justify-center mb-3 shadow-md font-black">
               ${SVG_ICONS_N5.vocab}
             </div>
-            <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Kosakata (Kotoba)</h4>
+            <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#52A36E] transition">Kosakata (Kotoba)</h4>
             <p class="text-xs text-slate-400 mt-1 leading-relaxed">
               Kosakata Minna no Nihongo 1<br>
               <span class="whitespace-nowrap font-medium text-slate-400">Bab 1 sampai Bab 25.</span>
             </p>
           </div>
-          <span class="mt-4 text-xs text-sky-400 font-bold inline-flex items-center gap-1">Pilih Bab →</span>
+          <span class="mt-4 text-xs text-white font-bold inline-flex items-center gap-1"><span class="text-[#52A36E] font-medium group-hover:translate-x-0.5 inline-block transition">Pilih Bab →</span></span>
         </div>
       </div>
 
-      <a href="/eksplor/kuis/" class="mt-6 p-4 rounded-2xl bg-gradient-to-r from-sky-500/10 via-sky-500/5 to-transparent border border-sky-500/20 hover:border-sky-500 transition flex items-center justify-between group shadow-sm block">
+      <a href="/eksplor/kuis/" class="mt-6 p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white transition flex items-center justify-between group shadow-sm block">
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center shrink-0">
+          <div class="w-10 h-10 rounded-xl bg-[#D4A373] text-[#050505] flex items-center justify-center shrink-0 shadow-md font-black">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
           </div>
           <div>
-            <h5 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-sky-400 transition">Kuis Nihonggo</h5>
+            <h5 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-white transition">Kuis Nihonggo</h5>
             <p class="text-xs text-slate-400">Simulasi kuis interaktif N5 sampai N1.</p>
           </div>
         </div>
-        <span class="text-xs font-bold text-sky-400 shrink-0 hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition">Mulai Kuis →</span>
+        <span class="text-xs font-bold text-white shrink-0 hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition"><span class="text-[#D4A373] font-bold group-hover:translate-x-0.5 inline-block transition"><span class="text-[#D4A373] font-bold">Mulai Kuis →</span></span></span>
       </a>
     </div>
   `;
@@ -145,40 +145,40 @@ window.bukaPilihanBabKotobaN5 = function() {
 
   const babList = Array.from({ length: 25 }, (_, i) => i + 1);
   const daftarBabHtml = babList.map(bab => `
-    <div onclick="window.pilihBabKotobaMinnaN5Direct(${bab})" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group">
+    <div onclick="window.pilihBabKotobaMinnaN5Direct(${bab})" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group">
       <div>
-        <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Bab ${bab}</h4>
+        <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-white transition">Bab ${bab}</h4>
       </div>
-      <span class="text-xs font-bold text-sky-400">Pilih →</span>
+      <span class="text-xs font-bold text-white">Pilih →</span>
     </div>
   `).join("");
 
   display.innerHTML = `
     <div class="w-full max-w-md lg:max-w-3xl mx-auto px-1 pb-16">
-      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-5">
-        <button onclick="window.bukaModulN5()" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+      <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-5">
+        <button onclick="window.bukaModulN5()" class="px-3.5 py-1.5 rounded-xl bg-[#181818] border border-[#2A2A2A] hover:bg-[#8A5E35] hover:border-[#A67545] hover:text-[#FCEEE2] text-[#EDEDED] font-mono font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
           <span>←</span> <span>Kembali</span>
         </button>
-        <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold whitespace-nowrap">Kosakata Minna 1</span>
+        <span class="px-3 py-1 rounded-full bg-[#52A36E] text-[#050505] text-xs font-mono font-black whitespace-nowrap">Kotoba N5</span>
       </div>
 
-      <div onclick="window.bukaModeBukuKotobaLangsungN5()" class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group mb-6">
+      <div onclick="window.bukaModeBukuKotobaLangsungN5()" class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group mb-6">
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-400 shrink-0 group-hover:bg-sky-500/20 transition">
+          <div class="w-10 h-10 rounded-xl bg-[#1F1F1F] flex items-center justify-center text-white shrink-0 group-hover:bg-[#1F1F1F] transition">
             ${SVG_ICONS_N5.book}
           </div>
           <div>
-            <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Mode Buku</h4>
+            <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-white transition">Mode Buku</h4>
             <p class="text-[11px] text-slate-400">Bab 1 - 25</p>
           </div>
         </div>
-        <span class="text-xs font-bold text-sky-400">Buka →</span>
+        <span class="text-xs font-bold text-white">Buka →</span>
       </div>
 
       <div class="relative flex py-2 items-center mb-4">
-        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+        <div class="flex-grow border-t border-[#1F1F1F]"></div>
         <span class="flex-shrink mx-4 text-[10px] font-bold text-slate-400 uppercase tracking-wider">FLASHCARD BAB SPESIFIK</span>
-        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+        <div class="flex-grow border-t border-[#1F1F1F]"></div>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
@@ -195,40 +195,40 @@ window.bukaPilihanBabBunpouN5 = function() {
 
   const babList = Array.from({ length: 25 }, (_, i) => i + 1);
   const daftarBabHtml = babList.map(bab => `
-    <div onclick="window.mulaiFlashcardBunpouBabLangsungN5(${bab})" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group">
+    <div onclick="window.mulaiFlashcardBunpouBabLangsungN5(${bab})" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group">
       <div>
-        <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Bab ${bab}</h4>
+        <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-white transition">Bab ${bab}</h4>
       </div>
-      <span class="text-xs font-bold text-sky-400">Buka →</span>
+      <span class="text-xs font-bold text-white">Buka →</span>
     </div>
   `).join("");
 
   display.innerHTML = `
     <div class="w-full max-w-md lg:max-w-3xl mx-auto px-1 pb-16">
-      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-5">
-        <button onclick="window.bukaModulN5()" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+      <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-5">
+        <button onclick="window.bukaModulN5()" class="px-3.5 py-1.5 rounded-xl bg-[#181818] border border-[#2A2A2A] hover:bg-[#8A5E35] hover:border-[#A67545] hover:text-[#FCEEE2] text-[#EDEDED] font-mono font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
           <span>←</span> <span>Kembali</span>
         </button>
-        <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold whitespace-nowrap">Tata Bahasa N5</span>
+        <span class="px-3 py-1 rounded-full bg-[#C87D65] text-[#050505] text-xs font-mono font-black whitespace-nowrap">Tata Bahasa N5</span>
       </div>
 
-      <div onclick="window.bukaModeBukuBunpouLangsungN5()" class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group mb-6">
+      <div onclick="window.bukaModeBukuBunpouLangsungN5()" class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group mb-6">
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-400 shrink-0 group-hover:bg-sky-500/20 transition">
+          <div class="w-10 h-10 rounded-xl bg-[#1F1F1F] flex items-center justify-center text-white shrink-0 group-hover:bg-[#1F1F1F] transition">
             ${SVG_ICONS_N5.book}
           </div>
           <div>
-            <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Mode Buku</h4>
+            <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-white transition">Mode Buku</h4>
             <p class="text-[11px] text-slate-400">Pola Kalimat Bab 1 - 25</p>
           </div>
         </div>
-        <span class="text-xs font-bold text-sky-400">Buka →</span>
+        <span class="text-xs font-bold text-white">Buka →</span>
       </div>
 
       <div class="relative flex py-2 items-center mb-4">
-        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
-        <span class="flex-shrink mx-4 text-[10px] font-bold text-slate-400 uppercase tracking-wider">ATAU SESI FLASHCARD</span>
-        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+        <div class="flex-grow border-t border-[#1F1F1F]"></div>
+        <span class="flex-shrink mx-4 text-[10px] font-bold text-[#D4A373] uppercase tracking-wider font-mono">ATAU SESI FLASHCARD</span>
+        <div class="flex-grow border-t border-[#1F1F1F]"></div>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
@@ -310,7 +310,7 @@ window.ambilDataSheetN5 = async function(sheetName, judul, babTarget = null) {
 
   display.innerHTML = `
     <div class="w-full max-w-md mx-auto py-24 text-center space-y-4">
-      <div class="inline-block animate-spin rounded-full h-8 w-8 border-2 border-sky-400 border-t-transparent"></div>
+      <div class="inline-block animate-spin rounded-full h-8 w-8 border-2 border-white border-t-transparent"></div>
       <p class="text-xs text-slate-300 font-bold">Menyiapkan seluruh materi ${judul}...</p>
     </div>
   `;
@@ -387,62 +387,62 @@ window.bukaMenuPorsiHafalanN5 = function() {
 
   const tombolBukuHtml = tampilkanTombolModeBuku ? `
     <div class="mb-5">
-      <div onclick="window.gantiModeTampilanN5('buku')" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between gap-3 shadow-sm group">
+      <div onclick="window.gantiModeTampilanN5('buku')" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between gap-3 shadow-sm group">
         <div class="flex items-center gap-3 min-w-0">
-          <div class="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center shrink-0 group-hover:bg-sky-500/20 transition">
+          <div class="w-10 h-10 rounded-xl bg-[#1F1F1F] flex items-center justify-center shrink-0 group-hover:bg-[#1F1F1F] transition">
             ${SVG_ICONS_N5.book}
           </div>
-          <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition whitespace-nowrap">Mode Buku</h4>
+          <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-white transition whitespace-nowrap">Mode Buku</h4>
         </div>
-        <span class="text-xs font-bold text-sky-400 shrink-0 pr-1">Buka →</span>
+        <span class="text-xs font-bold text-[#D4A373] group-hover:translate-x-0.5 inline-block transition shrink-0 pr-1">Buka →</span>
       </div>
     </div>
 
     <div class="relative flex py-2 items-center mb-4">
-      <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
-      <span class="flex-shrink mx-4 text-[10px] font-bold text-slate-400 uppercase tracking-wider">Atau Sesi Flashcard</span>
-      <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+      <div class="flex-grow border-t border-[#1F1F1F]"></div>
+      <span class="flex-shrink mx-4 text-[10px] font-bold text-[#D4A373] uppercase tracking-wider font-mono">Atau Sesi Flashcard</span>
+      <div class="flex-grow border-t border-[#1F1F1F]"></div>
     </div>
   ` : '';
 
   display.innerHTML = `
     <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16">
-      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-5">
-        <button onclick="${tombolKembaliAksi}" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+      <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-5">
+        <button onclick="${tombolKembaliAksi}" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition flex items-center gap-1.5 text-xs shadow-sm">
           <span>←</span> <span>Kembali</span>
         </button>
-        <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold whitespace-nowrap">${window.sesiGoiAktifN5.judul}</span>
+        <span class="px-3 py-1 rounded-full bg-[#1F1F1F] text-white text-xs font-bold whitespace-nowrap">${window.sesiGoiAktifN5.judul}</span>
       </div>
 
       ${tombolBukuHtml}
 
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-4">
-        <button onclick="window.mulaiSesiHafalanN5(10)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-          <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">10</span>
+        <button onclick="window.mulaiSesiHafalanN5(10)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+          <span class="text-xl font-black text-[#D4A373] group-hover:scale-105 transition block">10</span>
           <span class="text-[10px] text-slate-400 mt-0.5 block">Item</span>
         </button>
-        <button onclick="window.mulaiSesiHafalanN5(20)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-          <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">20</span>
+        <button onclick="window.mulaiSesiHafalanN5(20)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+          <span class="text-xl font-black text-[#D4A373] group-hover:scale-105 transition block">20</span>
           <span class="text-[10px] text-slate-400 mt-0.5 block">Item</span>
         </button>
-        <button onclick="window.mulaiSesiHafalanN5(50)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-          <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">50</span>
+        <button onclick="window.mulaiSesiHafalanN5(50)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+          <span class="text-xl font-black text-[#D4A373] group-hover:scale-105 transition block">50</span>
           <span class="text-[10px] text-slate-400 mt-0.5 block">Item</span>
         </button>
-        <button onclick="window.mulaiSesiHafalanN5('semua')" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-          <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">Semua</span>
+        <button onclick="window.mulaiSesiHafalanN5('semua')" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+          <span class="text-xl font-black text-[#52A36E] group-hover:scale-105 transition block">Semua</span>
           <span class="text-[10px] text-slate-400 mt-0.5 block">${belumHafal} Item</span>
         </button>
       </div>
 
-      <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
+      <div class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
         <div class="text-center sm:text-left">
           <h4 class="text-xs font-bold text-slate-900 dark:text-white whitespace-nowrap">Atur Jumlah Bebas</h4>
           <p class="text-[10px] text-slate-400 whitespace-nowrap">Ketik porsi materi sesi ini.</p>
         </div>
         <div class="flex items-center gap-2 w-full sm:w-auto">
-          <input type="number" id="input-custom-porsi-n5" min="1" max="${belumHafal || 1}" placeholder="15" onkeydown="if(event.key==='Enter') window.mulaiCustomPorsiN5()" class="w-full sm:w-28 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-center focus:outline-none focus:border-sky-500 transition shadow-inner">
-          <button onclick="window.mulaiCustomPorsiN5()" class="px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold transition shadow-sm whitespace-nowrap">
+          <input type="number" id="input-custom-porsi-n5" min="1" max="${belumHafal || 1}" placeholder="15" onkeydown="if(event.key==='Enter') window.mulaiCustomPorsiN5()" class="w-full sm:w-28 px-3 py-1.5 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-center focus:outline-none focus:border-white transition shadow-inner">
+          <button onclick="window.mulaiCustomPorsiN5()" class="px-3.5 py-1.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-bold transition shadow-sm whitespace-nowrap">
             Mulai →
           </button>
         </div>
@@ -538,26 +538,26 @@ window.renderModeBukuN5 = function() {
         const sembunyikanInfo = isBlind && !isFlipped;
 
         daftarHtml += `
-          <div onclick="window.toggleFlipBukuKanjiN5('${item.uid}')" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:border-sky-500/50 transition select-none cursor-pointer relative">
+          <div onclick="window.toggleFlipBukuKanjiN5('${item.uid}')" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] flex flex-col justify-between hover:border-white transition select-none cursor-pointer relative">
             <div class="flex items-start justify-between gap-1">
-              <span class="text-xs font-mono font-bold text-slate-500">#${item.serialNumber}</span>
+              <span class="text-xs font-mono font-bold text-[#D4A373]/80">#${item.serialNumber}</span>
               <div class="flex items-center gap-1">
-                <button onclick="event.stopPropagation(); window.putarSuaraJepangN5('${item.kanji}')" class="p-1 rounded-lg text-slate-400 hover:text-sky-400 transition" title="Dengarkan Suara">
+                <button onclick="event.stopPropagation(); window.putarSuaraJepangN5('${item.kanji}')" class="p-1 rounded-lg text-slate-400 hover:text-white transition" title="Dengarkan Suara">
                   ${SVG_ICONS_N5.sound}
                 </button>
-                <button onclick="event.stopPropagation(); window.toggleTandaHafalN5('${item.uid}')" class="p-1 rounded-lg border transition ${sudahHafal ? 'bg-emerald-500 text-white border-emerald-500' : 'text-slate-500 border-slate-700 hover:text-white'}">
+                <button onclick="event.stopPropagation(); window.toggleTandaHafalN5('${item.uid}')" class="p-1 rounded-lg border transition ${sudahHafal ? 'bg-white text-black border-white' : 'text-[#8A8A8A] border-[#1F1F1F] hover:text-white'}">
                   ${SVG_ICONS_N5.check}
                 </button>
               </div>
             </div>
             <div class="my-2 text-center">
               <span class="text-3xl font-black text-slate-900 dark:text-white block">${item.kanji}</span>
-              <span class="text-xs font-mono font-bold text-sky-400 block mt-1 transition ${sembunyikanInfo ? 'filter blur-sm select-none' : ''}">${item.baca}</span>
+              <span class="text-xs font-mono font-bold text-white block mt-1 transition ${sembunyikanInfo ? 'filter blur-sm select-none' : ''}">${item.baca}</span>
             </div>
             <div>
               <span class="text-xs font-medium text-slate-700 dark:text-slate-300 block line-clamp-1 transition ${sembunyikanInfo ? 'filter blur-sm select-none' : ''}">${item.arti}</span>
               ${item.contoh ? `
-                <button onclick="event.stopPropagation(); window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}')" class="mt-2 text-[10px] font-bold text-sky-400 hover:underline inline-flex items-center gap-1">
+                <button onclick="event.stopPropagation(); window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}')" class="mt-2 text-[10px] font-bold text-white hover:underline inline-flex items-center gap-1">
                   ${SVG_ICONS_N5.chat} <span>Contoh</span>
                 </button>
               ` : ''}
@@ -566,29 +566,29 @@ window.renderModeBukuN5 = function() {
         `;
       } else if (isBunpou) {
         daftarHtml += `
-          <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 hover:border-sky-500/50 transition">
+          <div class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-3 hover:border-white transition">
             <div class="flex items-start justify-between gap-3">
               <div class="flex items-start gap-2.5">
-                <span class="text-xs font-mono font-black px-2 py-0.5 rounded bg-sky-500/10 text-sky-400 shrink-0">#${item.serialNumber}</span>
+                <span class="text-xs font-mono font-black px-2 py-0.5 rounded bg-[#1F1F1F] text-white shrink-0">#${item.serialNumber}</span>
                 <div>
                   <h4 class="text-base lg:text-lg font-black text-slate-900 dark:text-white leading-[2.4] tracking-wide">
                     ${window.renderFuriganaHtmlN5(item.kanji)}
                   </h4>
-                  <p class="text-xs font-mono text-sky-400 font-semibold mt-0.5 leading-[2.0]">
+                  <p class="text-xs font-mono text-white font-semibold mt-0.5 leading-[2.0]">
                     ${window.renderFuriganaHtmlN5(item.baca)}
                   </p>
                 </div>
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
-                <button onclick="window.putarSuaraJepangN5('${item.kanji}')" class="p-1.5 rounded-xl border border-slate-700 text-slate-400 hover:text-sky-400 transition" title="Dengarkan Suara">
+                <button onclick="window.putarSuaraJepangN5('${item.kanji}')" class="p-1.5 rounded-xl border border-[#1F1F1F] text-slate-400 hover:text-white transition" title="Dengarkan Suara">
                   ${SVG_ICONS_N5.sound}
                 </button>
-                <button onclick="window.toggleTandaHafalN5('${item.uid}')" class="text-xs px-2.5 py-1 rounded-xl font-bold border transition shrink-0 ${sudahHafal ? 'bg-emerald-500 text-white border-emerald-500' : 'text-slate-400 border-slate-700 hover:text-white'}">
+                <button onclick="window.toggleTandaHafalN5('${item.uid}')" class="text-xs px-2.5 py-1 rounded-xl font-bold border transition shrink-0 ${sudahHafal ? 'bg-white text-black border-white' : 'text-[#8A8A8A] border-[#1F1F1F] hover:text-white'}">
                   ${sudahHafal ? '✓ Hafal' : 'Tandai'}
                 </button>
               </div>
             </div>
-            <div class="p-3 rounded-xl bg-white/60 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800">
+            <div class="p-3 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F]">
               <p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-relaxed">${item.arti}</p>
             </div>
             ${item.contoh ? `
@@ -603,27 +603,27 @@ window.renderModeBukuN5 = function() {
         `;
       } else {
         daftarHtml += `
-          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3 hover:border-sky-500/40 transition">
+          <div class="p-3 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F] flex items-center justify-between gap-3 hover:border-white/40 transition">
             <div class="flex items-center gap-3 min-w-0">
               <span class="text-[11px] font-mono font-bold text-slate-400 w-7 shrink-0">#${item.serialNumber}</span>
               <div class="truncate">
                 <div class="flex items-baseline gap-2">
                   <span class="text-base font-black text-slate-900 dark:text-white cursor-pointer transition select-none ${window.sesiGoiAktifN5.bukuSembunyiKanji ? 'blur-md' : ''}" onclick="this.classList.toggle('blur-md')">${item.kanji}</span>
-                  <span class="text-xs font-mono text-sky-400 font-semibold cursor-pointer transition select-none ${window.sesiGoiAktifN5.bukuSembunyiBaca ? 'blur-sm' : ''}" onclick="this.classList.toggle('blur-sm')">${item.baca}</span>
+                  <span class="text-xs font-mono text-white font-semibold cursor-pointer transition select-none ${window.sesiGoiAktifN5.bukuSembunyiBaca ? 'blur-sm' : ''}" onclick="this.classList.toggle('blur-sm')">${item.baca}</span>
                 </div>
                 <p class="text-xs text-slate-400 truncate mt-0.5 cursor-pointer transition select-none ${window.sesiGoiAktifN5.bukuSembunyiArti ? 'blur-sm' : ''}" onclick="this.classList.toggle('blur-sm')">${item.arti}</p>
               </div>
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
-              <button onclick="window.putarSuaraJepangN5('${item.kanji}')" class="p-1.5 rounded-lg bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Dengar Suara">
+              <button onclick="window.putarSuaraJepangN5('${item.kanji}')" class="p-1.5 rounded-lg bg-[#1F1F1F] text-white hover:bg-white hover:text-black transition" title="Dengar Suara">
                 ${SVG_ICONS_N5.sound}
               </button>
               ${item.contoh ? `
-                <button onclick="window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}')" class="p-1.5 rounded-lg bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Lihat Contoh">
+                <button onclick="window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}')" class="p-1.5 rounded-lg bg-[#1F1F1F] text-white hover:bg-white hover:text-black transition" title="Lihat Contoh">
                   ${SVG_ICONS_N5.chat}
                 </button>
               ` : ''}
-              <button onclick="window.toggleTandaHafalN5('${item.uid}')" class="p-1.5 rounded-lg border transition ${sudahHafal ? 'bg-emerald-500 text-white border-emerald-500' : 'text-slate-400 border-slate-700 hover:text-white'}">
+              <button onclick="window.toggleTandaHafalN5('${item.uid}')" class="p-1.5 rounded-lg border transition ${sudahHafal ? 'bg-white text-black border-white' : 'text-[#8A8A8A] border-[#1F1F1F] hover:text-white'}">
                 ${SVG_ICONS_N5.check}
               </button>
             </div>
@@ -642,7 +642,7 @@ window.renderModeBukuN5 = function() {
           const isActive = babAktif === b;
           const label = b === null ? 'Semua Bab' : `Bab ${b}`;
           return `
-            <button onclick="window.sesiGoiAktifN5.babTerpilih = ${b}; window.renderModeBukuN5();" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${isActive ? 'bg-sky-500 border-sky-500 text-white shadow-sm' : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400 hover:text-slate-200'}">
+            <button onclick="window.sesiGoiAktifN5.babTerpilih = ${b}; window.renderModeBukuN5();" class="px-3 py-1.5 rounded-xl text-xs font-mono font-medium whitespace-nowrap transition border ${isActive ? 'bg-white border-white text-black shadow-sm' : 'bg-[#1F1F1F] border-[#1F1F1F] text-[#8A8A8A] hover:text-white'}">
               ${label}
             </button>
           `;
@@ -655,45 +655,45 @@ window.renderModeBukuN5 = function() {
   if (isKotoba) {
     kontrolKotobaHtml = `
       <div class="grid grid-cols-3 gap-1.5 mb-3">
-        <button onclick="window.sesiGoiAktifN5.bukuSembunyiKanji = !window.sesiGoiAktifN5.bukuSembunyiKanji; window.renderModeBukuN5();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.bukuSembunyiKanji ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+        <button onclick="window.sesiGoiAktifN5.bukuSembunyiKanji = !window.sesiGoiAktifN5.bukuSembunyiKanji; window.renderModeBukuN5();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.bukuSembunyiKanji ? 'bg-white border-white text-black' : 'border-[#1F1F1F] text-slate-400'}">
           ${window.sesiGoiAktifN5.bukuSembunyiKanji ? 'Buka Kanji' : 'Tutup Kanji'}
         </button>
-        <button onclick="window.sesiGoiAktifN5.bukuSembunyiBaca = !window.sesiGoiAktifN5.bukuSembunyiBaca; window.renderModeBukuN5();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.bukuSembunyiBaca ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+        <button onclick="window.sesiGoiAktifN5.bukuSembunyiBaca = !window.sesiGoiAktifN5.bukuSembunyiBaca; window.renderModeBukuN5();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.bukuSembunyiBaca ? 'bg-white border-white text-black' : 'border-[#1F1F1F] text-slate-400'}">
           ${window.sesiGoiAktifN5.bukuSembunyiBaca ? 'Buka Furigana' : 'Tutup Furigana'}
         </button>
-        <button onclick="window.sesiGoiAktifN5.bukuSembunyiArti = !window.sesiGoiAktifN5.bukuSembunyiArti; window.renderModeBukuN5();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.bukuSembunyiArti ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+        <button onclick="window.sesiGoiAktifN5.bukuSembunyiArti = !window.sesiGoiAktifN5.bukuSembunyiArti; window.renderModeBukuN5();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.bukuSembunyiArti ? 'bg-white border-white text-black' : 'border-[#1F1F1F] text-slate-400'}">
           ${window.sesiGoiAktifN5.bukuSembunyiArti ? 'Buka Arti' : 'Tutup Arti'}
         </button>
       </div>
     `;
   }
 
-  let tombolKembaliBuku = `<button onclick="window.bukaMenuPorsiHafalanN5()" class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-200 font-bold text-xs">← Porsi</button>`;
+  let tombolKembaliBuku = `<button onclick="window.bukaMenuPorsiHafalanN5()" class="px-2.5 py-1.5 rounded-xl bg-[#1F1F1F] text-slate-200 font-bold text-xs">← Porsi</button>`;
   if (isBunpou) {
-    tombolKembaliBuku = `<button onclick="window.bukaPilihanBabBunpouN5()" class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-200 font-bold text-xs">← Menu</button>`;
+    tombolKembaliBuku = `<button onclick="window.bukaPilihanBabBunpouN5()" class="px-2.5 py-1.5 rounded-xl bg-[#1F1F1F] text-slate-200 font-bold text-xs">← Menu</button>`;
   } else if (kategori === 'N5_Kotoba') {
-    tombolKembaliBuku = `<button onclick="window.bukaPilihanBabKotobaN5()" class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-200 font-bold text-xs">← Menu</button>`;
+    tombolKembaliBuku = `<button onclick="window.bukaPilihanBabKotobaN5()" class="px-2.5 py-1.5 rounded-xl bg-[#1F1F1F] text-slate-200 font-bold text-xs">← Menu</button>`;
   }
 
   const gridClass = isKanji ? "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5" : (isBunpou ? "space-y-3" : "grid grid-cols-1 sm:grid-cols-2 gap-2");
 
   display.innerHTML = `
     <div class="w-full max-w-md lg:max-w-4xl mx-auto px-1 pb-16">
-      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-4 gap-2">
+      <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-4 gap-2">
         <div class="flex items-center gap-1.5 min-w-0">
           ${tombolKembaliBuku}
-          <span class="px-2.5 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold truncate max-w-[160px]">${window.sesiGoiAktifN5.judul}</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#1F1F1F] text-white text-xs font-bold truncate max-w-[160px]">${window.sesiGoiAktifN5.judul}</span>
         </div>
 
-        <button onclick="window.mulaiSesiHafalanN5(10)" class="px-3 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold transition shadow-sm flex items-center gap-1.5 shrink-0 whitespace-nowrap">
+        <button onclick="window.mulaiSesiHafalanN5(10)" class="px-3 py-1.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-bold transition shadow-sm flex items-center gap-1.5 shrink-0 whitespace-nowrap">
           ${SVG_ICONS_N5.flashcard} <span>Flashcard</span>
         </button>
       </div>
 
       <div class="flex items-center gap-2 mb-2">
-        <input type="text" id="input-cari-buku-n5" placeholder="Cari nomor (#1), kanji, pola, atau arti..." value="${window.sesiGoiAktifN5.pencarianBuku}" oninput="window.sesiGoiAktifN5.pencarianBuku = this.value; window.renderModeBukuN5();" class="w-full px-4 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-900 dark:text-white focus:outline-none focus:border-sky-500 transition shadow-inner">
+        <input type="text" id="input-cari-buku-n5" placeholder="Cari nomor (#1), kanji, pola, atau arti..." value="${window.sesiGoiAktifN5.pencarianBuku}" oninput="window.sesiGoiAktifN5.pencarianBuku = this.value; window.renderModeBukuN5();" class="w-full px-4 py-2 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] text-xs text-slate-900 dark:text-white focus:outline-none focus:border-white transition shadow-inner">
         ${isKanji ? `
-          <button onclick="window.toggleBlindModeKanjiN5()" title="Sembunyikan Furigana & Arti" class="h-10 w-10 shrink-0 rounded-2xl border flex items-center justify-center transition shadow-inner ${window.sesiGoiAktifN5.bukuKanjiBlindMode ? 'bg-sky-500 border-sky-500 text-white' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-400 hover:text-white'}">
+          <button onclick="window.toggleBlindModeKanjiN5()" title="Sembunyikan Furigana & Arti" class="h-10 w-10 shrink-0 rounded-2xl border flex items-center justify-center transition shadow-inner ${window.sesiGoiAktifN5.bukuKanjiBlindMode ? 'bg-white border-white text-black' : 'bg-[#0F0F0F] border-[#1F1F1F] text-slate-400 hover:text-white'}">
             ${window.sesiGoiAktifN5.bukuKanjiBlindMode ? SVG_ICONS_N5.eyeClosed : SVG_ICONS_N5.eyeOpen}
           </button>
         ` : ''}
@@ -742,14 +742,14 @@ window.renderLayarBelajarN5 = function() {
   if (!item || total === 0) {
     display.innerHTML = `
       <div class="text-center py-16 space-y-3 max-w-sm mx-auto px-2 pb-16">
-        <span class="text-4xl block font-black text-sky-400">COMPLETE</span>
+        <span class="text-4xl block font-black text-white">COMPLETE</span>
         <h4 class="text-lg font-black text-slate-900 dark:text-white">Target Sesi Tuntas!</h4>
         <p class="text-xs text-slate-400">Seluruh target materi N5 pada sesi ini telah selesai dipelajari.</p>
         <div class="pt-3 flex items-center justify-center gap-2">
-          <button onclick="window.sesiGoiAktifN5.modelLihatSudahHafal = false; window.bukaMenuPorsiHafalanN5()" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-bold text-xs shadow-md transition">
+          <button onclick="window.sesiGoiAktifN5.modelLihatSudahHafal = false; window.bukaMenuPorsiHafalanN5()" class="px-5 py-2.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium font-bold text-xs shadow-md transition">
             + Porsi Baru
           </button>
-          <button onclick="window.gantiModeTampilanN5('buku')" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-300 font-bold text-xs transition">
+          <button onclick="window.gantiModeTampilanN5('buku')" class="px-4 py-2.5 rounded-xl bg-[#1F1F1F] text-slate-300 font-bold text-xs transition">
             Mode Buku
           </button>
         </div>
@@ -769,18 +769,18 @@ window.renderLayarBelajarN5 = function() {
   }
 
   const topHeader = `
-    <div class="border-b border-slate-200 dark:border-slate-800 pb-2.5 mb-3 space-y-2">
+    <div class="border-b border-[#1F1F1F] pb-2.5 mb-3 space-y-2">
       <div class="flex items-center justify-between">
-        <button onclick="${tombolSelesaiAksi}" class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition text-xs">
+        <button onclick="${tombolSelesaiAksi}" class="px-2.5 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition text-xs">
           ← Selesai
         </button>
-        <button onclick="window.gantiModeTampilanN5('buku')" class="px-3 py-1.5 rounded-xl bg-sky-500/10 hover:bg-sky-500 hover:text-white text-sky-400 font-bold transition text-xs border border-sky-500/20 inline-flex items-center gap-1.5 whitespace-nowrap">
+        <button onclick="window.gantiModeTampilanN5('buku')" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-white font-bold transition text-xs border border-white/20 inline-flex items-center gap-1.5 whitespace-nowrap">
           ${SVG_ICONS_N5.book} <span>Mode Buku</span>
         </button>
       </div>
 
       <div class="flex items-center justify-between text-xs pt-0.5">
-        <button onclick="window.toggleLihatSudahHafalN5()" class="px-2.5 py-1 rounded-lg text-[10px] font-bold border transition flex items-center gap-1.5 ${window.sesiGoiAktifN5.modelLihatSudahHafal ? 'bg-amber-500/15 border-amber-500/40 text-amber-400 hover:bg-amber-500/25' : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400 hover:text-white'}">
+        <button onclick="window.toggleLihatSudahHafalN5()" class="px-2.5 py-1 rounded-lg text-[10px] font-bold border transition flex items-center gap-1.5 ${window.sesiGoiAktifN5.modelLihatSudahHafal ? 'bg-amber-500/15 border-amber-500/40 text-amber-400 hover:bg-amber-500/25' : 'bg-[#1F1F1F] border-[#1F1F1F] text-slate-400 hover:text-white'}">
           <span>${window.sesiGoiAktifN5.modelLihatSudahHafal ? '← Belum Hafal' : 'Lihat Hafal'}</span>
           <span class="px-1.5 py-0.2 rounded bg-black/20 text-[9px] font-mono">
             ${window.sesiGoiAktifN5.modelLihatSudahHafal ? window.sesiGoiAktifN5.antreanHafal.length : window.sesiGoiAktifN5.idSudahHafal.length}
@@ -793,14 +793,14 @@ window.renderLayarBelajarN5 = function() {
 
   const bottomNav = `
     <div class="flex items-center gap-2 pt-2">
-      <button onclick="window.gantiKartuN5(-1)" title="Kartu Sebelumnya (Shortcut: ← Panah Kiri / A)" class="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition text-xs shadow-sm">
+      <button onclick="window.gantiKartuN5(-1)" title="Kartu Sebelumnya (Shortcut: ← Panah Kiri / A)" class="p-3 rounded-2xl bg-[#1F1F1F] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition text-xs shadow-sm">
         ◀
       </button>
-      <button onclick="window.toggleTandaHafalN5('${item.uid}')" title="Tandai Hafal (Shortcut: M)" class="flex-1 py-3 rounded-2xl font-bold text-xs transition shadow-sm flex items-center justify-center gap-1.5 ${sudahDihafal ? 'bg-emerald-500 hover:bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500 hover:text-white text-slate-700 dark:text-slate-300'}">
+      <button onclick="window.toggleTandaHafalN5('${item.uid}')" title="Tandai Hafal (Shortcut: M)" class="flex-1 py-3 rounded-2xl font-bold text-xs transition shadow-sm flex items-center justify-center gap-1.5 ${sudahDihafal ? 'bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold' : 'bg-[#1F1F1F] hover:bg-neutral-800 text-[#EDEDED] hover:text-white'}">
         ${SVG_ICONS_N5.check}
         <span>${sudahDihafal ? 'Sudah Ditandai Hafal' : 'Tandai Hafal'}</span>
       </button>
-      <button onclick="window.gantiKartuN5(1)" title="Kartu Berikutnya (Shortcut: → Panah Kanan / D)" class="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition text-xs shadow-sm">
+      <button onclick="window.gantiKartuN5(1)" title="Kartu Berikutnya (Shortcut: → Panah Kanan / D)" class="p-3 rounded-2xl bg-[#1F1F1F] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition text-xs shadow-sm">
         ▶
       </button>
     </div>
@@ -810,9 +810,9 @@ window.renderLayarBelajarN5 = function() {
     display.innerHTML = `
       <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16">
         ${topHeader}
-        <div class="p-6 lg:p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md space-y-4 text-left">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
-            <span class="text-xs font-bold text-sky-400">Bab ${item.bab || '1-25'} - Minna no Nihongo 1</span>
+        <div class="p-6 lg:p-8 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] shadow-md space-y-4 text-left">
+          <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-2">
+            <span class="text-xs font-bold text-white">Bab ${item.bab || '1-25'} - Minna no Nihongo 1</span>
             <span class="text-xs font-mono font-bold text-slate-400">#${item.serialNumber}</span>
           </div>
 
@@ -821,22 +821,22 @@ window.renderLayarBelajarN5 = function() {
               <h2 class="text-2xl lg:text-3xl font-black text-slate-900 dark:text-white leading-[2.4] tracking-wide">
                 ${window.renderFuriganaHtmlN5(item.kanji)}
               </h2>
-              <button onclick="window.putarSuaraJepangN5('${item.kanji}')" class="p-2 rounded-xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Dengarkan Pengucapan">
+              <button onclick="window.putarSuaraJepangN5('${item.kanji}')" class="p-2 rounded-xl bg-[#1F1F1F] text-white hover:bg-white hover:text-black transition" title="Dengarkan Pengucapan">
                 ${SVG_ICONS_N5.sound}
               </button>
             </div>
-            <p class="text-xs font-mono text-sky-400 font-semibold mt-1 leading-[2.0]">
+            <p class="text-xs font-mono text-white font-semibold mt-1 leading-[2.0]">
               ${window.renderFuriganaHtmlN5(item.baca)}
             </p>
           </div>
 
-          <div class="p-4 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80">
+          <div class="p-4 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/80">
             <span class="text-[10px] font-bold text-slate-400 block mb-1">ARTI / MAKNA POLA:</span>
             <p class="text-sm font-bold text-slate-900 dark:text-white leading-relaxed">${item.arti}</p>
           </div>
 
           ${item.contoh ? `
-            <div class="space-y-1.5 pt-1 border-t border-slate-200 dark:border-slate-800">
+            <div class="space-y-1.5 pt-1 border-t border-[#1F1F1F]">
               <span class="text-[10px] font-bold text-slate-400 block">CONTOH KALIMAT:</span>
               <p class="text-sm text-slate-900 dark:text-slate-100 font-medium leading-[2.4]">
                 ${window.renderFuriganaHtmlN5(item.contoh)}
@@ -857,9 +857,9 @@ window.renderLayarBelajarN5 = function() {
       <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16">
         ${topHeader}
 
-        <div onclick="window.toggleFlipCardN5()" title="Klik untuk balik kartu (Shortcut: Spasi / Enter / ↑ / ↓)" class="p-6 lg:p-12 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center relative shadow-md min-h-[220px] lg:min-h-[280px] flex flex-col justify-center items-center cursor-pointer transition select-none hover:border-sky-500/60">
-          <span class="absolute top-3.5 left-4 text-xs font-mono font-bold text-slate-500">#${item.serialNumber}</span>
-          <button onclick="event.stopPropagation(); window.putarSuaraJepangN5('${(item.baca || item.kanji).replace(/'/g, "\\'")}')" class="absolute top-3.5 right-4 p-1.5 rounded-xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Dengarkan Pengucapan">
+        <div onclick="window.toggleFlipCardN5()" title="Klik untuk balik kartu (Shortcut: Spasi / Enter / ↑ / ↓)" class="p-6 lg:p-12 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] text-center relative shadow-md min-h-[220px] lg:min-h-[280px] flex flex-col justify-center items-center cursor-pointer transition select-none hover:border-white">
+          <span class="absolute top-3.5 left-4 text-xs font-mono font-bold text-[#D4A373]/80">#${item.serialNumber}</span>
+          <button onclick="event.stopPropagation(); window.putarSuaraJepangN5('${(item.baca || item.kanji).replace(/'/g, "\\'")}')" class="absolute top-3.5 right-4 p-1.5 rounded-xl bg-[#1F1F1F] text-white hover:bg-white hover:text-black transition" title="Dengarkan Pengucapan">
             ${SVG_ICONS_N5.sound}
           </button>
 
@@ -869,15 +869,15 @@ window.renderLayarBelajarN5 = function() {
 
           <div class="${window.sesiGoiAktifN5.isFlipped ? 'block' : 'hidden'} space-y-2">
             <div class="text-4xl lg:text-5xl font-black text-slate-900 dark:text-white">${item.kanji}</div>
-            <div class="text-base font-bold text-sky-400 font-mono">${item.baca}</div>
-            <div class="text-sm lg:text-base font-bold text-slate-700 dark:text-slate-200 max-w-md mx-auto pt-2 border-t border-slate-200 dark:border-slate-800">${item.arti}</div>
+            <div class="text-base font-bold text-white font-mono">${item.baca}</div>
+            <div class="text-sm lg:text-base font-bold text-slate-700 dark:text-slate-200 max-w-md mx-auto pt-2 border-t border-[#1F1F1F]">${item.arti}</div>
           </div>
         </div>
 
         <div class="flex items-center justify-between mt-2 px-1">
           <span class="text-[10px] text-slate-400 font-medium">(Ketuk kartu untuk membalik)</span>
           ${item.contoh ? `
-            <button onclick="window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}')" class="px-2.5 py-1 rounded-lg bg-sky-500/10 hover:bg-sky-500 hover:text-white text-sky-400 text-[10px] font-bold transition inline-flex items-center gap-1">
+            <button onclick="window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}')" class="px-2.5 py-1 rounded-lg bg-[#1F1F1F] hover:bg-white hover:text-black text-white text-[10px] font-bold transition inline-flex items-center gap-1">
               ${SVG_ICONS_N5.chat} <span>Contoh</span>
             </button>
           ` : ''}
@@ -893,10 +893,10 @@ window.renderLayarBelajarN5 = function() {
   display.innerHTML = `
     <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16">
       ${topHeader}
-      <div class="p-6 lg:p-10 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center relative shadow-md min-h-[190px] flex flex-col justify-center items-center">
+      <div class="p-6 lg:p-10 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] text-center relative shadow-md min-h-[190px] flex flex-col justify-center items-center">
         <div class="absolute top-3.5 left-4 right-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-slate-500">#${item.serialNumber}</span>
-          <button onclick="window.putarSuaraJepangN5('${(item.baca || item.kanji).replace(/'/g, "\\'")}')" class="p-1.5 rounded-xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Dengarkan">
+          <span class="text-xs font-mono font-bold text-[#D4A373]/80">#${item.serialNumber}</span>
+          <button onclick="window.putarSuaraJepangN5('${(item.baca || item.kanji).replace(/'/g, "\\'")}')" class="p-1.5 rounded-xl bg-[#1F1F1F] text-white hover:bg-white hover:text-black transition" title="Dengarkan">
             ${SVG_ICONS_N5.sound}
           </button>
         </div>
@@ -905,11 +905,11 @@ window.renderLayarBelajarN5 = function() {
           ${item.kanji}
         </h2>
 
-        <p class="text-xs font-bold text-sky-400 mt-1.5 font-mono transition cursor-pointer select-none ${window.sesiGoiAktifN5.sembunyikanBaca ? 'blur-sm filter' : ''}" onclick="this.classList.toggle('blur-sm')">
+        <p class="text-xs font-bold text-white mt-1.5 font-mono transition cursor-pointer select-none ${window.sesiGoiAktifN5.sembunyikanBaca ? 'blur-sm filter' : ''}" onclick="this.classList.toggle('blur-sm')">
           ${item.baca}
         </p>
 
-        <div class="mt-3 pt-3 border-t border-slate-200 dark:border-slate-800 w-full max-w-xs">
+        <div class="mt-3 pt-3 border-t border-[#1F1F1F] w-full max-w-xs">
           <p class="text-xs lg:text-sm font-bold text-slate-700 dark:text-slate-200 transition cursor-pointer select-none ${window.sesiGoiAktifN5.sembunyikanArti ? 'blur-sm filter' : ''}" onclick="this.classList.toggle('blur-sm')">
             ${item.arti}
           </p>
@@ -917,16 +917,16 @@ window.renderLayarBelajarN5 = function() {
       </div>
 
       <div class="grid grid-cols-4 gap-1.5 mt-2.5">
-        <button onclick="window.toggleSensorGoiN5('kanji')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.sembunyikanKanji ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+        <button onclick="window.toggleSensorGoiN5('kanji')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.sembunyikanKanji ? 'bg-white border-white text-black' : 'border-[#1F1F1F] text-slate-400'}">
           Kanji
         </button>
-        <button onclick="window.toggleSensorGoiN5('baca')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.sembunyikanBaca ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+        <button onclick="window.toggleSensorGoiN5('baca')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.sembunyikanBaca ? 'bg-white border-white text-black' : 'border-[#1F1F1F] text-slate-400'}">
           Furigana
         </button>
-        <button onclick="window.toggleSensorGoiN5('arti')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.sembunyikanArti ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+        <button onclick="window.toggleSensorGoiN5('arti')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${window.sesiGoiAktifN5.sembunyikanArti ? 'bg-white border-white text-black' : 'border-[#1F1F1F] text-slate-400'}">
           Arti
         </button>
-        <button onclick="if('${item.contoh ? 'ada' : ''}') window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}'); else alert('Contoh belum tersedia');" class="h-9 px-1.5 rounded-xl border border-sky-500/30 text-sky-400 text-[10px] font-bold transition hover:bg-sky-500/20 flex items-center justify-center gap-1">
+        <button onclick="if('${item.contoh ? 'ada' : ''}') window.bukaModalContohN5('${item.kanji}', '${encodeURIComponent(item.contoh)}', '${encodeURIComponent(item.arti_contoh)}'); else alert('Contoh belum tersedia');" class="h-9 px-1.5 rounded-xl border border-white/30 text-white text-[10px] font-bold transition hover:bg-[#1F1F1F] flex items-center justify-center gap-1">
           ${SVG_ICONS_N5.chat}
           <span class="truncate">Contoh</span>
         </button>
@@ -999,22 +999,22 @@ window.bukaModalContohN5 = function(judul, contohEncoded, artiContohEncoded) {
 
   const modalHtml = `
     <div id="modal-contoh-n5" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md flex items-center justify-center p-4">
-      <div class="bg-white dark:bg-cardDark border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-md p-6 space-y-4 shadow-2xl">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+      <div class="bg-[#0F0F0F] border border-[#1F1F1F] rounded-3xl w-full max-w-md p-6 space-y-4 shadow-2xl">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3">
           <div class="flex items-center gap-2">
             <span class="text-xl font-black text-slate-900 dark:text-white">${judul}</span>
-            <span class="px-2 py-0.5 rounded-full bg-sky-500/10 text-sky-400 text-[10px] font-bold">Contoh Kalimat</span>
+            <span class="px-2 py-0.5 rounded-full bg-[#1F1F1F] text-white text-[10px] font-bold">Contoh Kalimat</span>
           </div>
-          <button onclick="document.getElementById('modal-contoh-n5').remove()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-slate-400 hover:text-white transition">✕</button>
+          <button onclick="document.getElementById('modal-contoh-n5').remove()" class="w-8 h-8 rounded-full bg-[#1F1F1F] flex items-center justify-center font-bold text-slate-400 hover:text-white transition">✕</button>
         </div>
 
         <div class="space-y-3 py-2">
-          <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
+          <div class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-2">
             <div class="flex items-start justify-between gap-2">
               <p class="text-base font-bold text-slate-900 dark:text-white leading-[2.4]">
                 ${window.renderFuriganaHtmlN5(contoh)}
               </p>
-              <button onclick="window.putarSuaraJepangN5('${contoh.replace(/'/g, "\\'")}')" class="p-2 rounded-xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition shrink-0" title="Putar Suara">
+              <button onclick="window.putarSuaraJepangN5('${contoh.replace(/'/g, "\\'")}')" class="p-2 rounded-xl bg-[#1F1F1F] text-white hover:bg-white hover:text-black transition shrink-0" title="Putar Suara">
                 ${SVG_ICONS_N5.sound}
               </button>
             </div>
@@ -1022,7 +1022,7 @@ window.bukaModalContohN5 = function(judul, contohEncoded, artiContohEncoded) {
           </div>
         </div>
 
-        <button onclick="document.getElementById('modal-contoh-n5').remove()" class="w-full py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold text-xs hover:bg-sky-500 hover:text-white transition">
+        <button onclick="document.getElementById('modal-contoh-n5').remove()" class="w-full py-2.5 rounded-xl bg-[#1F1F1F] text-slate-700 dark:text-slate-200 font-bold text-xs hover:bg-white hover:text-black transition">
           Tutup
         </button>
       </div>

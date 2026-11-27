@@ -564,16 +564,16 @@
     kosakata: `<svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg>`,
     lightbulb: `<svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>`,
     trophy: `<svg class="w-14 h-14 text-amber-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2 0h4m-4-10a4 4 0 004 4h4a4 4 0 004-4V5H6v2zm12-2h3a2 2 0 012 2v1a4 4 0 01-4 4h-1m-10 0H7a4 4 0 01-4-4V7a2 2 0 012-2h3"></path></svg>`,
-    star: `<svg class="w-14 h-14 text-emerald-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>`,
-    thumb: `<svg class="w-14 h-14 text-sky-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"></path></svg>`,
+    star: `<svg class="w-14 h-14 text-white mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>`,
+    thumb: `<svg class="w-14 h-14 text-white mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"></path></svg>`,
     sparkle: `<svg class="w-14 h-14 text-slate-300 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>`,
     trophySmall: `<svg class="w-3.5 h-3.5 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2 0h4m-4-10a4 4 0 004 4h4a4 4 0 004-4V5H6v2zm12-2h3a2 2 0 012 2v1a4 4 0 01-4 4h-1m-10 0H7a4 4 0 01-4-4V7a2 2 0 012-2h3"></path></svg>`,
-    check: `<svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>`,
+    check: `<svg class="w-4 h-4 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>`,
     cross: `<svg class="w-4 h-4 text-rose-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path></svg>`,
     clock: `<svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`,
     refresh: `<svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>`,
     sliders: `<svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>`,
-    document: `<svg class="w-4 h-4 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>`,
+    document: `<svg class="w-4 h-4 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>`,
     arrowRight: `<svg class="w-4 h-4 shrink-0 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>`
   };
 
@@ -947,8 +947,8 @@
   function renderFurigana(text) {
     if (!text) return "";
     let parsed = String(text);
-    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\[([^\x00-\x7F]+?)\]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-sky-400 font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
-    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\(([^\x00-\x7F]+?)\)/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-sky-400 font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
+    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\[([^\x00-\x7F]+?)\]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-[#D4A373] font-medium font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
+    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\(([^\x00-\x7F]+?)\)/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-[#D4A373] font-medium font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
     return parsed;
   }
 
@@ -1012,8 +1012,8 @@
 
     root.innerHTML = `
       <div class="space-y-7 animate-in fade-in duration-200">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-1">
-          <a href="/eksplor/" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-1">
+          <a href="/eksplor/" class="px-3.5 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition flex items-center gap-1.5 text-xs shadow-sm">
             <span>←</span> <span>Kembali ke Eksplor</span>
           </a>
         </div>
@@ -1021,13 +1021,13 @@
         <div class="space-y-2.5 text-center sm:text-left">
           ${hs ? `
             <div class="flex items-center justify-center sm:justify-start">
-              <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold border border-amber-500/20 flex items-center gap-1.5">
+              <span class="px-3.5 py-1.5 rounded-full bg-[#D4A373] text-[#050505] text-xs font-mono font-black flex items-center gap-1.5 shadow-sm">
                 ${ICONS.trophySmall} <span>Rekor Terbaik:</span> <span class="font-black">${hs.persentase}%</span>
               </span>
             </div>
           ` : ''}
           <h1 class="text-2xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-            Kuis Nihonggo
+            Kuis <span class="text-[#D4A373]">Nihonggo</span>
           </h1>
           <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-2xl leading-relaxed">
             Kuis ini awalnya saya rancang buat personal study notes dan simulasi ujian mandiri. Hopefully might be useful for your Japanese learning journey too!
@@ -1035,20 +1035,20 @@
         </div>
 
         <div class="space-y-3">
-          <label class="text-xs font-black uppercase tracking-wider text-slate-400 block">1. Pilih Tingkat Kemampuan (Level)</label>
+          <label class="text-xs font-black uppercase tracking-wider text-[#D4A373] block font-mono">1. Pilih Tingkat Kemampuan (Level)</label>
           <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
             ${levels.map(l => {
               const aktif = state.level === l.id;
               return `
                 <div onclick="window.pilihLevelKuis('${l.id}')" class="p-4 rounded-2xl border cursor-pointer transition-all active:scale-95 flex flex-col justify-between ${
                   aktif 
-                    ? 'bg-sky-500/10 border-sky-500 ring-2 ring-sky-500/30 text-white shadow-md' 
-                    : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-slate-400 dark:hover:border-slate-600 text-slate-700 dark:text-slate-300'
+                    ? 'bg-[#14120E] border-[#D4A373] ring-2 ring-[#D4A373]/40 text-[#D4A373] shadow-md' 
+                    : 'bg-[#0F0F0F] border-[#1F1F1F] hover:border-[#D4A373] text-slate-700 dark:text-slate-300'
                 }">
                   <div class="flex items-center justify-between">
-                    <span class="text-xl font-black ${aktif ? 'text-sky-400' : 'text-slate-900 dark:text-white'}">${l.title}</span>
+                    <span class="text-xl font-black ${aktif ? 'text-[#D4A373]' : 'text-[#8A8A8A]'}">${l.title}</span>
                   </div>
-                  <span class="text-[11px] font-bold mt-1 ${aktif ? 'text-sky-300' : 'text-slate-400'}">${l.sub}</span>
+                  <span class="text-[11px] font-bold mt-1 ${aktif ? 'text-[#F5E6D3]' : 'text-[#8A8A8A]'}">${l.sub}</span>
                 </div>
               `;
             }).join('')}
@@ -1056,30 +1056,30 @@
         </div>
 
         <div class="space-y-3">
-          <label class="text-xs font-black uppercase tracking-wider text-slate-400 block">2. Kategori Materi</label>
-          <div class="grid grid-cols-3 gap-2 sm:gap-3">
+          <label class="text-xs font-black uppercase tracking-wider text-[#D4A373] block font-mono">2. Kategori Materi</label>
+          <div class="grid grid-cols-3 gap-2 sm:gap-3 font-mono">
             <button type="button" onclick="window.pilihKategoriKuis('campur')" class="py-3 px-2 rounded-xl border text-xs font-bold transition active:scale-95 flex items-center justify-center gap-2 ${
               state.kategori === 'campur'
-                ? 'bg-sky-500 text-white border-sky-500 shadow-sm shadow-sky-500/25'
-                : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-slate-400'
+                ? 'bg-[#D4A373] text-[#050505] border-[#D4A373] shadow-sm font-black'
+                : 'bg-[#0F0F0F] border-[#1F1F1F] text-[#8A8A8A] hover:border-[#D4A373]'
             }">
-              <span class="${state.kategori === 'campur' ? 'text-white' : 'text-sky-400'}">${ICONS.campuran}</span>
+              <span>${ICONS.campuran}</span>
               <span>Campuran</span>
             </button>
             <button type="button" onclick="window.pilihKategoriKuis('bunpou')" class="py-3 px-2 rounded-xl border text-xs font-bold transition active:scale-95 flex items-center justify-center gap-2 ${
               state.kategori === 'bunpou'
-                ? 'bg-sky-500 text-white border-sky-500 shadow-sm shadow-sky-500/25'
-                : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-slate-400'
+                ? 'bg-[#D4A373] text-[#050505] border-[#D4A373] shadow-sm font-black'
+                : 'bg-[#0F0F0F] border-[#1F1F1F] text-[#8A8A8A] hover:border-[#D4A373]'
             }">
-              <span class="${state.kategori === 'bunpou' ? 'text-white' : 'text-sky-400'}">${ICONS.tatabahasa}</span>
+              <span>${ICONS.tatabahasa}</span>
               <span>Tata Bahasa</span>
             </button>
             <button type="button" onclick="window.pilihKategoriKuis('goi')" class="py-3 px-2 rounded-xl border text-xs font-bold transition active:scale-95 flex items-center justify-center gap-2 ${
               state.kategori === 'goi'
-                ? 'bg-sky-500 text-white border-sky-500 shadow-sm shadow-sky-500/25'
-                : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-slate-400'
+                ? 'bg-[#D4A373] text-[#050505] border-[#D4A373] shadow-sm font-black'
+                : 'bg-[#0F0F0F] border-[#1F1F1F] text-[#8A8A8A] hover:border-[#D4A373]'
             }">
-              <span class="${state.kategori === 'goi' ? 'text-white' : 'text-sky-400'}">${ICONS.kosakata}</span>
+              <span>${ICONS.kosakata}</span>
               <span>Kosakata</span>
             </button>
           </div>
@@ -1087,26 +1087,26 @@
 
         <div class="space-y-3">
           <div class="flex items-center justify-between">
-            <label class="text-xs font-black uppercase tracking-wider text-slate-400 block">3. Jumlah Soal</label>
-            <span class="text-[11px] font-bold text-sky-400 flex items-center gap-1.5">
-              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            <label class="text-xs font-black uppercase tracking-wider text-[#D4A373] block font-mono">3. Jumlah Soal</label>
+            <span class="text-[11px] font-mono font-medium text-[#8A8A8A] flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5 shrink-0 text-[#D4A373]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
               <span>Ribuan Soal Dinamis Tersedia</span>
             </span>
           </div>
 
-          <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+          <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 font-mono">
             ${[5, 10, 20, 50, 100].map(jml => `
               <button type="button" onclick="window.pilihJumlahKuis(${jml})" class="py-2.5 px-2 rounded-xl border text-xs font-bold transition active:scale-95 ${
                 state.jumlah === jml
-                  ? 'bg-sky-500 text-white border-sky-500 shadow-sm shadow-sky-500/25'
-                  : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-slate-400'
+                  ? 'bg-[#D4A373] text-[#050505] border-[#D4A373] shadow-sm font-black'
+                  : 'bg-[#0F0F0F] border-[#1F1F1F] text-[#8A8A8A] hover:border-[#D4A373]'
               }">
                 ${jml} Soal
               </button>
             `).join('')}
 
-            <div class="relative flex items-center bg-slate-50 dark:bg-slate-900 border ${
-              ![5, 10, 20, 50, 100].includes(state.jumlah) ? 'border-sky-500 ring-2 ring-sky-500/30' : 'border-slate-200 dark:border-slate-800'
+            <div class="relative flex items-center bg-[#0F0F0F] border ${
+              ![5, 10, 20, 50, 100].includes(state.jumlah) ? 'border-white ring-2 ring-white/20' : 'border-[#1F1F1F]'
             } rounded-xl px-2 py-1.5 transition">
               <input 
                 type="number" 
@@ -1128,23 +1128,26 @@
         </div>
 
         <div class="space-y-3">
-          <label class="text-xs font-black uppercase tracking-wider text-slate-400 block">4. Batas Waktu per Soal</label>
-          <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+          <label class="text-xs font-black uppercase tracking-wider text-[#D4A373] block font-mono">4. Batas Waktu per Soal</label>
+          <div class="p-3.5 rounded-2xl bg-[#0F0F0F] border ${state.pakaiTimer ? 'border-[#52A36E]/60 bg-[#0E1210]' : 'border-[#1F1F1F]'} flex items-center justify-between transition">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center shrink-0">
+              <div class="w-10 h-10 rounded-xl ${state.pakaiTimer ? 'bg-[#52A36E] text-[#050505]' : 'bg-[#14120E] text-[#8A8A8A] border border-[#1F1F1F]'} flex items-center justify-center shrink-0 transition font-bold shadow-sm">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                 </svg>
               </div>
               <div>
-                <h4 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">Timer 45 Detik per Soal</h4>
-                <p class="text-[11px] text-slate-400">Latih kecepatan respons dan ketepatan ujian JLPT asli.</p>
+                <h4 class="text-xs sm:text-sm font-bold ${state.pakaiTimer ? 'text-[#52A36E]' : 'text-[#EDEDED]'} flex items-center gap-2">
+                  <span>Timer 45 Detik per Soal</span>
+                  ${state.pakaiTimer ? '<span class="text-[9px] px-2 py-0.5 rounded-md bg-[#52A36E] text-[#050505] font-black font-mono uppercase">Aktif</span>' : ''}
+                </h4>
+                <p class="text-[11px] text-[#8A8A8A]">Latih kecepatan respons dan ketepatan ujian JLPT asli.</p>
               </div>
             </div>
-            <button onclick="window.toggleTimerKuis()" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${
-              state.pakaiTimer ? 'bg-sky-500' : 'bg-slate-300 dark:bg-slate-700'
+            <button type="button" onclick="window.toggleTimerKuis()" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${
+              state.pakaiTimer ? 'bg-[#52A36E]' : 'bg-[#262626]'
             }">
-              <span class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out ${
+              <span class="pointer-events-none inline-block h-5 w-5 transform rounded-full ${state.pakaiTimer ? 'bg-[#050505]' : 'bg-[#8A8A8A]'} shadow ring-0 transition duration-200 ease-in-out ${
                 state.pakaiTimer ? 'translate-x-5' : 'translate-x-0'
               }"></span>
             </button>
@@ -1152,9 +1155,9 @@
         </div>
 
         <div class="pt-2">
-          <button onclick="window.mulaiSesiKuis()" class="w-full py-4 rounded-2xl bg-sky-500 hover:bg-sky-400 active:scale-[0.99] text-white text-base font-black shadow-lg shadow-sky-500/25 transition flex items-center justify-center gap-2 group">
+          <button onclick="window.mulaiSesiKuis()" class="w-full py-4 rounded-2xl bg-[#D4A373] hover:bg-[#E0B285] active:scale-[0.99] text-[#050505] text-base font-mono font-black shadow-lg transition flex items-center justify-center gap-2 group">
             <span id="btn-mulai-text">Mulai Kuis ${state.level} (${state.jumlah} Soal) Sekarang</span>
-            <svg class="w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg class="w-5 h-5 group-hover:translate-x-1 transition stroke-[#050505]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
             </svg>
           </button>
@@ -1200,14 +1203,14 @@
     root.innerHTML = `
       <div class="py-20 text-center space-y-6 animate-in fade-in duration-200 max-w-md mx-auto">
         <div class="relative w-16 h-16 mx-auto">
-          <div class="absolute inset-0 rounded-full border-4 border-slate-200 dark:border-slate-800"></div>
-          <div class="absolute inset-0 rounded-full border-4 border-sky-400 border-t-transparent animate-spin"></div>
+          <div class="absolute inset-0 rounded-full border-4 border-[#1F1F1F]"></div>
+          <div class="absolute inset-0 rounded-full border-4 border-white border-t-transparent animate-spin"></div>
         </div>
         <div class="space-y-1">
           <h3 class="text-base font-bold text-slate-900 dark:text-white">Menyusun ${state.jumlah} Soal Latihan ${state.level}...</h3>
           <p class="text-xs text-slate-400">Menyiapkan materi standar ujian JLPT pilihan Anda</p>
         </div>
-        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-400 flex items-start gap-2.5 text-left">
+        <div class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] text-xs text-slate-400 flex items-start gap-2.5 text-left">
           ${ICONS.lightbulb}
           <div class="leading-relaxed">
             <span class="font-bold text-slate-200">Tips:</span> Baca kalimat soal sampai selesai sebelum menentukan partikel atau bentuk kata kerja yang tepat.
@@ -1309,8 +1312,8 @@
         timerBar.className = "h-full bg-amber-400 transition-all duration-1000";
         timerEl.className = "text-amber-400 font-mono font-black text-xs";
       } else {
-        timerBar.className = "h-full bg-sky-400 transition-all duration-1000";
-        timerEl.className = "text-sky-400 font-mono font-black text-xs";
+        timerBar.className = "h-full bg-[#52A36E] transition-all duration-1000";
+        timerEl.className = "text-[#52A36E] font-mono font-bold text-xs";
       }
     }
   }
@@ -1327,7 +1330,7 @@
         <div class="space-y-3">
           <div class="flex items-center justify-between gap-2 text-xs">
             <div class="flex items-center gap-2 min-w-0">
-              <span class="px-2.5 py-0.5 rounded-lg bg-sky-500/10 text-sky-400 font-bold border border-sky-500/20 shrink-0 whitespace-nowrap">
+              <span class="px-2.5 py-0.5 rounded-lg bg-[#1F1F1F] text-white font-mono font-medium border border-[#1F1F1F] shrink-0 whitespace-nowrap">
                 JLPT ${state.level}
               </span>
               <span class="text-slate-400 font-bold whitespace-nowrap">
@@ -1346,32 +1349,32 @@
           </div>
 
           <div class="space-y-1">
-            <div class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-              <div class="h-full bg-sky-500 transition-all duration-300" style="width: ${progressPersen}%"></div>
+            <div class="w-full h-1.5 bg-[#1F1F1F] rounded-full overflow-hidden">
+              <div class="h-full bg-[#D4A373] transition-all duration-300" style="width: ${progressPersen}%"></div>
             </div>
             ${state.pakaiTimer ? `
-              <div class="w-full h-0.5 bg-slate-200/50 dark:bg-slate-800/50 rounded-full overflow-hidden">
-                <div id="kuis-timer-bar" class="h-full bg-sky-400 transition-all duration-1000" style="width: 100%"></div>
+              <div class="w-full h-0.5 bg-[#1F1F1F]/50 rounded-full overflow-hidden">
+                <div id="kuis-timer-bar" class="h-full bg-white transition-all duration-1000" style="width: 100%"></div>
               </div>
             ` : ''}
           </div>
 
           <div class="flex items-center justify-between gap-2 pt-0.5">
             ${state.pakaiTimer ? `
-              <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shrink-0">
+              <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#0F0F0F] border border-[#1F1F1F] shrink-0">
                 <svg class="w-3.5 h-3.5 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                 </svg>
-                <span id="kuis-timer-text" class="text-sky-400 font-mono font-black text-xs">${state.sisaWaktu}s</span>
+                <span id="kuis-timer-text" class="text-white font-mono font-medium text-xs">${state.sisaWaktu}s</span>
               </div>
             ` : '<div></div>'}
 
-            <div class="flex items-center gap-1 bg-slate-100 dark:bg-slate-900/80 p-0.5 rounded-xl border border-slate-200 dark:border-slate-800 shrink-0 ml-auto">
+            <div class="flex items-center gap-1 bg-[#0F0F0F]/80 p-0.5 rounded-xl border border-[#1F1F1F] shrink-0 ml-auto">
               <button 
                 type="button" 
                 onclick="window.kembaliSoalKuis()" 
                 ${state.indeksSoal === 0 ? 'disabled' : ''}
-                class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg ${state.indeksSoal === 0 ? 'bg-sky-500/5 text-sky-400/25 border border-sky-500/10 cursor-not-allowed' : 'bg-sky-500/10 hover:bg-sky-500 text-sky-400 hover:text-white border border-sky-500/20 active:scale-95 transition'} flex items-center justify-center shrink-0"
+                class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg ${state.indeksSoal === 0 ? 'bg-[#1F1F1F]/40 text-[#8A8A8A]/40 border border-[#1F1F1F] cursor-not-allowed' : 'bg-[#1F1F1F] hover:bg-white text-[#EDEDED] hover:text-black border border-[#1F1F1F] active:scale-95 transition'} flex items-center justify-center shrink-0"
                 title="Kembali ke soal sebelumnya (Shortcut: ← Panah Kiri)"
                 aria-label="Kembali ke soal sebelumnya"
               >
@@ -1383,7 +1386,7 @@
               <button 
                 type="button" 
                 onclick="window.skipSoalKuis()" 
-                class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-sky-500/10 hover:bg-sky-500 text-sky-400 hover:text-white border border-sky-500/20 flex items-center justify-center shrink-0 transition active:scale-95"
+                class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#1F1F1F] hover:bg-white text-[#EDEDED] hover:text-black border border-[#1F1F1F] flex items-center justify-center shrink-0 transition active:scale-95"
                 title="Lewati soal ini (Shortcut: → Panah Kanan)"
                 aria-label="Lewati soal ini"
               >
@@ -1395,12 +1398,12 @@
           </div>
         </div>
 
-        <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5 shadow-sm">
+        <div class="p-6 sm:p-8 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-5 shadow-sm">
           <div class="flex items-start justify-between gap-3">
             <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-[2.6] tracking-wide">
               ${renderFurigana(soal.pertanyaan)}
             </h2>
-            <button onclick="window.putarAudioSoal('${(soal.audioText || soal.pertanyaan || '').replace(/'/g, "\\'")}')" class="p-2.5 rounded-2xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition shrink-0" title="Dengarkan Soal (Shortcut: P)">
+            <button onclick="window.putarAudioSoal('${(soal.audioText || soal.pertanyaan || '').replace(/'/g, "\\'")}')" class="btn-speaker p-2.5 rounded-2xl transition shrink-0" title="Dengarkan Soal (Shortcut: P)">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path>
               </svg>
@@ -1413,9 +1416,9 @@
                 id="btn-opsi-${idx}" 
                 onclick="window.pilihJawabanKuis(${idx}, false)" 
                 title="Pilih opsi ${labelPilihan[idx]} (Shortcut: ${labelPilihan[idx]} atau ${idx + 1})"
-                class="opsi-jawaban p-4 rounded-2xl border text-left flex items-center gap-3 transition-all duration-150 active:scale-98 bg-white dark:bg-cardDark border-slate-200 dark:border-slate-800 hover:border-sky-500 text-slate-800 dark:text-slate-200 font-bold text-sm sm:text-base group"
+                class="opsi-jawaban p-4 rounded-2xl border text-left flex items-center gap-3 transition-all duration-150 active:scale-98 font-bold text-sm sm:text-base group cursor-pointer"
               >
-                <span class="w-7 h-7 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:bg-sky-500 group-hover:text-white flex items-center justify-center text-xs font-black shrink-0 transition">
+                <span class="opsi-badge w-7 h-7 rounded-xl flex items-center justify-center text-xs font-black shrink-0 transition">
                   ${labelPilihan[idx]}
                 </span>
                 <span class="flex-1">${renderFurigana(p)}</span>
@@ -1428,7 +1431,7 @@
           <div id="kuis-box-status" class="p-5 rounded-2xl border flex items-start gap-3"></div>
 
           <div class="flex justify-end">
-            <button onclick="window.lanjutSoalBerikutnya()" title="Lanjut ke soal berikutnya (Shortcut: Enter / Spasi / →)" class="px-6 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 active:scale-95 text-white font-black text-sm shadow-md transition flex items-center gap-2 group">
+            <button onclick="window.lanjutSoalBerikutnya()" title="Lanjut ke soal berikutnya (Shortcut: Enter / Spasi / →)" class="px-6 py-3.5 rounded-xl bg-white hover:bg-neutral-200 active:scale-95 text-black font-mono font-medium text-sm shadow-md transition flex items-center gap-2 group">
               <span>${state.indeksSoal + 1 === state.daftarSoal.length ? 'Lihat Hasil Akhir' : 'Soal Berikutnya'}</span>
               ${ICONS.arrowRight}
             </button>
@@ -1466,15 +1469,15 @@
       const btn = document.getElementById(`btn-opsi-${i}`);
       if (!btn) continue;
       btn.disabled = true;
-      btn.classList.remove('hover:border-sky-500', 'active:scale-98', 'cursor-pointer');
+      btn.classList.remove('hover:border-white', 'active:scale-98', 'cursor-pointer');
       btn.classList.add('cursor-default');
 
       if (i === soal.kunci) {
-        btn.className = "p-4 rounded-2xl border text-left flex items-center gap-3 bg-emerald-500/15 border-emerald-500 text-emerald-400 font-bold text-sm sm:text-base ring-2 ring-emerald-500/20";
+        btn.className = "p-4 rounded-2xl border text-left flex items-center gap-3 bg-[#1A1612] border-[#D4A373] text-[#EDEDED] font-bold text-sm sm:text-base ring-2 ring-[#D4A373]/30";
       } else if (i === indeksDipilih && !isBenar) {
         btn.className = "p-4 rounded-2xl border text-left flex items-center gap-3 bg-rose-500/15 border-rose-500 text-rose-400 font-bold text-sm sm:text-base ring-2 ring-rose-500/20";
       } else {
-        btn.className = "p-4 rounded-2xl border text-left flex items-center gap-3 bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-400 font-medium opacity-50";
+        btn.className = "p-4 rounded-2xl border text-left flex items-center gap-3 bg-[#0F0F0F] border-[#1F1F1F] text-slate-400 font-medium opacity-50";
       }
     }
 
@@ -1491,12 +1494,12 @@
             <span>Waktu Habis!</span>
           </div>
           <p class="text-xs leading-relaxed text-slate-300 pt-1">
-            <strong>Jawaban Benar:</strong> <span class="text-emerald-400 font-bold">${soal.pilihan[soal.kunci]}</span><br>
+            <strong>Jawaban Benar:</strong> <span class="text-white font-bold">${soal.pilihan[soal.kunci]}</span><br>
             ${soal.pembahasan || ''}
           </p>
         `;
       } else if (isBenar) {
-        box.className = "p-5 rounded-2xl border bg-emerald-500/10 border-emerald-500/30 text-emerald-300 space-y-1.5";
+        box.className = "p-5 rounded-2xl border bg-[#1F1F1F] border-[#1F1F1F] text-[#EDEDED] space-y-1.5";
         box.innerHTML = `
           <div class="font-black text-sm flex items-center gap-2">
             ${ICONS.check}
@@ -1514,7 +1517,7 @@
             <span>Kurang Tepat</span>
           </div>
           <p class="text-xs leading-relaxed text-slate-300 pt-1">
-            <strong>Jawaban Benar:</strong> <span class="text-emerald-400 font-bold">${soal.pilihan[soal.kunci]}</span><br>
+            <strong>Jawaban Benar:</strong> <span class="text-white font-bold">${soal.pilihan[soal.kunci]}</span><br>
             ${soal.pembahasan || ''}
           </p>
         `;
@@ -1628,11 +1631,11 @@
     } else if (persen >= 80) {
       pesanPredikat = "Lulus Memuaskan! Anda siap menghadapi ujian sesungguhnya! (合格)";
       svgPredikat = ICONS.star;
-      warnaPredikat = "text-emerald-400";
+      warnaPredikat = "text-white";
     } else if (persen >= 60) {
       pesanPredikat = "Cukup Bagus! Perlu sedikit pemantapan pada beberapa poin. (もう少し)";
       svgPredikat = ICONS.thumb;
-      warnaPredikat = "text-sky-400";
+      warnaPredikat = "text-white";
     } else {
       pesanPredikat = "Tetap Semangat! Ulangi kembali latihan untuk memperkuat daya ingat. (頑張って)";
       svgPredikat = ICONS.sparkle;
@@ -1641,13 +1644,13 @@
 
     root.innerHTML = `
       <div class="space-y-8 animate-in fade-in zoom-in-95 duration-200 max-w-2xl mx-auto">
-        <div class="p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center space-y-4 shadow-sm">
+        <div class="p-8 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] text-center space-y-4 shadow-sm">
           <div class="block animate-bounce">${svgPredikat}</div>
           
           <div class="space-y-1">
             <span class="text-xs font-black uppercase tracking-wider text-slate-400">Hasil Kuis JLPT ${state.level}</span>
             <div class="text-6xl sm:text-7xl font-black text-slate-900 dark:text-white tracking-tight">
-              ${persen}<span class="text-3xl font-bold text-sky-400">%</span>
+              ${persen}<span class="text-3xl font-bold text-white">%</span>
             </div>
             ${dilewati > 0 ? `
               <span class="inline-block text-[11px] font-bold text-slate-400 pt-1">
@@ -1660,35 +1663,35 @@
           </div>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-4 max-w-lg mx-auto">
-            <div class="p-3 rounded-2xl bg-white dark:bg-cardDark border border-slate-200 dark:border-slate-800">
+            <div class="p-3 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F]">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Total Soal</span>
               <span class="text-base font-black text-slate-900 dark:text-white">${total}</span>
             </div>
-            <div class="p-3 rounded-2xl bg-emerald-500/10 border border-emerald-500/20">
-              <span class="text-[10px] text-emerald-400 uppercase font-bold block">Benar</span>
-              <span class="text-base font-black text-emerald-400">${benar}</span>
+            <div class="p-3 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F]">
+              <span class="text-[10px] text-white uppercase font-bold block">Benar</span>
+              <span class="text-base font-black text-white">${benar}</span>
             </div>
             <div class="p-3 rounded-2xl bg-rose-500/10 border border-rose-500/20">
               <span class="text-[10px] text-rose-400 uppercase font-bold block">Salah</span>
               <span class="text-base font-black text-rose-400">${salah}</span>
             </div>
-            <div class="p-3 rounded-2xl bg-sky-500/10 border border-sky-500/20">
-              <span class="text-[10px] text-sky-400 uppercase font-bold block">Dilewati</span>
-              <span class="text-base font-black text-sky-400">${dilewati}</span>
+            <div class="p-3 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F]">
+              <span class="text-[10px] text-[#EDEDED] uppercase font-bold block">Dilewati</span>
+              <span class="text-base font-black text-[#EDEDED]">${dilewati}</span>
             </div>
           </div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <button onclick="window.mulaiSesiKuis()" class="py-3.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-black text-sm shadow-sm transition active:scale-95 flex items-center justify-center gap-2">
+          <button onclick="window.mulaiSesiKuis()" class="py-3.5 px-4 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-sm shadow-sm transition active:scale-95 flex items-center justify-center gap-2">
             ${ICONS.refresh}
             <span>Ulangi Kuis Ini</span>
           </button>
-          <button onclick="window.kembaliKeMenuPilih()" class="py-3.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-sm transition active:scale-95 flex items-center justify-center gap-2">
+          <button onclick="window.kembaliKeMenuPilih()" class="py-3.5 px-4 rounded-xl bg-[#1F1F1F] hover:bg-neutral-800 text-slate-700 dark:text-slate-200 font-bold text-sm transition active:scale-95 flex items-center justify-center gap-2">
             ${ICONS.sliders}
             <span>Ganti Level & Kategori</span>
           </button>
-          <a href="/eksplor/" class="col-span-1 sm:col-span-2 py-3 px-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-sky-500 text-slate-400 hover:text-white text-xs font-bold text-center block transition">
+          <a href="/eksplor/" class="col-span-1 sm:col-span-2 py-3 px-4 rounded-xl border border-[#1F1F1F] hover:border-white text-slate-400 hover:text-white text-xs font-bold text-center block transition">
             ← Kembali ke Menu Eksplor
           </a>
         </div>
@@ -1705,10 +1708,10 @@
           <div class="space-y-3">
             ${state.jawabanUser.slice(0, state.reviewLimit || 50).map((j, idx) => {
               const statusBadge = j.isSkipped
-                ? `<span class="px-2.5 py-0.5 rounded-full bg-sky-500/10 text-sky-400 text-[10px] font-bold flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg> Dilewati</span>`
+                ? `<span class="px-2.5 py-0.5 rounded-full bg-[#1F1F1F] text-[#EDEDED] text-[10px] font-bold flex items-center gap-1 font-mono"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg> Dilewati</span>`
                 : (j.isBenar 
-                    ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[10px] font-bold flex items-center gap-1">${ICONS.check} Benar</span>`
-                    : `<span class="px-2.5 py-0.5 rounded-full bg-rose-500/10 text-rose-400 text-[10px] font-bold flex items-center gap-1">${ICONS.cross} Salah</span>`);
+                    ? `<span class="px-2.5 py-0.5 rounded-full bg-[#52A36E] text-[#050505] text-[10px] font-mono font-black flex items-center gap-1 shadow-sm">${ICONS.check} Benar</span>`
+                    : `<span class="px-2.5 py-0.5 rounded-full bg-[#C87D65] text-[#FFFFFF] text-[10px] font-mono font-black flex items-center gap-1 shadow-sm">${ICONS.cross} Salah</span>`);
               
               const teksDipilih = j.isSkipped
                 ? '(Dilewati)'
@@ -1716,7 +1719,7 @@
               const teksKunci = j.soal.pilihan[j.kunci];
 
               return `
-                <div class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
+                <div class="p-4 sm:p-5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-2">
                   <div class="flex items-center justify-between">
                     <span class="text-xs font-black text-slate-400">Nomor ${idx + 1}</span>
                     <div class="flex items-center">${statusBadge}</div>
@@ -1726,15 +1729,15 @@
                     ${renderFurigana(j.soal.pertanyaan)}
                   </p>
 
-                  <div class="text-xs space-y-1 pt-1 border-t border-slate-200 dark:border-slate-800/80">
+                  <div class="text-xs space-y-1 pt-1 border-t border-[#1F1F1F]">
                     <div class="flex items-center gap-2">
                       <span class="text-slate-400">${j.isSkipped ? 'Status:' : 'Jawaban Anda:'}</span>
-                      <span class="${j.isSkipped ? 'text-slate-400 italic font-medium' : (j.isBenar ? 'text-emerald-400 font-bold' : 'text-rose-400 font-bold')}">${teksDipilih}</span>
+                      <span class="${j.isSkipped ? 'text-slate-400 italic font-medium' : (j.isBenar ? 'text-white font-bold' : 'text-rose-400 font-bold')}">${teksDipilih}</span>
                     </div>
                     ${!j.isBenar ? `
                       <div class="flex items-center gap-2">
                         <span class="text-slate-400">Jawaban Benar:</span>
-                        <span class="text-emerald-400 font-bold">${teksKunci}</span>
+                        <span class="text-white font-bold">${teksKunci}</span>
                       </div>
                     ` : ''}
                   </div>
@@ -1748,15 +1751,15 @@
             }).join('')}
 
             ${state.jawabanUser.length > (state.reviewLimit || 50) ? `
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center space-y-3">
+              <div class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] text-center space-y-3">
                 <p class="text-xs text-slate-400">
                   Menampilkan <strong>${Math.min(state.reviewLimit || 50, state.jawabanUser.length)}</strong> dari <strong>${state.jawabanUser.length}</strong> pembahasan.
                 </p>
                 <div class="flex flex-wrap items-center justify-center gap-2">
-                  <button type="button" onclick="window.tambahLimitReview()" class="px-4 py-2 rounded-xl bg-sky-500 text-white font-bold text-xs hover:bg-sky-400 transition active:scale-95 shadow-sm shadow-sky-500/25">
+                  <button type="button" onclick="window.tambahLimitReview()" class="px-4 py-2 rounded-xl bg-[#D4A373] text-[#050505] font-mono font-black text-xs hover:bg-[#E0B285] transition active:scale-95 shadow-sm">
                     Muat 50 Pembahasan Lagi
                   </button>
-                  <button type="button" onclick="window.tampilkanSemuaReview()" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs transition active:scale-95">
+                  <button type="button" onclick="window.tampilkanSemuaReview()" class="px-4 py-2 rounded-xl bg-[#1F1F1F] hover:bg-neutral-800 text-slate-700 dark:text-slate-200 font-bold text-xs transition active:scale-95">
                     Tampilkan Semua (${state.jawabanUser.length})
                   </button>
                 </div>

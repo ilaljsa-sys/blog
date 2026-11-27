@@ -297,6 +297,52 @@
     .kamus-scrollbar::-webkit-scrollbar-track { background: transparent; }
     .kamus-scrollbar::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.2); border-radius: 9999px; }
     .kamus-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.4); }
+
+    /* Penyesuaian Terang Kamus Pintar iOS Liquid Glass */
+    html:not(.dark) #modal-kamus-card {
+      background: rgba(255, 255, 255, 0.95) !important;
+      border: 1px solid rgba(0, 0, 0, 0.1) !important;
+      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.2) !important;
+    }
+    html:not(.dark) .kamus-header-bar {
+      background: rgba(248, 243, 237, 0.95) !important;
+      border-bottom: 1px solid #EAE0D5 !important;
+    }
+    html:not(.dark) .kamus-search-box {
+      background: rgba(255, 255, 255, 0.98) !important;
+      border-bottom: 1px solid #EAE0D5 !important;
+    }
+    html:not(.dark) #input-kamus-query {
+      background: #FFFFFF !important;
+      border: 1px solid #DDD3C7 !important;
+      color: #111111 !important;
+    }
+    html:not(.dark) .kamus-chip-btn {
+      background: #F0E6DA !important;
+      border: 1px solid #D9CEBF !important;
+      color: #2D2218 !important;
+    }
+    html:not(.dark) .kamus-chip-btn:hover {
+      background: #D4A373 !important;
+      color: #050505 !important;
+    }
+    html:not(.dark) #kamus-konten-hasil {
+      background: #FFFFFF !important;
+      color: #111111 !important;
+    }
+    html:not(.dark) .kamus-title-text {
+      color: #111111 !important;
+    }
+    html:not(.dark) .kamus-meaning-box {
+      background: #FAF5F0 !important;
+      border: 1px solid rgba(176, 125, 79, 0.25) !important;
+      color: #111111 !important;
+    }
+    html:not(.dark) .kamus-formula-box {
+      background: #F6F1EA !important;
+      border: 1px solid rgba(176, 125, 79, 0.25) !important;
+      color: #111111 !important;
+    }
   `;
   document.head.appendChild(style);
 
@@ -305,32 +351,32 @@
     if (!document.body) return;
 
     const modalHtml = `
-      <div id="modal-kamus" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
-        <div class="bg-white dark:bg-cardDark border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-2xl shadow-2xl overflow-hidden my-auto flex flex-col max-h-[92vh] animate-in fade-in zoom-in-95 duration-150">
+      <div id="modal-kamus" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div id="modal-kamus-card" class="bg-[#0F0F0F]/95 backdrop-blur-2xl border border-white/10 rounded-3xl w-full max-w-2xl shadow-2xl overflow-hidden my-auto flex flex-col max-h-[92vh] animate-in fade-in zoom-in-95 duration-150">
           
-          <div class="p-4 sm:p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50/50 dark:bg-slate-900/50">
+          <div class="p-4 sm:p-5 border-b border-[#1F1F1F] flex items-center justify-between bg-[#14120E] kamus-header-bar">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-2xl bg-sky-500/10 flex items-center justify-center text-sky-400 shrink-0">
+              <div class="w-10 h-10 rounded-2xl bg-[#D4A373] text-[#050505] flex items-center justify-center shrink-0 shadow-sm">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
                 </svg>
               </div>
               <div>
-                <h3 class="text-base font-black text-slate-900 dark:text-white flex items-center gap-2">
-                  <span>Kamus Pintar</span>
+                <h3 class="text-base font-medium font-serif text-[#F5E6D3] kamus-title-text flex items-center gap-2">
+                  <span>Kamus <span class="text-[#D4A373]">Pintar</span></span>
                 </h3>
-                <p class="text-[11px] text-slate-400">Pencarian kosakata, kanji & tata bahasa</p>
+                <p class="text-[11px] text-[#8A8A8A] font-mono">Pencarian kosakata, kanji & tata bahasa</p>
               </div>
             </div>
 
             <div class="flex items-center gap-2">
-              <button onclick="window.tutupModalKamus()" class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-rose-500 hover:text-white text-slate-500 dark:text-slate-400 transition flex items-center justify-center font-bold text-sm" title="Tutup (Esc)">✕</button>
+              <button onclick="window.tutupModalKamus()" class="w-9 h-9 rounded-xl bg-white/10 dark:bg-[#1F1F1F] hover:bg-[#D4A373] text-[#8A8A8A] hover:text-[#050505] transition flex items-center justify-center font-bold text-sm" title="Tutup (Esc)">✕</button>
             </div>
           </div>
 
-          <div class="p-4 sm:p-5 border-b border-slate-200 dark:border-slate-800 space-y-3">
+          <div class="p-4 sm:p-5 border-b border-[#1F1F1F] space-y-3 bg-[#0F0F0F] kamus-search-box">
             <div class="relative flex items-center">
-              <div class="absolute left-4 pointer-events-none text-slate-400">
+              <div class="absolute left-4 pointer-events-none text-[#8A8A8A]">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                 </svg>
@@ -340,53 +386,53 @@
                 id="input-kamus-query" 
                 placeholder="Ketik kata (taberu, 食べる, ~te kara, makan, mobil)..."
                 onkeydown="if(event.key==='Enter') window.prosesPencarianKamus()"
-                class="w-full pl-11 pr-24 py-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-sky-500 transition shadow-inner font-medium"
+                class="w-full pl-11 pr-24 py-3.5 rounded-2xl bg-[#14120E] border border-[#1F1F1F] text-sm text-[#EDEDED] placeholder-[#737373] focus:outline-none focus:border-[#D4A373] transition font-medium"
                 autocomplete="off"
               >
               <button 
                 onclick="window.prosesPencarianKamus()" 
-                class="absolute right-2 px-3.5 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 active:scale-95 text-white font-bold text-xs transition shadow-sm flex items-center gap-1"
+                class="absolute right-2 px-4 py-2 rounded-xl bg-[#D4A373] text-[#050505] hover:bg-[#E0B285] active:scale-95 font-bold text-xs transition shadow-sm flex items-center gap-1 font-mono"
               >
                 <span>Cari</span> <span>→</span>
               </button>
             </div>
 
-            <div class="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none no-scrollbar text-[11px]">
-              <span class="text-slate-400 shrink-0 font-medium">Contoh:</span>
-              <button onclick="window.jalankanCariCepat('食べる')" class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-600 dark:text-slate-300 transition shrink-0">食べる</button>
-              <button onclick="window.jalankanCariCepat('〜てから')" class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-600 dark:text-slate-300 transition shrink-0">〜てから</button>
-              <button onclick="window.jalankanCariCepat('安心')" class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-600 dark:text-slate-300 transition shrink-0">安心</button>
-              <button onclick="window.jalankanCariCepat('がっこう')" class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-600 dark:text-slate-300 transition shrink-0">がっこう</button>
-              <button onclick="window.jalankanCariCepat('mobil')" class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-600 dark:text-slate-300 transition shrink-0">mobil</button>
+            <div class="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none no-scrollbar text-[11px] font-mono">
+              <span class="text-[#8A8A8A] shrink-0 font-medium">Contoh:</span>
+              <button onclick="window.jalankanCariCepat('食べる')" class="kamus-chip-btn px-2.5 py-0.5 rounded-lg bg-[#14120E] border border-[#1F1F1F] text-[#EDEDED] hover:border-[#D4A373] hover:text-[#D4A373] transition shrink-0">食べる</button>
+              <button onclick="window.jalankanCariCepat('〜てから')" class="kamus-chip-btn px-2.5 py-0.5 rounded-lg bg-[#14120E] border border-[#1F1F1F] text-[#EDEDED] hover:border-[#D4A373] hover:text-[#D4A373] transition shrink-0">〜てから</button>
+              <button onclick="window.jalankanCariCepat('安心')" class="kamus-chip-btn px-2.5 py-0.5 rounded-lg bg-[#14120E] border border-[#1F1F1F] text-[#EDEDED] hover:border-[#D4A373] hover:text-[#D4A373] transition shrink-0">安心</button>
+              <button onclick="window.jalankanCariCepat('がっこう')" class="kamus-chip-btn px-2.5 py-0.5 rounded-lg bg-[#14120E] border border-[#1F1F1F] text-[#EDEDED] hover:border-[#D4A373] hover:text-[#D4A373] transition shrink-0">がっこう</button>
+              <button onclick="window.jalankanCariCepat('mobil')" class="kamus-chip-btn px-2.5 py-0.5 rounded-lg bg-[#14120E] border border-[#1F1F1F] text-[#EDEDED] hover:border-[#D4A373] hover:text-[#D4A373] transition shrink-0">mobil</button>
             </div>
           </div>
 
-          <div id="kamus-konten-hasil" class="p-4 sm:p-6 overflow-y-auto flex-1 kamus-scrollbar flex flex-col">
+          <div id="kamus-konten-hasil" class="p-4 sm:p-6 overflow-y-auto flex-1 kamus-scrollbar flex flex-col bg-[#0F0F0F]">
             <div id="kamus-state-awal" class="my-auto py-8 sm:py-10 flex flex-col items-center justify-center text-center">
-              <div class="w-12 h-12 rounded-2xl bg-sky-500/10 text-sky-400 flex items-center justify-center mb-3.5 shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-[#D4A373] text-[#050505] flex items-center justify-center mb-3.5 shadow-sm">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
                 </svg>
               </div>
               <div class="space-y-1.5 max-w-sm mx-auto">
-                <h4 class="text-sm font-bold text-slate-900 dark:text-white tracking-tight">Pencarian Bahasa Jepang Cepat & Lengkap</h4>
-                <p class="text-xs text-slate-400 leading-relaxed px-2">
+                <h4 class="text-sm font-bold text-[#F5E6D3] kamus-title-text tracking-tight">Pencarian Bahasa Jepang Cepat & Lengkap</h4>
+                <p class="text-xs text-[#8A8A8A] leading-relaxed px-2">
                   Cari kosakata, kanji, atau pola kalimat dalam tulisan Romaji, Hiragana, Kanji, maupun Bahasa Indonesia.
                 </p>
               </div>
 
-              <div id="kamus-riwayat-box" class="pt-5 w-full max-w-md mx-auto hidden text-left">
-                <div class="flex items-center justify-between pb-2 border-b border-slate-200 dark:border-slate-800 mb-2.5">
-                  <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Riwayat Terakhir</span>
-                  <button onclick="window.hapusSemuaRiwayatKamus()" class="text-[10px] text-slate-400 hover:text-rose-400 transition">Hapus Semua</button>
+              <div id="kamus-riwayat-box" class="pt-5 w-full max-w-md mx-auto hidden text-left font-mono">
+                <div class="flex items-center justify-between pb-2 border-b border-[#1F1F1F] mb-2.5">
+                  <span class="text-[11px] font-bold text-[#8A8A8A] uppercase tracking-wider">Riwayat Terakhir</span>
+                  <button onclick="window.hapusSemuaRiwayatKamus()" class="text-[10px] text-[#8A8A8A] hover:text-[#D4A373] transition">Hapus Semua</button>
                 </div>
                 <div id="kamus-riwayat-list" class="flex flex-wrap gap-1.5"></div>
               </div>
             </div>
 
             <div id="kamus-state-loading" class="hidden my-auto py-12 flex flex-col items-center justify-center text-center space-y-3">
-              <div class="inline-block animate-spin rounded-full h-8 w-8 border-2 border-sky-400 border-t-transparent"></div>
-              <p class="text-xs text-slate-400 font-bold">Mencari arti kata...</p>
+              <div class="inline-block animate-spin rounded-full h-8 w-8 border-2 border-white border-t-transparent"></div>
+              <p class="text-xs text-slate-400 font-bold font-mono">Mencari arti kata...</p>
             </div>
 
             <div id="kamus-state-data" class="hidden space-y-4 w-full"></div>
@@ -403,8 +449,8 @@
   window.renderFuriganaKamus = function (text) {
     if (!text) return "";
     let parsed = String(text);
-    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\[([^\x00-\x7F]+?)\]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-sky-400 font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
-    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\(([^\x00-\x7F]+?)\)/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-sky-400 font-sans tracking-tight font-normal select-none leading-none">$2</rt></ruby>');
+    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\[([^\x00-\x7F]+?)\]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-[#D4A373] font-sans tracking-tight font-medium select-none leading-none">$2</rt></ruby>');
+    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)\(([^\x00-\x7F]+?)\)/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] text-[#D4A373] font-sans tracking-tight font-medium select-none leading-none">$2</rt></ruby>');
     return parsed;
   };
 
@@ -493,7 +539,7 @@
 
     box.classList.remove('hidden');
     listEl.innerHTML = list.map(item => `
-      <button onclick="window.jalankanCariCepat('${item.replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-300 text-xs font-medium transition flex items-center gap-1.5 shadow-sm">
+      <button onclick="window.jalankanCariCepat('${item.replace(/'/g, "\\'")}')" class="kamus-chip-btn px-2.5 py-1 rounded-xl text-xs font-medium transition flex items-center gap-1.5 shadow-sm">
         <span>${item}</span>
       </button>
     `).join('');
@@ -559,7 +605,7 @@ Format JSON:
         }
       } catch (e) { }
     }
-    throw new Error("Pencarian sedang sibuk atau koneksi internet mu seng bosok.");
+    throw new Error("Pencarian sedang sibuk atau internet mu seng bosok.");
   }
 
   window.prosesPencarianKamus = async function () {
@@ -598,14 +644,14 @@ Format JSON:
       if (stateData) {
         stateData.classList.remove('hidden');
         stateData.innerHTML = `
-          <div class="p-6 rounded-2xl bg-rose-500/10 border border-rose-500/20 text-center space-y-3">
-            <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-400 mx-auto flex items-center justify-center">
+          <div class="p-6 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] text-center space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-[#1F1F1F] text-slate-400 mx-auto flex items-center justify-center">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
             </div>
-            <h4 class="text-sm font-bold text-rose-400">Gagal Memuat Hasil</h4>
-            <p class="text-xs text-slate-400 max-w-sm mx-auto">${err.message}</p>
+            <h4 class="text-sm font-bold text-white font-serif">Gagal Memuat Hasil</h4>
+            <p class="text-xs text-slate-400 max-w-sm mx-auto font-sans">${err.message}</p>
             <div class="pt-2">
-              <button onclick="window.prosesPencarianKamus()" class="px-3.5 py-1.5 rounded-xl bg-slate-800 text-xs font-bold text-sky-400 hover:text-white hover:bg-slate-700 transition">
+              <button onclick="window.prosesPencarianKamus()" class="px-3.5 py-1.5 rounded-xl bg-btn-bg text-btn-text text-xs font-bold hover:bg-white transition btn-primary font-mono">
                 Coba Lagi ➔
               </button>
             </div>
@@ -625,12 +671,12 @@ Format JSON:
     stateData.classList.remove('hidden');
 
     const contohHtml = (data.contoh_kalimat || []).map((c, i) => `
-      <div class="p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5 shadow-sm">
+      <div class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-1.5 shadow-sm">
         <div class="flex items-start justify-between gap-2">
           <p class="text-sm sm:text-base text-slate-900 dark:text-slate-100 font-medium leading-[2.5] tracking-wide">
             ${window.renderFuriganaKamus(c.jepang)}
           </p>
-          <button onclick="window.putarSuaraKamus('${(c.jepang || '').replace(/'/g, "\\'")}')" class="p-1.5 rounded-lg bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition shrink-0" title="Dengarkan Contoh">
+          <button onclick="window.putarSuaraKamus('${(c.jepang || '').replace(/'/g, "\\'")}')" class="p-1.5 rounded-lg bg-[#0F0F0F] border border-[#1F1F1F] text-slate-400 hover:text-white transition shrink-0" title="Dengarkan Contoh">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>
           </button>
         </div>
@@ -640,48 +686,48 @@ Format JSON:
 
     stateData.innerHTML = `
       <div class="space-y-4">
-        <div class="p-5 sm:p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="p-5 sm:p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] shadow-sm space-y-4">
           <div class="flex items-start justify-between gap-3">
             <div>
               <div class="flex items-baseline gap-2.5 flex-wrap">
-                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">${data.judul || queryAsli}</h2>
-                <span class="text-sm font-bold text-sky-400 font-mono">${data.bacaan || ""}</span>
+                <h2 class="text-3xl sm:text-4xl font-normal font-serif text-white tracking-tight">${data.judul || queryAsli}</h2>
+                <span class="text-sm font-semibold text-[#D4A373] font-mono">${data.bacaan || ""}</span>
                 ${data.romaji ? `<span class="text-xs text-slate-400 font-mono">(${data.romaji})</span>` : ''}
               </div>
               ${data.golongan ? `
-                <span class="inline-block mt-2 px-2.5 py-0.5 rounded-full bg-sky-500/10 text-sky-400 text-[10px] font-bold">
+                <span class="inline-block mt-2 px-2.5 py-0.5 rounded-full bg-[#C87D65] text-[#050505] text-[10px] font-mono font-bold">
                   ${data.golongan}
                 </span>
               ` : ''}
               ${data.sumber ? `
-                <span class="inline-flex items-center gap-1 mt-2 ml-1 px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[10px] font-bold border border-emerald-500/20">
-                  <svg class="w-3 h-3 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                <span class="inline-flex items-center gap-1 mt-2 ml-1 px-2.5 py-0.5 rounded-full bg-[#52A36E] text-[#050505] text-[10px] font-mono font-bold">
+                  <svg class="w-3 h-3 text-[#050505] shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
                   <span>${data.sumber}</span>
                 </span>
               ` : ''}
             </div>
 
-            <button onclick="window.putarSuaraKamus('${(data.judul || data.bacaan || queryAsli).replace(/'/g, "\\'")}')" class="p-2.5 rounded-2xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition shrink-0" title="Dengarkan Pengucapan">
+            <button onclick="window.putarSuaraKamus('${(data.judul || data.bacaan || queryAsli).replace(/'/g, "\\'")}')" class="p-2.5 rounded-2xl bg-[#14120E] border border-[#1F1F1F] hover:border-[#D4A373] text-[#EDEDED] hover:text-[#D4A373] transition shrink-0" title="Dengarkan Pengucapan">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>
             </button>
           </div>
 
-          <div class="p-4 rounded-2xl bg-white dark:bg-cardDark border border-slate-200 dark:border-slate-800">
-            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">ARTI / MAKNA:</span>
-            <p class="text-base font-black text-slate-900 dark:text-white leading-relaxed">${data.arti_utama || "-"}</p>
+          <div class="kamus-meaning-box p-4 rounded-2xl bg-[#12100E] border border-[#D4A373]/25">
+            <span class="text-[10px] font-bold text-[#C87D65] uppercase tracking-wider block mb-1 font-mono">ARTI / MAKNA:</span>
+            <p class="text-base font-medium text-slate-900 dark:text-white leading-relaxed font-sans">${data.arti_utama || "-"}</p>
           </div>
 
           ${data.rumus ? `
-            <div class="p-3.5 rounded-2xl bg-sky-500/5 border border-sky-500/20 space-y-1">
-              <span class="text-[10px] font-bold text-sky-400 uppercase tracking-wider block">RUMUS POLA:</span>
-              <p class="text-xs font-mono font-bold text-slate-800 dark:text-slate-200">${data.rumus}</p>
+            <div class="kamus-formula-box p-3.5 rounded-2xl bg-[#12100E] border border-[#D4A373]/20 space-y-1">
+              <span class="text-[10px] font-bold text-[#D4A373] uppercase tracking-wider block font-mono">RUMUS POLA:</span>
+              <p class="text-xs font-mono text-[#111111] dark:text-[#EDEDED] font-medium">${data.rumus}</p>
             </div>
           ` : ''}
 
           ${data.penjelasan ? `
             <div class="space-y-1 pt-1">
-              <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">PENJELASAN & NUANSA:</span>
-              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${data.penjelasan}</p>
+              <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block font-mono">PENJELASAN & NUANSA:</span>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-sans">${data.penjelasan}</p>
             </div>
           ` : ''}
         </div>
@@ -689,7 +735,7 @@ Format JSON:
         ${contohHtml ? `
           <div class="space-y-2 pt-2">
             <div class="flex items-center gap-1.5 px-1">
-              <span class="text-xs font-bold text-slate-900 dark:text-white">Contoh Penggunaan Kalimat</span>
+              <span class="text-xs font-bold text-[#52A36E]">Contoh Penggunaan Kalimat</span>
             </div>
             ${contohHtml}
           </div>

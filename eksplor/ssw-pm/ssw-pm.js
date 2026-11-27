@@ -3,13 +3,13 @@
 
   // Icons
   const ICONS = {
-    materi: `<svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>`,
-    kotoba: `<svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>`,
-    latihan: `<svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>`,
-    rumus: `<svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>`,
-    book: `<svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>`,
+    materi: `<svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>`,
+    kotoba: `<svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>`,
+    latihan: `<svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>`,
+    rumus: `<svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>`,
+    book: `<svg class="w-5 h-5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>`,
     chat: `<svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>`,
-    sound: `<svg class="w-4 h-4 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>`,
+    sound: `<svg class="w-4 h-4 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>`,
     check: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>`,
     close: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path></svg>`,
     arrowLeft: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>`,
@@ -17,11 +17,11 @@
     skip: `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>`,
     search: `<svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>`,
     timer: `<svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`,
-    award: `<svg class="w-8 h-8 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>`,
+    award: `<svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>`,
     alert: `<svg class="w-8 h-8 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>`,
     warningSm: `<svg class="w-4 h-4 text-rose-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>`,
-    lightbulb: `<svg class="w-3.5 h-3.5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.674M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>`,
-    clipboard: `<svg class="w-3.5 h-3.5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>`,
+    lightbulb: `<svg class="w-3.5 h-3.5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.674M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>`,
+    clipboard: `<svg class="w-3.5 h-3.5 text-white shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>`,
     clipboardRose: `<svg class="w-3.5 h-3.5 text-rose-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>`,
     info: `<svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`
   };
@@ -91,7 +91,7 @@
   window.renderFuriganaSSW = function (text) {
     if (!text) return "";
     let parsed = String(text);
-    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)[(（\[]([ぁ-んァ-ヶー]+)[)）\]]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] sm:text-[10px] text-sky-400 font-sans tracking-tight font-bold leading-none">$2</rt></ruby>');
+    parsed = parsed.replace(/([一-龯々仝〆〇ヶ]+)[(（\[]([ぁ-んァ-ヶー]+)[)）\]]/g, '<ruby class="mx-0.5 font-bold">$1<rt class="text-[9px] sm:text-[10px] text-[#8A8A8A] font-sans tracking-tight font-normal leading-none">$2</rt></ruby>');
     return parsed;
   };
 
@@ -194,18 +194,18 @@
 
     return `
       <div class="w-full max-w-4xl mx-auto px-1 pb-16 space-y-8 animate-in fade-in duration-200">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 gap-2">
-          <a href="/eksplor/" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 gap-2">
+          <a href="/eksplor/" class="px-3.5 py-1.5 rounded-xl bg-[#181818] border border-[#2A2A2A] hover:bg-[#8A5E35] hover:border-[#A67545] hover:text-[#FCEEE2] text-[#EDEDED] font-mono font-bold transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
             ${ICONS.arrowLeft} <span>Kembali ke Eksplor</span>
           </a>
-          <span class="px-3.5 py-1.5 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
+          <span class="px-3.5 py-1.5 rounded-xl bg-[#D4A373] text-[#050505] text-xs font-mono font-black tracking-wide shrink-0 whitespace-nowrap shadow-sm">
             SSW 1 飲食料品製造業
           </span>
         </div>
 
         <div class="text-center space-y-2">
           <h2 class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 dark:text-white tracking-tight">
-            Modul SSW <span class="text-sky-400">Pengolahan Makanan</span>
+            Modul SSW <span class="text-[#D4A373] font-serif">Pengolahan Makanan</span>
           </h2>
           <p class="text-xs sm:text-sm text-slate-400 max-w-lg mx-auto leading-relaxed">
             Kurikulum resmi OTAFF revisi terbaru, ${totalKotoba} master kosakata teknis pabrik, dan ${totalSoal} latihan simulasi ujian.
@@ -213,57 +213,57 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-1">
-          <div onclick="window.bukaMenuSSW('materi')" class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800/90 hover:border-sky-500 cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
+          <div onclick="window.bukaMenuSSW('materi')" class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-2xl bg-sky-500/10 flex items-center justify-center mb-3 group-hover:bg-sky-500/20 transition">
+              <div class="w-11 h-11 rounded-2xl bg-[#C87D65] text-[#FFFFFF] flex items-center justify-center mb-3 shadow-md font-black">
                 ${ICONS.materi}
               </div>
-              <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Materi Belajar</h4>
+              <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#C87D65] transition">Materi Belajar</h4>
               <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
                 Kurikulum 5 Bab: Sanitasi, HACCP, Pengendalian Bahaya, K3, dan SOP Manufaktur.
               </p>
             </div>
-            <span class="mt-4 text-xs text-sky-400 font-bold inline-flex items-center gap-1 group-hover:translate-x-1 transition">Buka Materi →</span>
+            <span class="mt-4 text-xs text-white font-bold inline-flex items-center gap-1"><span class="text-[#C87D65] font-medium group-hover:translate-x-0.5 inline-block transition">Buka Materi →</span></span>
           </div>
 
-          <div onclick="window.bukaMenuSSW('kotoba')" class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800/90 hover:border-sky-500 cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
+          <div onclick="window.bukaMenuSSW('kotoba')" class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-2xl bg-sky-500/10 flex items-center justify-center mb-3 group-hover:bg-sky-500/20 transition">
+              <div class="w-11 h-11 rounded-2xl bg-[#52A36E] text-[#050505] flex items-center justify-center mb-3 shadow-md font-black">
                 ${ICONS.kotoba}
               </div>
-              <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Kosakata (Kotoba)</h4>
+              <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#52A36E] transition">Kosakata (Kotoba)</h4>
               <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
                 ${totalKotoba} Kosakata teknis industri makanan dan istilah ujian. Mode Flashcard & Buku.
               </p>
             </div>
-            <span class="mt-4 text-xs text-sky-400 font-bold inline-flex items-center gap-1 group-hover:translate-x-1 transition">Buka Kotoba →</span>
+            <span class="mt-4 text-xs text-white font-bold inline-flex items-center gap-1"><span class="text-[#52A36E] font-medium group-hover:translate-x-0.5 inline-block transition">Buka Kotoba →</span></span>
           </div>
 
-          <div onclick="window.bukaMenuSSW('latihan')" class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800/90 hover:border-sky-500 cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
+          <div onclick="window.bukaMenuSSW('latihan')" class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition text-left group shadow-sm flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-2xl bg-sky-500/10 flex items-center justify-center mb-3 group-hover:bg-sky-500/20 transition">
+              <div class="w-11 h-11 rounded-2xl bg-[#D4A373] text-[#050505] flex items-center justify-center mb-3 shadow-md font-black">
                 ${ICONS.latihan}
               </div>
-              <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Latihan Soal</h4>
+              <h4 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#D4A373] transition">Latihan Soal</h4>
               <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
                 ${totalSoal} Soal simulasi ujian Tokutei Ginou dengan pilihan ganda A/B/C/D & pembahasan.
               </p>
             </div>
-            <span class="mt-4 text-xs text-sky-400 font-bold inline-flex items-center gap-1 group-hover:translate-x-1 transition">Mulai Latihan →</span>
+            <span class="mt-4 text-xs text-white font-bold inline-flex items-center gap-1"><span class="text-[#D4A373] font-medium group-hover:translate-x-0.5 inline-block transition">Mulai Latihan →</span></span>
           </div>
         </div>
 
-        <div onclick="window.bukaMenuSSW('rumus')" class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between group shadow-sm">
+        <div onclick="window.bukaMenuSSW('rumus')" class="p-4 sm:p-5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between group shadow-sm">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center shrink-0 group-hover:bg-sky-500/20 transition">
+            <div class="w-10 h-10 rounded-xl bg-[#5EB8C0] text-[#050505] flex items-center justify-center shrink-0 shadow-md font-black">
               ${ICONS.rumus}
             </div>
             <div>
-              <h5 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Rumus & Hitungan Produksi</h5>
+              <h5 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-white transition">Rumus & Hitungan Produksi</h5>
               <p class="text-xs text-slate-400 mt-0.5">Kalkulator pengenceran klorin (NaClO), yield rate, defect rate, & jam mesin.</p>
             </div>
           </div>
-          <span class="text-xs font-bold text-sky-400 shrink-0 inline-flex items-center gap-1 group-hover:translate-x-1 transition">Buka Rumus →</span>
+          <span class="text-xs font-bold text-white shrink-0 inline-flex items-center gap-1"><span class="text-[#5EB8C0] font-bold group-hover:translate-x-0.5 inline-block transition">Buka Rumus →</span></span>
         </div>
       </div>
     `;
@@ -378,47 +378,47 @@
     const cleanTTS = String(contoh).replace(/\[[^\]]+\]/g, '').replace(/<[^>]+>/g, '').trim();
     const renderedContoh = window.renderFuriganaSSW(contoh);
 
-    const furiItem = item.furigana ? `<rt class="text-[9px] sm:text-[10px] text-sky-400 font-bold">${item.furigana}</rt>` : '';
+    const furiItem = item.furigana ? `<rt class="text-[9px] sm:text-[10px] text-[#8A8A8A] font-normal">${item.furigana}</rt>` : '';
     const rubyItem = `<ruby class="font-bold text-slate-900 dark:text-white text-base">${item.kanji}${furiItem}</ruby>`;
 
     const modalHtml = `
       <div id="ssw-modal-contoh" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 animate-in fade-in duration-150">
-        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-lg p-5 sm:p-6 space-y-4 shadow-2xl">
-          <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
+        <div class="bg-[#0F0F0F] border border-[#1F1F1F] rounded-3xl w-full max-w-lg p-5 sm:p-6 space-y-4 shadow-2xl">
+          <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3">
             <div class="flex items-center gap-2">
-              <span class="text-xs font-black px-2.5 py-0.5 rounded-lg bg-sky-500/10 text-sky-400 inline-flex items-center gap-1">
+              <span class="text-xs font-black px-2.5 py-0.5 rounded-lg bg-[#1F1F1F] text-[#EDEDED] inline-flex items-center gap-1">
                 ${ICONS.chat} <span>Contoh Penggunaan</span>
               </span>
               <span class="text-xs font-bold text-slate-400 font-mono">#${item.id}</span>
             </div>
-            <button onclick="document.getElementById('ssw-modal-contoh').remove()" class="w-7 h-7 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition">
+            <button onclick="document.getElementById('ssw-modal-contoh').remove()" class="w-7 h-7 rounded-xl bg-[#1F1F1F] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition">
               ${ICONS.close}
             </button>
           </div>
 
           <div class="space-y-3.5">
-            <div class="inline-flex items-center flex-wrap gap-2 px-3 py-1.5 rounded-xl bg-sky-500/10 border border-sky-500/20">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400">Kosakata:</span>
+            <div class="inline-flex items-center flex-wrap gap-2 px-3 py-1.5 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F]">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED]">Kosakata:</span>
               <span class="inline-flex items-center gap-1.5">${rubyItem}</span>
               <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">(${item.arti})</span>
             </div>
 
-            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/60 flex items-start justify-between gap-3">
+            <div class="p-4 rounded-2xl bg-[#1F1F1F]/60 border border-[#1F1F1F]/60 flex items-start justify-between gap-3">
               <div class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-[2.8] sm:leading-[3] tracking-wide break-words flex-1">
                 ${renderedContoh}
               </div>
-              <button onclick="window.bicaraJepangSSW('${cleanTTS.replace(/'/g, "\\'")}')" class="p-2.5 rounded-xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition shrink-0 shadow-sm mt-1" title="Dengarkan Suara">
+              <button onclick="window.bicaraJepangSSW('${cleanTTS.replace(/'/g, "\\'")}')" class="p-2.5 rounded-xl bg-[#1F1F1F] text-[#EDEDED] hover:bg-white hover:text-black transition shrink-0 shadow-sm mt-1" title="Dengarkan Suara">
                 ${ICONS.sound}
               </button>
             </div>
 
-            <div class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 space-y-1">
+            <div class="p-3.5 rounded-2xl bg-slate-100/80 bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 space-y-1">
               <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Arti Bahasa Indonesia:</span>
               <p class="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 leading-relaxed">${arti}</p>
             </div>
           </div>
 
-          <button onclick="document.getElementById('ssw-modal-contoh').remove()" class="w-full py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold transition shadow-md shadow-sky-500/20">
+          <button onclick="document.getElementById('ssw-modal-contoh').remove()" class="w-full py-2.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-bold transition shadow-md shadow-sm">
             Tutup
           </button>
         </div>
@@ -433,9 +433,9 @@
 
     const modalHtml = `
       <div id="ssw-modal-skema" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 animate-in fade-in duration-150" onclick="if(event.target === this) this.remove()">
-        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+        <div class="bg-[#0F0F0F] border border-[#1F1F1F] rounded-3xl w-full max-w-xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
           
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 p-4 sm:p-5 shrink-0">
+          <div class="flex items-center justify-between border-b border-[#1F1F1F] p-4 sm:p-5 shrink-0">
             <div class="flex items-center gap-2.5">
               <span class="w-9 h-9 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0">
                 ${ICONS.info}
@@ -445,7 +445,7 @@
                 <p class="text-[11px] text-slate-400">Pengolahan Makanan (飲食料品製造業 特定技能1号 技能測定試験)</p>
               </div>
             </div>
-            <button onclick="document.getElementById('ssw-modal-skema').remove()" class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition shrink-0">
+            <button onclick="document.getElementById('ssw-modal-skema').remove()" class="w-8 h-8 rounded-xl bg-[#1F1F1F] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition shrink-0">
               ${ICONS.close}
             </button>
           </div>
@@ -453,24 +453,24 @@
           <div class="p-4 sm:p-6 overflow-y-auto space-y-5 custom-scroll text-xs">
             
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-              <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-center space-y-0.5">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-center space-y-0.5">
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Total Soal</span>
-                <span class="text-lg font-black text-sky-500">40 Soal</span>
+                <span class="text-lg font-black text-white">40 Soal</span>
                 <span class="text-[10px] text-slate-500 dark:text-slate-400 block">Pilihan Ganda CBT</span>
               </div>
-              <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-center space-y-0.5">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-center space-y-0.5">
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Waktu Ujian</span>
                 <span class="text-lg font-black text-amber-500">80 Menit</span>
                 <span class="text-[10px] text-slate-500 dark:text-slate-400 block">±2 Menit / Soal</span>
               </div>
-              <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-center space-y-0.5">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-center space-y-0.5">
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Passing Grade</span>
-                <span class="text-lg font-black text-emerald-500">Min. 65%</span>
+                <span class="text-lg font-black text-white">Min. 65%</span>
                 <span class="text-[10px] text-slate-500 dark:text-slate-400 block">Benar ≥ 26 Soal</span>
               </div>
-              <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-center space-y-0.5">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-center space-y-0.5">
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Bahasa Ujian</span>
-                <span class="text-lg font-black text-purple-400">Furigana</span>
+                <span class="text-lg font-black text-white">Furigana</span>
                 <span class="text-[10px] text-slate-500 dark:text-slate-400 block">Ada Bacaan Kanji</span>
               </div>
             </div>
@@ -478,32 +478,32 @@
             <div class="space-y-3">
               <h4 class="text-xs font-black uppercase tracking-wider text-slate-400">Pembagian Komposisi Soal</h4>
               
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/60 space-y-2">
-                <div class="flex items-center justify-between gap-2 border-b border-slate-200/60 dark:border-slate-700/60 pb-2">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F]/60 border border-[#1F1F1F]/60 space-y-2">
+                <div class="flex items-center justify-between gap-2 border-b border-slate-200/60 border-[#1F1F1F]/60 pb-2">
                   <div class="flex items-center gap-2">
-                    <span class="px-2 py-0.5 rounded-lg bg-sky-500/10 text-sky-400 font-bold text-[11px]">1. 学科試験</span>
+                    <span class="px-2 py-0.5 rounded-lg bg-[#1F1F1F] text-[#8A8A8A] font-normal text-[11px]">1. 学科試験</span>
                     <span class="font-bold text-slate-900 dark:text-white text-xs">Ujian Teori & Pengetahuan</span>
                   </div>
-                  <span class="text-[11px] font-extrabold text-sky-400">± 30 Soal</span>
+                  <span class="text-[11px] font-extrabold text-[#EDEDED]">± 30 Soal</span>
                 </div>
                 <ul class="space-y-1.5 text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
                   <li class="flex items-start gap-1.5">
-                    <span class="text-sky-400 shrink-0 mt-0.5 font-bold">•</span>
+                    <span class="text-white shrink-0 mt-0.5 font-bold">•</span>
                     <span><b>Sanitasi Umum & HACCP:</b> Kebersihan diri, 7 prinsip HACCP, bakteri/virus penyebab keracunan makanan (Salmonella, Norovirus, Campylobacter, dll.), dan batas suhu bahaya 10°C–60°C.</span>
                   </li>
                   <li class="flex items-start gap-1.5">
-                    <span class="text-sky-400 shrink-0 mt-0.5 font-bold">•</span>
+                    <span class="text-white shrink-0 mt-0.5 font-bold">•</span>
                     <span><b>Keselamatan Kerja & KYT:</b> Penerapan 5S (Seiri, Seiton, Seiso, Seiketsu, Shitsuke), Kiken Yochi Training (analisis bahaya), APD, dan aturan pakaian kerja pabrik.</span>
                   </li>
                   <li class="flex items-start gap-1.5">
-                    <span class="text-sky-400 shrink-0 mt-0.5 font-bold">•</span>
+                    <span class="text-white shrink-0 mt-0.5 font-bold">•</span>
                     <span><b>Manajemen Operasional Pabrik:</b> Penanganan 7 bahan alergen wajib, pencegahan kontaminasi silang, penerimaan bahan baku, dan rotasi stok FIFO.</span>
                   </li>
                 </ul>
               </div>
 
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/60 space-y-2">
-                <div class="flex items-center justify-between gap-2 border-b border-slate-200/60 dark:border-slate-700/60 pb-2">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F]/60 border border-[#1F1F1F]/60 space-y-2">
+                <div class="flex items-center justify-between gap-2 border-b border-slate-200/60 border-[#1F1F1F]/60 pb-2">
                   <div class="flex items-center gap-2">
                     <span class="px-2 py-0.5 rounded-lg bg-amber-500/10 text-amber-500 dark:text-amber-400 font-bold text-[11px]">2. 実技試験</span>
                     <span class="font-bold text-slate-900 dark:text-white text-xs">Ujian Praktek Tertulis (Kasus)</span>
@@ -523,24 +523,24 @@
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 space-y-2">
-              <h4 class="text-xs font-black text-sky-400 flex items-center gap-1.5">
+            <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] space-y-2">
+              <h4 class="text-xs font-black text-[#EDEDED] flex items-center gap-1.5">
                 ${ICONS.lightbulb} <span>Strategi Sukses Ujian OTAFF</span>
               </h4>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] text-slate-600 dark:text-slate-300">
-                <div class="p-2.5 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/50 dark:border-slate-800">
+                <div class="p-2.5 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F]">
                   <b class="text-slate-900 dark:text-white block mb-0.5">1. Perhatikan Kata Kunci Soal</b>
                   Pastikan membaca apakah soal meminta pilihan yang <b>Benar (正しい)</b> atau yang <b>Salah / Tidak Tepat (誤っている / 不適切)</b>.
                 </div>
-                <div class="p-2.5 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/50 dark:border-slate-800">
+                <div class="p-2.5 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F]">
                   <b class="text-slate-900 dark:text-white block mb-0.5">2. Alokasikan Waktu 2 Menit/Soal</b>
                   Dengan 80 menit untuk 40 soal, jika ada soal yang membingungkan segera lewati dan kerjakan yang lebih mudah terlebih dahulu.
                 </div>
-                <div class="p-2.5 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/50 dark:border-slate-800">
+                <div class="p-2.5 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F]">
                   <b class="text-slate-900 dark:text-white block mb-0.5">3. Kuasai Istilah Kotoba</b>
                   Hafalkan kosakata spesifik seperti <i>Datsuryū</i> (melepas pakaian), <i>Sakkin</i> (sterilisasi), <i>Bishōbutsu</i> (mikroorganisme).
                 </div>
-                <div class="p-2.5 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/50 dark:border-slate-800">
+                <div class="p-2.5 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F]">
                   <b class="text-slate-900 dark:text-white block mb-0.5">4. Kuasai Rumus Produksi</b>
                   Kuasai logika matematika 4 rumus pabrik di menu Kalkulator Produksi agar bisa mengamankan poin hitungan tanpa panik.
                 </div>
@@ -549,8 +549,8 @@
 
           </div>
 
-          <div class="border-t border-slate-200 dark:border-slate-800 p-4 sm:p-5 bg-slate-50/50 dark:bg-slate-900/50 shrink-0 flex items-center justify-end gap-2">
-            <button onclick="document.getElementById('ssw-modal-skema').remove()" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold transition shadow-md shadow-sky-500/20">
+          <div class="border-t border-[#1F1F1F] p-4 sm:p-5 bg-[#0F0F0F] shrink-0 flex items-center justify-end gap-2">
+            <button onclick="document.getElementById('ssw-modal-skema').remove()" class="px-5 py-2.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-bold transition shadow-md shadow-sm">
               Mengerti & Siap Simulasi
             </button>
           </div>
@@ -598,46 +598,46 @@
   function renderKotobaMenu() {
     return `
       <div class="w-full max-w-md lg:max-w-3xl mx-auto px-1 pb-16 animate-in fade-in duration-150">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-5">
-          <button onclick="window.bukaMenuSSW('hub')" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-5">
+          <button onclick="window.bukaMenuSSW('hub')" class="px-3.5 py-1.5 rounded-xl bg-[#181818] border border-[#2A2A2A] hover:bg-[#8A5E35] hover:border-[#A67545] hover:text-[#FCEEE2] text-[#EDEDED] font-mono font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
             <span>←</span> <span>Kembali</span>
           </button>
-          <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold whitespace-nowrap">SSW Pengolahan Makanan</span>
+          <span class="px-3 py-1 rounded-full bg-[#1F1F1F] text-[#EDEDED] text-xs font-bold whitespace-nowrap">SSW Pengolahan Makanan</span>
         </div>
 
-        <div onclick="window.bukaModeBukuSSW()" class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group mb-6">
+        <div onclick="window.bukaModeBukuSSW()" class="p-4 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group mb-6">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center text-sky-400 shrink-0 group-hover:bg-sky-500/20 transition">
+            <div class="w-10 h-10 rounded-xl bg-[#1F1F1F] flex items-center justify-center text-white shrink-0 group-hover:bg-[#1F1F1F] transition">
               ${ICONS.book}
             </div>
             <div>
-              <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Mode Buku</h4>
+              <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-white transition">Mode Buku</h4>
               <p class="text-[11px] text-slate-400">Semua Bab 1 - 5</p>
             </div>
           </div>
-          <span class="text-xs font-bold text-sky-400">Buka →</span>
+          <span class="text-xs font-bold text-[#EDEDED]">Buka →</span>
         </div>
 
         <div class="relative flex py-2 items-center mb-4">
-          <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+          <div class="flex-grow border-t border-[#1F1F1F]"></div>
           <span class="flex-shrink mx-4 text-[10px] font-bold text-slate-400 uppercase tracking-wider">FLASHCARD BAB SPESIFIK</span>
-          <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+          <div class="flex-grow border-t border-[#1F1F1F]"></div>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
           ${[1, 2, 3, 4, 5].map(b => `
-            <div onclick="window.pilihBabKotobaSSW(${b})" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group">
+            <div onclick="window.pilihBabKotobaSSW(${b})" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group">
               <div>
-                <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Bab ${b}</h4>
+                <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-white transition">Bab ${b}</h4>
               </div>
-              <span class="text-xs font-bold text-sky-400">Pilih →</span>
+              <span class="text-xs font-bold text-[#EDEDED]">Pilih →</span>
             </div>
           `).join('')}
-          <div onclick="window.pilihBabKotobaSSW(0)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between shadow-sm group">
+          <div onclick="window.pilihBabKotobaSSW(0)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between shadow-sm group">
             <div>
-              <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition">Semua Bab</h4>
+              <h4 class="text-xs font-black text-slate-900 dark:text-white group-hover:text-white transition">Semua Bab</h4>
             </div>
-            <span class="text-xs font-bold text-sky-400">Pilih →</span>
+            <span class="text-xs font-bold text-[#EDEDED]">Pilih →</span>
           </div>
         </div>
       </div>
@@ -653,58 +653,58 @@
 
     return `
       <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16 animate-in fade-in duration-150">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 mb-5">
-          <button onclick="window.bukaKotobaMenuSSW()" class="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 mb-5">
+          <button onclick="window.bukaKotobaMenuSSW()" class="px-3.5 py-1.5 rounded-xl bg-[#181818] border border-[#2A2A2A] hover:bg-[#8A5E35] hover:border-[#A67545] hover:text-[#FCEEE2] text-[#EDEDED] font-mono font-bold transition flex items-center gap-1.5 text-xs shadow-sm">
             <span>←</span> <span>Kembali</span>
           </button>
-          <span class="px-3 py-1 rounded-full bg-sky-500/10 text-sky-400 text-xs font-bold whitespace-nowrap">${babTitle}</span>
+          <span class="px-3 py-1 rounded-full bg-[#1F1F1F] text-[#EDEDED] text-xs font-bold whitespace-nowrap">${babTitle}</span>
         </div>
 
         <div class="mb-5">
-          <div onclick="window.bukaModeBukuSSW()" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 cursor-pointer transition flex items-center justify-between gap-3 shadow-sm group">
+          <div onclick="window.bukaModeBukuSSW()" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white cursor-pointer transition flex items-center justify-between gap-3 shadow-sm group">
             <div class="flex items-center gap-3 min-w-0">
-              <div class="w-10 h-10 rounded-xl bg-sky-500/10 flex items-center justify-center shrink-0 group-hover:bg-sky-500/20 transition">
+              <div class="w-10 h-10 rounded-xl bg-[#1F1F1F] flex items-center justify-center shrink-0 group-hover:bg-[#1F1F1F] transition">
                 ${ICONS.book}
               </div>
-              <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-sky-400 transition whitespace-nowrap">Mode Buku</h4>
+              <h4 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-white transition whitespace-nowrap">Mode Buku</h4>
             </div>
-            <span class="text-xs font-bold text-sky-400 shrink-0 pr-1">Buka →</span>
+            <span class="text-xs font-bold text-white shrink-0 pr-1">Buka →</span>
           </div>
         </div>
 
         <div class="relative flex py-2 items-center mb-4">
-          <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+          <div class="flex-grow border-t border-[#1F1F1F]"></div>
           <span class="flex-shrink mx-4 text-[10px] font-bold text-slate-400 uppercase tracking-wider">Atau Sesi Flashcard</span>
-          <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+          <div class="flex-grow border-t border-[#1F1F1F]"></div>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-4">
-          <button onclick="window.mulaiFlashcardPorsiSSW(10)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-            <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">10</span>
+          <button onclick="window.mulaiFlashcardPorsiSSW(10)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+            <span class="text-xl font-black text-[#EDEDED] group-hover:scale-105 transition block">10</span>
             <span class="text-[10px] text-slate-400 mt-0.5 block">Item</span>
           </button>
-          <button onclick="window.mulaiFlashcardPorsiSSW(20)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-            <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">20</span>
+          <button onclick="window.mulaiFlashcardPorsiSSW(20)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+            <span class="text-xl font-black text-[#EDEDED] group-hover:scale-105 transition block">20</span>
             <span class="text-[10px] text-slate-400 mt-0.5 block">Item</span>
           </button>
-          <button onclick="window.mulaiFlashcardPorsiSSW(50)" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-            <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">50</span>
+          <button onclick="window.mulaiFlashcardPorsiSSW(50)" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+            <span class="text-xl font-black text-[#EDEDED] group-hover:scale-105 transition block">50</span>
             <span class="text-[10px] text-slate-400 mt-0.5 block">Item</span>
           </button>
-          <button onclick="window.mulaiFlashcardPorsiSSW('semua')" class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500 font-bold text-center transition group shadow-sm">
-            <span class="text-xl font-black text-sky-400 group-hover:scale-105 transition block">Semua</span>
+          <button onclick="window.mulaiFlashcardPorsiSSW('semua')" class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] hover:border-white font-bold text-center transition group shadow-sm">
+            <span class="text-xl font-black text-[#EDEDED] group-hover:scale-105 transition block">Semua</span>
             <span class="text-[10px] text-slate-400 mt-0.5 block">${belumHafal} Belum Hafal</span>
           </button>
         </div>
 
-        <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
+        <div class="p-3.5 rounded-2xl bg-[#0F0F0F] border border-[#1F1F1F] flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
           <div class="text-center sm:text-left">
             <h4 class="text-xs font-bold text-slate-900 dark:text-white whitespace-nowrap">Atur Jumlah Bebas</h4>
             <p class="text-[10px] text-slate-400 whitespace-nowrap">Ketik porsi materi sesi ini.</p>
           </div>
           <div class="flex items-center gap-2 w-full sm:w-auto">
-            <input type="number" id="input-custom-porsi-ssw" min="1" max="${pool.length || 1}" placeholder="15" onkeydown="if(event.key==='Enter') window.mulaiCustomPorsiSSW()" class="w-full sm:w-28 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-center focus:outline-none focus:border-sky-500 transition shadow-inner">
-            <button onclick="window.mulaiCustomPorsiSSW()" class="px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold transition shadow-sm whitespace-nowrap">
+            <input type="number" id="input-custom-porsi-ssw" min="1" max="${pool.length || 1}" placeholder="15" onkeydown="if(event.key==='Enter') window.mulaiCustomPorsiSSW()" class="w-full sm:w-28 px-3 py-1.5 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-center focus:outline-none focus:border-white transition shadow-inner">
+            <button onclick="window.mulaiCustomPorsiSSW()" class="px-3.5 py-1.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-bold transition shadow-sm whitespace-nowrap">
               Mulai →
             </button>
           </div>
@@ -720,17 +720,17 @@
     if (list.length === 0) {
       return `
         <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16 text-center space-y-4">
-          <div class="p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
-            <div class="w-12 h-12 rounded-2xl bg-sky-500/10 text-sky-400 flex items-center justify-center mx-auto">
+          <div class="p-8 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#1F1F1F] text-[#EDEDED] flex items-center justify-center mx-auto">
               ${ICONS.award}
             </div>
             <h4 class="text-lg font-black text-slate-900 dark:text-white">Target Sesi Tuntas!</h4>
             <p class="text-xs text-slate-400">Seluruh target materi pada sesi ini telah dipelajari.</p>
             <div class="pt-3 flex items-center justify-center gap-2">
-              <button onclick="window.pilihBabKotobaSSW(window.stateSSW.kotoba.babFilter)" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-bold text-xs shadow-md transition">
+              <button onclick="window.pilihBabKotobaSSW(window.stateSSW.kotoba.babFilter)" class="px-5 py-2.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium font-bold text-xs shadow-md transition">
                 + Porsi Baru
               </button>
-              <button onclick="window.bukaModeBukuSSW()" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-300 font-bold text-xs transition">
+              <button onclick="window.bukaModeBukuSSW()" class="px-4 py-2.5 rounded-xl bg-[#1F1F1F] text-slate-300 font-bold text-xs transition">
                 Mode Buku
               </button>
             </div>
@@ -744,18 +744,18 @@
 
     return `
       <div class="w-full max-w-md lg:max-w-2xl mx-auto px-1 pb-16 animate-in fade-in duration-150">
-        <div class="border-b border-slate-200 dark:border-slate-800 pb-2.5 mb-3 space-y-2">
+        <div class="border-b border-[#1F1F1F] pb-2.5 mb-3 space-y-2">
           <div class="flex items-center justify-between">
-            <button onclick="window.pilihBabKotobaSSW(window.stateSSW.kotoba.babFilter)" class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition text-xs">
+            <button onclick="window.pilihBabKotobaSSW(window.stateSSW.kotoba.babFilter)" class="px-2.5 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition text-xs">
               ← Selesai
             </button>
-            <button onclick="window.bukaModeBukuSSW()" class="px-3 py-1.5 rounded-xl bg-sky-500/10 hover:bg-sky-500 hover:text-white text-sky-400 font-bold transition text-xs border border-sky-500/20 inline-flex items-center gap-1.5 whitespace-nowrap">
+            <button onclick="window.bukaModeBukuSSW()" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#8A8A8A] font-normal transition text-xs border border-[#1F1F1F] inline-flex items-center gap-1.5 whitespace-nowrap">
               ${ICONS.book} <span>Mode Buku</span>
             </button>
           </div>
 
           <div class="flex items-center justify-between text-xs pt-0.5">
-            <button onclick="window.toggleLihatSudahHafalSSW()" class="px-2.5 py-1 rounded-lg text-[10px] font-bold border transition flex items-center gap-1.5 ${k.modelLihatSudahHafal ? 'bg-sky-500/15 border-sky-500/40 text-sky-400 hover:bg-sky-500/25' : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400 hover:text-white'}">
+            <button onclick="window.toggleLihatSudahHafalSSW()" class="px-2.5 py-1 rounded-lg text-[10px] font-bold border transition flex items-center gap-1.5 ${k.modelLihatSudahHafal ? 'bg-[#1F1F1F] border-white/40 text-[#EDEDED] hover:bg-white hover:text-black/25' : 'bg-[#1F1F1F] border-[#1F1F1F] text-slate-400 hover:text-white'}">
               <span>${k.modelLihatSudahHafal ? '← Belum Hafal' : 'Lihat Sudah Hafal'}</span>
               <span class="px-1.5 py-0.2 rounded bg-black/20 text-[9px] font-mono">
                 ${k.modelLihatSudahHafal ? list.length : k.idHafal.length}
@@ -765,10 +765,10 @@
           </div>
         </div>
 
-        <div onclick="window.toggleFlipCardSSW()" class="p-6 lg:p-10 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center relative shadow-md min-h-[190px] flex flex-col justify-center items-center cursor-pointer select-none group transition hover:border-sky-500/40">
+        <div onclick="window.toggleFlipCardSSW()" class="p-6 lg:p-10 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] text-center relative shadow-md min-h-[190px] flex flex-col justify-center items-center cursor-pointer select-none group transition hover:border-white/40">
           <span class="absolute top-3.5 left-4 text-xs font-mono font-bold text-slate-500">#${curr.id}</span>
 
-          <button onclick="event.stopPropagation(); window.bicaraJepangSSW('${curr.kanji.replace(/'/g, "\\'")}')" class="absolute top-3.5 right-4 p-1.5 rounded-lg bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Dengarkan Suara">
+          <button onclick="event.stopPropagation(); window.bicaraJepangSSW('${curr.kanji.replace(/'/g, "\\'")}')" class="absolute top-3.5 right-4 p-1.5 rounded-lg bg-[#1F1F1F] text-[#EDEDED] hover:bg-white hover:text-black transition" title="Dengarkan Suara">
             ${ICONS.sound}
           </button>
 
@@ -776,11 +776,11 @@
             ${curr.kanji}
           </h2>
 
-          <p class="text-xs font-bold text-sky-400 mt-1.5 font-mono transition ${k.sembunyiBaca ? 'blur-sm filter' : ''}">
+          <p class="text-xs font-bold text-[#EDEDED] mt-1.5 font-mono transition ${k.sembunyiBaca ? 'blur-sm filter' : ''}">
             ${curr.furigana}
           </p>
 
-          <div class="mt-3 pt-3 border-t border-slate-200 dark:border-slate-800 w-full max-w-xs">
+          <div class="mt-3 pt-3 border-t border-[#1F1F1F] w-full max-w-xs">
             <p class="text-xs lg:text-sm font-bold text-slate-700 dark:text-slate-200 transition ${k.sembunyiArti ? 'blur-sm filter' : ''}">
               ${curr.arti}
             </p>
@@ -788,30 +788,30 @@
         </div>
 
         <div class="grid grid-cols-4 gap-1.5 mt-2.5">
-          <button onclick="window.toggleSensorKotobaSSW('kanji')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${k.sembunyiKanji ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+          <button onclick="window.toggleSensorKotobaSSW('kanji')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${k.sembunyiKanji ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
             <span>Kanji</span>
           </button>
-          <button onclick="window.toggleSensorKotobaSSW('baca')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${k.sembunyiBaca ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+          <button onclick="window.toggleSensorKotobaSSW('baca')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${k.sembunyiBaca ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
             <span>Furigana</span>
           </button>
-          <button onclick="window.toggleSensorKotobaSSW('arti')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${k.sembunyiArti ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+          <button onclick="window.toggleSensorKotobaSSW('arti')" class="h-9 rounded-xl border text-[11px] font-bold transition flex items-center justify-center ${k.sembunyiArti ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
             <span>Arti</span>
           </button>
-          <button onclick="window.bukaModalContohSSW(window.stateSSW.kotoba.daftarFlashcard[window.stateSSW.kotoba.indeksFlashcard])" class="h-9 px-2 rounded-xl border border-sky-500/30 text-sky-400 text-[11px] font-bold transition hover:bg-sky-500/20 flex items-center justify-center gap-1.5">
+          <button onclick="window.bukaModalContohSSW(window.stateSSW.kotoba.daftarFlashcard[window.stateSSW.kotoba.indeksFlashcard])" class="h-9 px-2 rounded-xl border border-white/30 text-[#EDEDED] text-[11px] font-bold transition hover:bg-[#1F1F1F] flex items-center justify-center gap-1.5">
             ${ICONS.chat}
             <span>Contoh</span>
           </button>
         </div>
 
         <div class="flex items-center gap-2 pt-3">
-          <button onclick="window.gantiKartuFlashcardSSW(-1)" class="w-12 h-11 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition shadow-sm flex items-center justify-center shrink-0">
+          <button onclick="window.gantiKartuFlashcardSSW(-1)" class="w-12 h-11 rounded-2xl bg-[#1F1F1F] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition shadow-sm flex items-center justify-center shrink-0">
             ${ICONS.arrowLeft}
           </button>
-          <button onclick="window.toggleTandaHafalSSW(${curr.id})" class="flex-1 h-11 rounded-2xl font-bold text-xs transition shadow-sm flex items-center justify-center gap-1.5 ${isHafal ? 'bg-sky-500 hover:bg-sky-600 text-white' : 'bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-300'}">
+          <button onclick="window.toggleTandaHafalSSW(${curr.id})" class="flex-1 h-11 rounded-2xl font-bold text-xs transition shadow-sm flex items-center justify-center gap-1.5 ${isHafal ? 'bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium' : 'bg-[#1F1F1F] hover:bg-white hover:text-black text-slate-700 dark:text-slate-300'}">
             ${ICONS.check}
             <span>${isHafal ? 'Sudah Ditandai Hafal' : 'Tandai Hafal'}</span>
           </button>
-          <button onclick="window.gantiKartuFlashcardSSW(1)" class="w-12 h-11 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition shadow-sm flex items-center justify-center shrink-0">
+          <button onclick="window.gantiKartuFlashcardSSW(1)" class="w-12 h-11 rounded-2xl bg-[#1F1F1F] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition shadow-sm flex items-center justify-center shrink-0">
             ${ICONS.arrowRight}
           </button>
         </div>
@@ -828,41 +828,41 @@
 
     return `
       <div class="w-full max-w-4xl mx-auto px-1 pb-16 space-y-5 animate-in fade-in duration-150">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 gap-2">
-          <button onclick="window.bukaKotobaMenuSSW()" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 gap-2">
+          <button onclick="window.bukaKotobaMenuSSW()" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
             <span>←</span> <span>Kembali</span>
           </button>
-          <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
+          <span class="px-3 py-1 rounded-full bg-[#1F1F1F] border border-[#1F1F1F] text-[#EDEDED] text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
             Mode Buku (${list.length})
           </span>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
           <div class="md:col-span-8 flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
-            <button onclick="window.stateSSW.kotoba.babFilter = 0; window.renderSSW();" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${k.babFilter === 0 ? 'bg-sky-500 border-sky-500 text-white' : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-400 hover:text-slate-200'}">
+            <button onclick="window.stateSSW.kotoba.babFilter = 0; window.renderSSW();" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${k.babFilter === 0 ? 'bg-white border-white text-black font-mono font-medium' : 'bg-[#0F0F0F] border-[#1F1F1F] text-slate-400 hover:text-slate-200'}">
               Semua (${allData.length})
             </button>
             ${[1, 2, 3, 4, 5].map(b => `
-              <button onclick="window.stateSSW.kotoba.babFilter = ${b}; window.renderSSW();" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${k.babFilter === b ? 'bg-sky-500 border-sky-500 text-white' : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-400 hover:text-slate-200'}">
+              <button onclick="window.stateSSW.kotoba.babFilter = ${b}; window.renderSSW();" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${k.babFilter === b ? 'bg-white border-white text-black font-mono font-medium' : 'bg-[#0F0F0F] border-[#1F1F1F] text-slate-400 hover:text-slate-200'}">
                 Bab ${b}
               </button>
             `).join('')}
           </div>
 
           <div class="md:col-span-4 relative">
-            <input type="text" value="${k.pencarian}" oninput="window.stateSSW.kotoba.pencarian = event.target.value; window.renderSSW();" placeholder="Cari kanji, furigana, arti..." class="w-full px-3.5 py-1.5 pl-9 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-medium focus:outline-none focus:border-sky-500 transition">
+            <input type="text" value="${k.pencarian}" oninput="window.stateSSW.kotoba.pencarian = event.target.value; window.renderSSW();" placeholder="Cari kanji, furigana, arti..." class="w-full px-3.5 py-1.5 pl-9 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F] text-xs font-medium focus:outline-none focus:border-white transition">
             <div class="absolute left-3 top-2">${ICONS.search}</div>
           </div>
         </div>
 
         <div class="grid grid-cols-3 gap-1.5">
-          <button onclick="window.stateSSW.kotoba.sembunyiKanji = !window.stateSSW.kotoba.sembunyiKanji; window.renderSSW();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${k.sembunyiKanji ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+          <button onclick="window.stateSSW.kotoba.sembunyiKanji = !window.stateSSW.kotoba.sembunyiKanji; window.renderSSW();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${k.sembunyiKanji ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
             ${k.sembunyiKanji ? 'Buka Kanji' : 'Tutup Kanji'}
           </button>
-          <button onclick="window.stateSSW.kotoba.sembunyiBaca = !window.stateSSW.kotoba.sembunyiBaca; window.renderSSW();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${k.sembunyiBaca ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+          <button onclick="window.stateSSW.kotoba.sembunyiBaca = !window.stateSSW.kotoba.sembunyiBaca; window.renderSSW();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${k.sembunyiBaca ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
             ${k.sembunyiBaca ? 'Buka Furigana' : 'Tutup Furigana'}
           </button>
-          <button onclick="window.stateSSW.kotoba.sembunyiArti = !window.stateSSW.kotoba.sembunyiArti; window.renderSSW();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${k.sembunyiArti ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+          <button onclick="window.stateSSW.kotoba.sembunyiArti = !window.stateSSW.kotoba.sembunyiArti; window.renderSSW();" class="h-8 rounded-xl border text-[10px] font-bold transition flex items-center justify-center ${k.sembunyiArti ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
             ${k.sembunyiArti ? 'Buka Arti' : 'Tutup Arti'}
           </button>
         </div>
@@ -871,23 +871,23 @@
           ${itemsToShow.map(item => {
             const isHafal = k.idHafal.includes(item.id);
             return `
-              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border ${isHafal ? 'border-sky-500/40' : 'border-slate-200 dark:border-slate-800'} flex items-center justify-between gap-3 hover:border-sky-500/50 transition">
+              <div class="p-3.5 rounded-2xl bg-[#0F0F0F] border ${isHafal ? 'border-white/40' : 'border-[#1F1F1F]'} flex items-center justify-between gap-3 hover:border-white/50 transition">
                 <div class="flex items-center gap-3 min-w-0">
                   <span class="text-[11px] font-mono font-bold text-slate-400 w-8 shrink-0">#${item.id}</span>
                   <div class="truncate">
                     <div class="flex items-baseline gap-2">
                       <span class="text-base font-black text-slate-900 dark:text-white cursor-pointer select-none ${k.sembunyiKanji ? 'blur-md' : ''}" onclick="this.classList.toggle('blur-md')">${item.kanji}</span>
-                      <span class="text-xs font-mono text-sky-400 font-semibold cursor-pointer select-none ${k.sembunyiBaca ? 'blur-sm' : ''}" onclick="this.classList.toggle('blur-sm')">${item.furigana}</span>
+                      <span class="text-xs font-mono text-[#EDEDED] font-semibold cursor-pointer select-none ${k.sembunyiBaca ? 'blur-sm' : ''}" onclick="this.classList.toggle('blur-sm')">${item.furigana}</span>
                     </div>
                     <p class="text-xs text-slate-400 truncate mt-0.5 cursor-pointer select-none ${k.sembunyiArti ? 'blur-sm' : ''}" onclick="this.classList.toggle('blur-sm')">${item.arti}</p>
                   </div>
                 </div>
 
                 <div class="flex items-center gap-1.5 shrink-0">
-                  <button onclick="window.bicaraJepangSSW('${item.kanji}')" class="p-1.5 rounded-lg bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition" title="Dengarkan Suara">
+                  <button onclick="window.bicaraJepangSSW('${item.kanji}')" class="p-1.5 rounded-lg bg-[#1F1F1F] text-[#EDEDED] hover:bg-white hover:text-black transition" title="Dengarkan Suara">
                     ${ICONS.sound}
                   </button>
-                  <button onclick="window.toggleTandaHafalSSW(${item.id})" class="p-1.5 rounded-lg border transition ${isHafal ? 'bg-sky-500 text-white border-sky-500' : 'text-slate-400 border-slate-700 hover:text-white'}">
+                  <button onclick="window.toggleTandaHafalSSW(${item.id})" class="p-1.5 rounded-lg border transition ${isHafal ? 'bg-white text-black font-mono font-medium border-white' : 'text-slate-400 border-[#1F1F1F] hover:text-white'}">
                     ${ICONS.check}
                   </button>
                 </div>
@@ -898,7 +898,7 @@
 
         ${list.length > limit ? `
           <div class="text-center pt-3">
-            <button onclick="window.muatLebihBanyakKotobaSSW()" class="px-6 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-black text-xs transition shadow-sm active:scale-95">
+            <button onclick="window.muatLebihBanyakKotobaSSW()" class="px-6 py-2.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium font-black text-xs transition shadow-sm active:scale-95">
               Muat Lebih Banyak (${itemsToShow.length} dari ${list.length})
             </button>
           </div>
@@ -1064,15 +1064,15 @@
 
       return `
         <div class="w-full max-w-2xl mx-auto px-1 pb-16 space-y-6 animate-in fade-in duration-200">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 gap-2">
-            <button onclick="window.bukaMenuSSW('hub')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
+          <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 gap-2">
+            <button onclick="window.bukaMenuSSW('hub')" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
               ${ICONS.arrowLeft} <span>Kembali</span>
             </button>
             <div class="flex items-center gap-2 shrink-0">
               <button type="button" onclick="window.bukaModalSkemaSSW()" class="px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-500 dark:text-amber-400 text-xs font-bold transition flex items-center gap-1.5 shadow-sm shrink-0 whitespace-nowrap">
                 ${ICONS.info} <span>Skema Ujian</span>
               </button>
-              <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
+              <span class="px-3 py-1 rounded-full bg-[#1F1F1F] border border-[#1F1F1F] text-[#EDEDED] text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
                 Simulasi Ujian
               </span>
             </div>
@@ -1083,7 +1083,7 @@
             <p class="text-xs text-slate-400">Pilih paket, jumlah soal, dan aktifkan timer untuk simulasi standar.</p>
           </div>
 
-          <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5 shadow-sm">
+          <div class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-5 shadow-sm">
             <div class="space-y-1.5">
               <label class="text-xs font-bold text-slate-300">Pilih Paket Soal:</label>
               <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -1092,7 +1092,7 @@
                   const label = p === 'semua' ? `Semua Paket (${count})` : `${p} (${count})`;
                   const isActive = lat.paketFilter === p;
                   return `
-                    <button type="button" onclick="window.setFilterPaketSSW('${p}')" class="p-2.5 rounded-xl border text-xs font-bold transition text-left truncate ${isActive ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400 hover:text-slate-200'}">
+                    <button type="button" onclick="window.setFilterPaketSSW('${p}')" class="p-2.5 rounded-xl border text-xs font-bold transition text-left truncate ${isActive ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400 hover:text-slate-200'}">
                       ${label}
                     </button>
                   `;
@@ -1107,41 +1107,41 @@
                   const isActive = !lat.modeKustom && String(lat.jumlahTarget) === String(jml);
                   const label = jml === 'semua' ? 'Semua' : jml;
                   return `
-                    <button type="button" onclick="window.setJumlahTargetSSW('${jml}')" class="py-2.5 rounded-xl border text-xs font-bold text-center transition ${isActive ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400 hover:text-slate-200'}">
+                    <button type="button" onclick="window.setJumlahTargetSSW('${jml}')" class="py-2.5 rounded-xl border text-xs font-bold text-center transition ${isActive ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400 hover:text-slate-200'}">
                       ${label}
                     </button>
                   `;
                 }).join('')}
-                <button type="button" onclick="window.aktifkanModeKustomSSW()" class="py-2.5 rounded-xl border text-xs font-bold text-center transition ${lat.modeKustom ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400 hover:text-slate-200'}">
+                <button type="button" onclick="window.aktifkanModeKustomSSW()" class="py-2.5 rounded-xl border text-xs font-bold text-center transition ${lat.modeKustom ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400 hover:text-slate-200'}">
                   Kustom
                 </button>
               </div>
 
               ${lat.modeKustom ? `
-                <div class="mt-2.5 p-3.5 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 flex items-center justify-between gap-3 animate-in fade-in duration-150">
+                <div class="mt-2.5 p-3.5 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/80 flex items-center justify-between gap-3 animate-in fade-in duration-150">
                   <div>
                     <span class="text-xs font-bold text-slate-900 dark:text-white block">Jumlah Soal Kustom</span>
                     <span class="text-[10px] text-slate-400">Tentukan jumlah soal yang ingin dikerjakan (1 - ${poolCount})</span>
                   </div>
                   <div class="flex items-center gap-1.5">
-                    <input type="number" min="1" max="${poolCount}" value="${lat.kustomJumlah || 15}" oninput="window.setJumlahKustomSSW(this.value)" class="w-20 px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-black text-center focus:outline-none focus:border-sky-500 transition">
+                    <input type="number" min="1" max="${poolCount}" value="${lat.kustomJumlah || 15}" oninput="window.setJumlahKustomSSW(this.value)" class="w-20 px-2.5 py-1.5 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F] text-xs font-black text-center focus:outline-none focus:border-white transition">
                     <span class="text-xs font-bold text-slate-400">Soal</span>
                   </div>
                 </div>
               ` : ''}
             </div>
 
-            <div class="flex items-center justify-between pt-2 border-t border-slate-200 dark:border-slate-800">
+            <div class="flex items-center justify-between pt-2 border-t border-[#1F1F1F]">
               <div>
                 <span class="text-xs font-bold text-slate-200 block">Timer Per Soal</span>
                 <span class="text-[11px] text-slate-400">30 detik per butir soal (standar ujian)</span>
               </div>
-              <button type="button" onclick="window.stateSSW.latihan.pakaiTimer = !window.stateSSW.latihan.pakaiTimer; window.renderSSW();" class="px-3.5 py-1.5 rounded-xl border text-xs font-bold transition ${lat.pakaiTimer ? 'bg-sky-500 border-sky-500 text-white' : 'border-slate-200 dark:border-slate-800 text-slate-400'}">
+              <button type="button" onclick="window.stateSSW.latihan.pakaiTimer = !window.stateSSW.latihan.pakaiTimer; window.renderSSW();" class="px-3.5 py-1.5 rounded-xl border text-xs font-bold transition ${lat.pakaiTimer ? 'bg-white border-white text-black font-mono font-medium' : 'border-[#1F1F1F] text-slate-400'}">
                 ${lat.pakaiTimer ? 'Aktif (30s)' : 'Nonaktif'}
               </button>
             </div>
 
-            <button type="button" onclick="window.mulaiSesiLatihanSSW()" class="w-full py-3.5 rounded-2xl bg-sky-500 hover:bg-sky-400 text-white text-sm font-black transition shadow-md active:scale-95 flex items-center justify-center gap-2">
+            <button type="button" onclick="window.mulaiSesiLatihanSSW()" class="w-full py-3.5 rounded-2xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-sm font-black transition shadow-md active:scale-95 flex items-center justify-center gap-2">
               <span>Mulai Simulasi Sekarang</span> ${ICONS.arrowRight}
             </button>
           </div>
@@ -1164,7 +1164,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between text-xs">
               <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-sky-500/10 text-sky-400 font-bold border border-sky-500/20">
+                <span class="px-2.5 py-0.5 rounded-lg bg-[#1F1F1F] text-[#8A8A8A] font-normal border border-[#1F1F1F]">
                   ${curr.paket}
                 </span>
                 <span class="text-slate-400 font-bold">
@@ -1177,30 +1177,30 @@
             </div>
 
             <div class="space-y-1">
-              <div class="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-                <div class="h-full bg-sky-500 transition-all duration-300" style="width: ${progress}%"></div>
+              <div class="w-full h-1.5 bg-[#1F1F1F] rounded-full overflow-hidden">
+                <div class="h-full bg-white transition-all duration-300" style="width: ${progress}%"></div>
               </div>
               ${lat.pakaiTimer && !sudahDijawab ? `
-                <div class="w-full h-0.5 bg-slate-200/50 dark:bg-slate-800/50 rounded-full overflow-hidden">
-                  <div id="ssw-timer-bar" class="h-full bg-sky-400 transition-all duration-1000" style="width: 100%"></div>
+                <div class="w-full h-0.5 bg-slate-200/50 bg-[#1F1F1F]/50 rounded-full overflow-hidden">
+                  <div id="ssw-timer-bar" class="h-full bg-white transition-all duration-1000" style="width: 100%"></div>
                 </div>
               ` : ''}
             </div>
 
             <div class="flex items-center justify-between pt-0.5">
               ${lat.pakaiTimer ? `
-                <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#0F0F0F] border border-[#1F1F1F]">
                   ${ICONS.timer}
-                  <span id="ssw-timer-text" class="text-sky-400 font-mono font-black text-xs">${lat.sisaWaktu}s</span>
+                  <span id="ssw-timer-text" class="text-[#EDEDED] font-mono font-black text-xs">${lat.sisaWaktu}s</span>
                 </div>
               ` : '<div></div>'}
 
-              <div class="flex items-center gap-1 bg-slate-100 dark:bg-slate-900/80 p-0.5 rounded-xl border border-slate-200 dark:border-slate-800 shrink-0 ml-auto">
+              <div class="flex items-center gap-1 bg-[#0F0F0F]/80 p-0.5 rounded-xl border border-[#1F1F1F] shrink-0 ml-auto">
                 <button 
                   type="button" 
                   onclick="window.kembaliSoalSSW()" 
                   ${lat.indeksSoal === 0 ? 'disabled' : ''} 
-                  class="w-8 h-8 rounded-lg ${lat.indeksSoal === 0 ? 'bg-sky-500/5 text-sky-400/25 border border-sky-500/10 cursor-not-allowed' : 'bg-sky-500/10 hover:bg-sky-500 text-sky-400 hover:text-white border border-sky-500/20 active:scale-95 transition'} flex items-center justify-center shrink-0"
+                  class="w-8 h-8 rounded-lg ${lat.indeksSoal === 0 ? 'bg-[#1F1F1F]/40 text-[#EDEDED]/25 border border-white/10 cursor-not-allowed' : 'bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] hover:text-white border border-[#1F1F1F] active:scale-95 transition'} flex items-center justify-center shrink-0"
                   title="Kembali ke soal sebelumnya"
                 >
                   ${ICONS.arrowLeft}
@@ -1209,7 +1209,7 @@
                 <button 
                   type="button" 
                   onclick="window.skipSoalSSW()" 
-                  class="w-8 h-8 rounded-lg bg-sky-500/10 hover:bg-sky-500 text-sky-400 hover:text-white border border-sky-500/20 flex items-center justify-center shrink-0 transition active:scale-95"
+                  class="w-8 h-8 rounded-lg bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] hover:text-white border border-[#1F1F1F] flex items-center justify-center shrink-0 transition active:scale-95"
                   title="Lewati soal ini"
                 >
                   ${ICONS.arrowRight}
@@ -1218,30 +1218,30 @@
             </div>
           </div>
 
-          <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5 shadow-sm">
+          <div class="p-6 sm:p-8 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-5 shadow-sm">
             <div class="flex items-start justify-between gap-3">
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-[2.6] tracking-wide">
                 ${curr.pertanyaan}
               </h3>
-              <button onclick="window.bicaraJepangSSW('${(curr.pertanyaan_polos || '').replace(/'/g, "\\'")}')" class="p-2.5 rounded-2xl bg-sky-500/10 text-sky-400 hover:bg-sky-500 hover:text-white transition shrink-0" title="Dengarkan Soal">
+              <button onclick="window.bicaraJepangSSW('${(curr.pertanyaan_polos || '').replace(/'/g, "\\'")}')" class="p-2.5 rounded-2xl bg-[#1F1F1F] text-[#EDEDED] hover:bg-white hover:text-black transition shrink-0" title="Dengarkan Soal">
                 ${ICONS.sound}
               </button>
             </div>
 
             <div class="grid grid-cols-1 gap-2.5 pt-2">
               ${curr.pilihan.map((p, idx) => {
-                let btnStyle = "bg-white dark:bg-cardDark border-slate-200 dark:border-slate-800 hover:border-sky-500 text-slate-800 dark:text-slate-200";
-                let badgeStyle = "bg-slate-100 dark:bg-slate-800 text-slate-400";
+                let btnStyle = "bg-[#0F0F0F] border-[#1F1F1F] hover:border-white text-slate-800 dark:text-slate-200";
+                let badgeStyle = "bg-[#1F1F1F] text-slate-400";
 
                 if (sudahDijawab) {
                   if (idx === curr.kunci) {
-                    btnStyle = "bg-sky-500/15 border-sky-500 text-sky-400 font-black";
-                    badgeStyle = "bg-sky-500 text-white font-black";
+                    btnStyle = "bg-[#1F1F1F] border-white text-[#EDEDED] font-black";
+                    badgeStyle = "bg-white text-black font-mono font-medium font-black";
                   } else if (idx === userChoice) {
                     btnStyle = "bg-rose-500/10 border-rose-500 text-rose-400 font-bold";
                     badgeStyle = "bg-rose-500 text-white";
                   } else {
-                    btnStyle = "opacity-50 border-slate-200 dark:border-slate-800 text-slate-400";
+                    btnStyle = "opacity-50 border-[#1F1F1F] text-slate-400";
                   }
                 }
 
@@ -1257,16 +1257,16 @@
             </div>
 
             ${sudahDijawab ? `
-              <div class="p-4 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 space-y-2 animate-in fade-in duration-150">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/80 space-y-2 animate-in fade-in duration-150">
                 <div class="flex items-center gap-2">
-                  <span class="text-xs font-black uppercase tracking-wider ${isSkipped ? 'text-sky-400' : (userChoice === curr.kunci ? 'text-sky-400' : 'text-rose-400')}">
+                  <span class="text-xs font-black uppercase tracking-wider ${isSkipped ? 'text-[#EDEDED]' : (userChoice === curr.kunci ? 'text-[#EDEDED]' : 'text-rose-400')}">
                     ${isSkipped ? 'Soal Dilewati' : (userChoice === curr.kunci ? 'Jawaban Benar' : 'Jawaban Kurang Tepat')}
                   </span>
                   <span class="text-xs text-slate-400 font-bold">• Kunci: ${labelOpsi[curr.kunci]}</span>
                 </div>
                 <p class="text-xs text-slate-300 leading-relaxed">${curr.pembahasan}</p>
                 <div class="pt-2">
-                  <button onclick="window.lanjutSoalLatihanSSW()" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-black transition shadow-sm flex items-center gap-1.5 ml-auto">
+                  <button onclick="window.lanjutSoalLatihanSSW()" class="px-5 py-2.5 rounded-xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-black transition shadow-sm flex items-center gap-1.5 ml-auto">
                     <span>${lat.indeksSoal < lat.daftarSoal.length - 1 ? 'Soal Berikutnya' : 'Lihat Hasil Evaluasi'}</span>
                     ${ICONS.arrowRight}
                   </button>
@@ -1288,13 +1288,13 @@
 
       return `
         <div class="w-full max-w-lg mx-auto px-1 pb-16 space-y-6 text-center animate-in fade-in duration-200">
-          <div class="p-8 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5 shadow-sm">
-            <div class="w-16 h-16 rounded-2xl ${isLulus ? 'bg-sky-500/10 text-sky-400' : 'bg-rose-500/10 text-rose-400'} flex items-center justify-center mx-auto">
+          <div class="p-8 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-5 shadow-sm">
+            <div class="w-16 h-16 rounded-2xl ${isLulus ? 'bg-[#1F1F1F] text-[#EDEDED]' : 'bg-rose-500/10 text-rose-400'} flex items-center justify-center mx-auto">
               ${isLulus ? ICONS.award : ICONS.alert}
             </div>
 
             <div class="space-y-1">
-              <span class="text-xs font-bold uppercase tracking-wider ${isLulus ? 'text-sky-400' : 'text-rose-400'}">
+              <span class="text-xs font-bold uppercase tracking-wider ${isLulus ? 'text-[#EDEDED]' : 'text-rose-400'}">
                 ${isLulus ? '合格 • LULUS STANDAR KELULUSAN' : '不合格 • BELUM MEMENUHI PASSING GRADE'}
               </span>
               <h3 class="text-3xl font-black text-slate-900 dark:text-white">Skor Akhir: ${persen}%</h3>
@@ -1304,29 +1304,29 @@
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2">
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center">
                 <span class="text-[10px] text-slate-400 font-bold block">Total Soal</span>
                 <span class="text-lg font-black text-slate-200">${totalSoal}</span>
               </div>
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center">
                 <span class="text-[10px] text-slate-400 font-bold block">Benar</span>
-                <span class="text-lg font-black text-sky-400">${benarCount}</span>
+                <span class="text-lg font-black text-[#EDEDED]">${benarCount}</span>
               </div>
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center">
                 <span class="text-[10px] text-slate-400 font-bold block">Salah</span>
                 <span class="text-lg font-black text-rose-400">${salahCount}</span>
               </div>
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center">
                 <span class="text-[10px] text-slate-400 font-bold block">Dilewati</span>
-                <span class="text-lg font-black text-sky-300">${dilewatiCount}</span>
+                <span class="text-lg font-black text-[#EDEDED]">${dilewatiCount}</span>
               </div>
             </div>
 
             <div class="pt-4 flex flex-col sm:flex-row items-center gap-2.5">
-              <button onclick="window.ulangLatihanSSW()" class="w-full py-3 rounded-2xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-black transition shadow-sm">
+              <button onclick="window.ulangLatihanSSW()" class="w-full py-3 rounded-2xl bg-[#D4A373] hover:bg-[#E0B285] text-black font-bold font-mono font-medium text-xs font-black transition shadow-sm">
                 Ulangi Simulasi
               </button>
-              <button onclick="window.bukaMenuSSW('hub')" class="w-full py-3 rounded-2xl bg-slate-200 dark:bg-slate-800 text-slate-300 hover:text-white text-xs font-bold transition">
+              <button onclick="window.bukaMenuSSW('hub')" class="w-full py-3 rounded-2xl bg-[#1F1F1F] text-slate-300 hover:text-white text-xs font-bold transition">
                 Kembali ke Menu SSW
               </button>
             </div>
@@ -1352,27 +1352,27 @@
             const actions = item.tindakan_kunci || [];
 
             return `
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 flex flex-col justify-between space-y-4 shadow-sm hover:border-sky-500/30 transition">
+              <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 flex flex-col justify-between space-y-4 shadow-sm hover:border-white/30 transition">
                 <div class="space-y-2.5">
                   <div class="flex items-start gap-2.5">
-                    <span class="w-6 h-6 rounded-lg bg-sky-500/10 text-sky-400 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span>
+                    <span class="w-6 h-6 rounded-lg bg-[#1F1F1F] text-[#8A8A8A] font-normal text-xs flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span>
                     <div>
                       <h5 class="text-sm font-black text-slate-900 dark:text-white leading-[2.6]">${window.renderFuriganaSSW(jpPrinsip)}</h5>
-                      ${idPrinsip ? `<p class="text-[11px] font-bold text-sky-400 mt-0.5">${idPrinsip}</p>` : ''}
+                      ${idPrinsip ? `<p class="text-[11px] font-bold text-[#EDEDED] mt-0.5">${idPrinsip}</p>` : ''}
                     </div>
                   </div>
                   ${jpPenjelasan ? `<p class="text-xs text-slate-800 dark:text-slate-200 leading-[2.4] font-medium">${window.renderFuriganaSSW(jpPenjelasan)}</p>` : ''}
                   <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${idPenjelasan}</p>
                 </div>
                 ${actions.length ? `
-                  <div class="pt-3 border-t border-slate-100 dark:border-slate-700/50 space-y-2">
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Tindakan Kunci (具体的な行動):</span>
+                  <div class="pt-3 border-t border-slate-100 border-[#1F1F1F]/50 space-y-2">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Tindakan Kunci (具体的な行動):</span>
                     <ul class="space-y-2 text-xs">
                       ${actions.map(tk => {
                         const tkJp = typeof tk === 'object' ? tk.jp : '';
                         const tkId = typeof tk === 'object' ? tk.id : tk;
                         return `
-                          <li class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 space-y-1">
+                          <li class="p-2.5 rounded-xl bg-[#0F0F0F] border border-slate-200/60 border-[#1F1F1F] space-y-1">
                             ${tkJp ? `<div class="font-bold text-slate-900 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(tkJp)}</div>` : ''}
                             <div class="text-slate-500 dark:text-slate-400 leading-relaxed text-[11px]">${tkId}</div>
                           </li>
@@ -1395,13 +1395,13 @@
           ${sub.klasifikasi.map(kat => `
             <div class="space-y-3">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
-                <h5 class="text-xs font-black uppercase tracking-wider text-sky-400">${window.renderFuriganaSSW(kat.kategori)}</h5>
+                <span class="w-2.5 h-2.5 rounded-full bg-white"></span>
+                <h5 class="text-xs font-black uppercase tracking-wider text-[#EDEDED]">${window.renderFuriganaSSW(kat.kategori)}</h5>
               </div>
               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
                 ${(kat.bakteri || []).map(b => `
-                  <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2.5 shadow-sm hover:border-sky-500/30 transition">
-                    <h6 class="text-sm font-black text-slate-900 dark:text-white border-b border-slate-100 dark:border-slate-700/50 pb-2 leading-[2.5]">${window.renderFuriganaSSW(b.nama)}</h6>
+                  <div class="p-4 sm:p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2.5 shadow-sm hover:border-white/30 transition">
+                    <h6 class="text-sm font-black text-slate-900 dark:text-white border-b border-slate-100 border-[#1F1F1F]/50 pb-2 leading-[2.5]">${window.renderFuriganaSSW(b.nama)}</h6>
                     
                     ${b.sumber_jp || b.sumber ? `
                       <div class="space-y-0.5 text-xs">
@@ -1420,9 +1420,9 @@
                     ` : ''}
 
                     ${b.sifat_jp || b.sifat ? `
-                      <div class="p-2.5 rounded-xl bg-sky-500/10 border border-sky-500/20 text-xs space-y-1">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Karakter & Sifat:</span>
-                        ${b.sifat_jp ? `<p class="font-bold text-sky-200 leading-[2.4]">${window.renderFuriganaSSW(b.sifat_jp)}</p>` : ''}
+                      <div class="p-2.5 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs space-y-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Karakter & Sifat:</span>
+                        ${b.sifat_jp ? `<p class="font-bold text-[#EDEDED] leading-[2.4]">${window.renderFuriganaSSW(b.sifat_jp)}</p>` : ''}
                         <p class="text-slate-400 text-[11px]">${b.sifat_id || b.sifat}</p>
                       </div>
                     ` : ''}
@@ -1440,16 +1440,16 @@
       html += `
         <div class="space-y-4 pt-2">
           ${sub.aturan_pakaian_kerja ? `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-3 shadow-sm">
-              <h5 class="text-xs font-black uppercase tracking-wider text-sky-400">Aturan Pakaian Kerja (身だしなみのルール)</h5>
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-3 shadow-sm">
+              <h5 class="text-xs font-black uppercase tracking-wider text-[#EDEDED]">Aturan Pakaian Kerja (身だしなみのルール)</h5>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                 ${sub.aturan_pakaian_kerja.map(apk => {
                   const jp = typeof apk === 'object' ? apk.jp : '';
                   const id = typeof apk === 'object' ? apk.id : apk;
                   return `
-                    <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 space-y-1">
+                    <div class="p-3 rounded-xl bg-[#0F0F0F] border border-slate-200/60 border-[#1F1F1F] space-y-1">
                       <div class="flex items-start gap-2">
-                        <span class="text-sky-400 shrink-0 mt-0.5">${ICONS.check}</span>
+                        <span class="text-white shrink-0 mt-0.5">${ICONS.check}</span>
                         <div class="space-y-0.5">
                           ${jp ? `<div class="text-xs font-bold text-slate-900 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jp)}</div>` : ''}
                           <div class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">${id}</div>
@@ -1464,15 +1464,15 @@
 
           ${sub.prosedur_cuci_tangan_7_langkah ? `
             <div class="space-y-2.5">
-              <h5 class="text-xs font-black uppercase tracking-wider text-sky-400">SOP 7 Langkah Mencuci Tangan Higienis (手洗い手順)</h5>
+              <h5 class="text-xs font-black uppercase tracking-wider text-[#EDEDED]">SOP 7 Langkah Mencuci Tangan Higienis (手洗い手順)</h5>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 ${sub.prosedur_cuci_tangan_7_langkah.map((pct, idx) => {
                   const langkah = typeof pct === 'object' ? (pct.langkah || `Langkah ${idx+1}`) : `Langkah ${idx+1}`;
                   const jp = typeof pct === 'object' ? pct.jp : '';
                   const id = typeof pct === 'object' ? pct.id : pct;
                   return `
-                    <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-1.5 shadow-sm">
-                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-sky-500/10 text-sky-400 inline-block">${langkah}</span>
+                    <div class="p-3.5 rounded-xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-1.5 shadow-sm">
+                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-[#1F1F1F] text-[#EDEDED] inline-block">${langkah}</span>
                       ${jp ? `<div class="text-xs font-bold text-slate-900 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jp)}</div>` : ''}
                       <div class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">${id}</div>
                     </div>
@@ -1493,10 +1493,10 @@
       html += `
         <div class="space-y-3.5 pt-2">
           ${sub.definisi ? `
-            <div class="p-5 rounded-2xl bg-sky-500/10 border border-sky-500/20 space-y-2">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Definisi Resmi HACCP:</span>
-              ${defJp ? `<p class="text-xs sm:text-sm font-bold text-sky-200 leading-[2.6]">${window.renderFuriganaSSW(defJp)}</p>` : ''}
-              <p class="text-xs text-sky-300/90 leading-relaxed">${defId}</p>
+            <div class="p-5 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Definisi Resmi HACCP:</span>
+              ${defJp ? `<p class="text-xs sm:text-sm font-bold text-[#EDEDED] leading-[2.6]">${window.renderFuriganaSSW(defJp)}</p>` : ''}
+              <p class="text-xs text-[#EDEDED]/90 leading-relaxed">${defId}</p>
             </div>
           ` : ''}
           ${sub.perbedaan_sistem ? `
@@ -1509,8 +1509,8 @@
                 const jp = item.jp || '';
                 const id = item.id || (typeof item === 'string' ? item : '');
                 return `
-                  <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border ${isHaccp ? 'border-sky-500/40 bg-sky-500/5' : 'border-slate-200 dark:border-slate-700/60'} space-y-2 shadow-sm">
-                    <span class="text-[10px] font-bold uppercase tracking-wider ${isHaccp ? 'text-sky-400' : 'text-slate-400'}">${judul}:</span>
+                  <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border ${isHaccp ? 'border-white/40 bg-[#1F1F1F]/40' : 'border-[#1F1F1F]/60'} space-y-2 shadow-sm">
+                    <span class="text-[10px] font-bold uppercase tracking-wider ${isHaccp ? 'text-[#EDEDED]' : 'text-slate-400'}">${judul}:</span>
                     ${jp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jp)}</p>` : ''}
                     <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${id}</p>
                   </div>
@@ -1527,9 +1527,9 @@
       html += `
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
           ${sub.jenis_bahaya.map((jb, idx) => `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2.5 shadow-sm">
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2.5 shadow-sm">
               <div class="flex items-center gap-2">
-                <span class="w-6 h-6 rounded-lg bg-sky-500/10 text-sky-400 font-bold text-xs flex items-center justify-center shrink-0">${idx + 1}</span>
+                <span class="w-6 h-6 rounded-lg bg-[#1F1F1F] text-[#8A8A8A] font-normal text-xs flex items-center justify-center shrink-0">${idx + 1}</span>
                 <h5 class="text-xs font-black text-slate-900 dark:text-white">${window.renderFuriganaSSW(jb.tipe)}</h5>
               </div>
               ${jb.jp ? `<div class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jb.jp)}</div>` : ''}
@@ -1545,17 +1545,17 @@
       html += `
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
           ${sub.kelompok_proses.map(kp => `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-3 shadow-sm flex flex-col justify-between">
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-3 shadow-sm flex flex-col justify-between">
               <div class="space-y-2">
-                <h5 class="text-xs font-black text-sky-400 border-b border-slate-100 dark:border-slate-700/50 pb-2">${window.renderFuriganaSSW(kp.grup)}</h5>
+                <h5 class="text-xs font-black text-[#EDEDED] border-b border-slate-100 border-[#1F1F1F]/50 pb-2">${window.renderFuriganaSSW(kp.grup)}</h5>
                 ${kp.deskripsi_jp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(kp.deskripsi_jp)}</p>` : ''}
                 <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${kp.deskripsi_id || kp.deskripsi_proses}</p>
                 <div class="text-xs text-slate-400 pt-1">
                   <span class="font-bold text-slate-300">Contoh:</span> ${kp.contoh || kp.contoh_produk}
                 </div>
               </div>
-              <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700/40 text-xs space-y-1">
-                <span class="text-[10px] font-bold text-sky-400 block uppercase">Fokus Kontrol:</span>
+              <div class="p-3 rounded-xl bg-[#0F0F0F]/60 border border-[#1F1F1F]/40 text-xs space-y-1">
+                <span class="text-[10px] font-bold text-[#EDEDED] block uppercase">Fokus Kontrol:</span>
                 ${kp.fokus_jp ? `<div class="font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(kp.fokus_jp)}</div>` : ''}
                 <div class="text-slate-500 dark:text-slate-400 text-[11px]">${kp.fokus_id || kp.fokus_manajemen}</div>
               </div>
@@ -1570,9 +1570,9 @@
       html += `
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 pt-2">
           ${sub.elemen_kunci.map(ek => `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2 shadow-sm flex flex-col justify-between">
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2 shadow-sm flex flex-col justify-between">
               <div class="space-y-1.5">
-                <h5 class="text-xs font-black text-sky-400 leading-[2.4] border-b border-slate-100 dark:border-slate-700/50 pb-1.5">${window.renderFuriganaSSW(ek.istilah)}</h5>
+                <h5 class="text-xs font-black text-[#EDEDED] leading-[2.4] border-b border-slate-100 border-[#1F1F1F]/50 pb-1.5">${window.renderFuriganaSSW(ek.istilah)}</h5>
                 ${ek.jp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(ek.jp)}</p>` : ''}
               </div>
               <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${ek.id || ek.fokus}</p>
@@ -1594,10 +1594,10 @@
             const id = typeof item === 'object' ? item.id : item;
 
             return `
-              <div class="p-5 rounded-2xl ${isDanger ? 'bg-rose-500/10 border-rose-500/20' : 'bg-sky-500/10 border-sky-500/20'} border space-y-2 shadow-sm">
-                <span class="text-[10px] font-bold uppercase tracking-wider ${isDanger ? 'text-rose-400' : 'text-sky-400'}">${title}</span>
-                ${jp ? `<p class="text-xs font-bold ${isDanger ? 'text-rose-200' : 'text-sky-200'} leading-[2.4]">${window.renderFuriganaSSW(jp)}</p>` : ''}
-                <p class="text-xs ${isDanger ? 'text-rose-300/80' : 'text-sky-300/80'} leading-relaxed">${id}</p>
+              <div class="p-5 rounded-2xl ${isDanger ? 'bg-rose-500/10 border-rose-500/20' : 'bg-[#1F1F1F] border-[#1F1F1F]'} border space-y-2 shadow-sm">
+                <span class="text-[10px] font-bold uppercase tracking-wider ${isDanger ? 'text-rose-400' : 'text-[#EDEDED]'}">${title}</span>
+                ${jp ? `<p class="text-xs font-bold ${isDanger ? 'text-rose-200' : 'text-[#EDEDED]'} leading-[2.4]">${window.renderFuriganaSSW(jp)}</p>` : ''}
+                <p class="text-xs ${isDanger ? 'text-rose-300/80' : 'text-[#EDEDED]/80'} leading-relaxed">${id}</p>
               </div>
             `;
           }).join('')}
@@ -1610,8 +1610,8 @@
       html += `
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
           ${sub.tindakan_pencegahan.map(tp => `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2 shadow-sm">
-              <h5 class="text-xs font-black text-sky-400 border-b border-slate-100 dark:border-slate-700/50 pb-1.5">${window.renderFuriganaSSW(tp.aspek)}</h5>
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2 shadow-sm">
+              <h5 class="text-xs font-black text-[#EDEDED] border-b border-slate-100 border-[#1F1F1F]/50 pb-1.5">${window.renderFuriganaSSW(tp.aspek)}</h5>
               ${tp.jp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(tp.jp)}</p>` : ''}
               <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${tp.id || tp.detail}</p>
             </div>
@@ -1628,14 +1628,14 @@
       html += `
         <div class="space-y-3.5 pt-2">
           ${sub.tujuh_bahan_alergen_wajib_label ? `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-3 shadow-sm">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400">8 Bahan Alergen Wajib Cantum Label (特定原材料):</span>
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-3 shadow-sm">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED]">8 Bahan Alergen Wajib Cantum Label (特定原材料):</span>
               <div class="flex flex-wrap gap-2.5">
                 ${sub.tujuh_bahan_alergen_wajib_label.map(al => {
                   const kanji = typeof al === 'object' ? al.kanji : al;
                   const nama = typeof al === 'object' ? al.nama : al;
                   return `
-                    <div class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs text-slate-800 dark:text-slate-200 space-y-0.5">
+                    <div class="px-3.5 py-2 rounded-xl bg-[#0F0F0F] border border-[#1F1F1F] text-xs text-slate-800 dark:text-slate-200 space-y-0.5">
                       <div class="font-bold leading-[2.4]">${window.renderFuriganaSSW(kanji)}</div>
                       <div class="text-[10px] text-slate-400 font-medium">${nama}</div>
                     </div>
@@ -1665,8 +1665,8 @@
             const id = typeof mp === 'object' ? mp.id : (mp.split ? mp.split(':').slice(1).join(':') : mp);
 
             return `
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2 shadow-sm">
-                <h5 class="text-xs font-black text-sky-400 border-b border-slate-100 dark:border-slate-700/50 pb-1.5">${window.renderFuriganaSSW(nama)}</h5>
+              <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2 shadow-sm">
+                <h5 class="text-xs font-black text-[#EDEDED] border-b border-slate-100 border-[#1F1F1F]/50 pb-1.5">${window.renderFuriganaSSW(nama)}</h5>
                 ${jp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jp)}</p>` : ''}
                 <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${id}</p>
               </div>
@@ -1687,13 +1687,13 @@
             const defId = ls.definisi_id || ls.definisi || '';
 
             return `
-              <div class="p-4 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2 shadow-sm flex flex-col justify-between">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2 shadow-sm flex flex-col justify-between">
                 <div class="space-y-1">
-                  ${huruf ? `<span class="w-6 h-6 rounded-lg bg-sky-500/10 text-sky-400 font-bold text-xs flex items-center justify-center">${huruf}</span>` : ''}
+                  ${huruf ? `<span class="w-6 h-6 rounded-lg bg-[#1F1F1F] text-[#8A8A8A] font-normal text-xs flex items-center justify-center">${huruf}</span>` : ''}
                   <h5 class="text-xs font-black text-slate-900 dark:text-white leading-[2.4]">${window.renderFuriganaSSW(namaJp)}</h5>
                   ${defJp ? `<p class="text-[11px] font-bold text-slate-700 dark:text-slate-300 leading-[2.3]">${window.renderFuriganaSSW(defJp)}</p>` : ''}
                 </div>
-                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed pt-1 border-t border-slate-100 dark:border-slate-700/50">${defId}</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed pt-1 border-t border-slate-100 border-[#1F1F1F]/50">${defId}</p>
               </div>
             `;
           }).join('')}
@@ -1712,16 +1712,16 @@
             const pencegahanId = jk.pencegahan_id || jk.pencegahan || '';
 
             return `
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2.5 shadow-sm">
-                <h5 class="text-xs font-black text-rose-400 leading-[2.4] border-b border-slate-100 dark:border-slate-700/50 pb-1.5">${window.renderFuriganaSSW(nama)}</h5>
+              <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2.5 shadow-sm">
+                <h5 class="text-xs font-black text-rose-400 leading-[2.4] border-b border-slate-100 border-[#1F1F1F]/50 pb-1.5">${window.renderFuriganaSSW(nama)}</h5>
                 ${situasi ? `
                   <div class="text-xs space-y-0.5">
                     <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Kondisi Bahaya:</span>
                     <p class="font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(situasi)}</p>
                   </div>
                 ` : ''}
-                <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 text-xs space-y-1">
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Pencegahan:</span>
+                <div class="p-2.5 rounded-xl bg-[#0F0F0F] border border-slate-200/60 border-[#1F1F1F] text-xs space-y-1">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Pencegahan:</span>
                   ${pencegahanJp ? `<p class="font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(pencegahanJp)}</p>` : ''}
                   <p class="text-slate-500 dark:text-slate-400 text-[11px] leading-relaxed">${pencegahanId}</p>
                 </div>
@@ -1740,8 +1740,8 @@
       html += `
         <div class="space-y-4 pt-2">
           ${sub.standar_apd ? `
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-3 shadow-sm">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Standar APD Khusus Pabrik (保護具の着用):</span>
+            <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-3 shadow-sm">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Standar APD Khusus Pabrik (保護具の着用):</span>
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 ${sub.standar_apd.map(apd => {
                   const alat = typeof apd === 'object' ? apd.alat_jp : apd;
@@ -1749,8 +1749,8 @@
                   const fungsiId = typeof apd === 'object' ? apd.fungsi_id : '';
 
                   return `
-                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 space-y-1.5">
-                      <h6 class="text-xs font-black text-sky-400 leading-[2.4]">${window.renderFuriganaSSW(alat)}</h6>
+                    <div class="p-3.5 rounded-xl bg-[#0F0F0F] border border-slate-200/60 border-[#1F1F1F] space-y-1.5">
+                      <h6 class="text-xs font-black text-[#EDEDED] leading-[2.4]">${window.renderFuriganaSSW(alat)}</h6>
                       ${fungsiJp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(fungsiJp)}</p>` : ''}
                       ${fungsiId ? `<p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">${fungsiId}</p>` : ''}
                     </div>
@@ -1782,16 +1782,16 @@
             const poinId = pk.poin_kunci_id || '';
 
             return `
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-3 shadow-sm flex flex-col justify-between">
+              <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-3 shadow-sm flex flex-col justify-between">
                 <div class="space-y-2">
-                  <h5 class="text-xs font-black text-sky-400 border-b border-slate-100 dark:border-slate-700/50 pb-1.5 leading-[2.4]">${window.renderFuriganaSSW(pk.elemen)}</h5>
+                  <h5 class="text-xs font-black text-[#EDEDED] border-b border-slate-100 border-[#1F1F1F]/50 pb-1.5 leading-[2.4]">${window.renderFuriganaSSW(pk.elemen)}</h5>
                   ${defJp ? `<p class="text-xs font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(defJp)}</p>` : ''}
                   <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${defId}</p>
                 </div>
                 ${poinJp || poinId ? `
-                  <div class="p-2.5 rounded-xl bg-sky-500/10 border border-sky-500/20 text-xs space-y-1">
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Poin Kunci:</span>
-                    ${poinJp ? `<p class="font-bold text-sky-200 leading-[2.4]">${window.renderFuriganaSSW(poinJp)}</p>` : ''}
+                  <div class="p-2.5 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs space-y-1">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Poin Kunci:</span>
+                    ${poinJp ? `<p class="font-bold text-[#EDEDED] leading-[2.4]">${window.renderFuriganaSSW(poinJp)}</p>` : ''}
                     ${poinId ? `<p class="text-slate-400 text-[11px]">${poinId}</p>` : ''}
                   </div>
                 ` : ''}
@@ -1805,15 +1805,15 @@
     // 5.2 Aturan Operasional & SOP
     if (sub.aturan_operasional && Array.isArray(sub.aturan_operasional)) {
       html += `
-        <div class="p-5 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-3 pt-2 shadow-sm">
-          <span class="text-[10px] font-bold uppercase tracking-wider text-sky-400 block">Prosedur Operasional Pabrik & Kepatuhan SOP:</span>
+        <div class="p-5 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-3 pt-2 shadow-sm">
+          <span class="text-[10px] font-bold uppercase tracking-wider text-[#EDEDED] block">Prosedur Operasional Pabrik & Kepatuhan SOP:</span>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
             ${sub.aturan_operasional.map(ao => {
               const jp = typeof ao === 'object' ? ao.jp : '';
               const id = typeof ao === 'object' ? ao.id : ao;
 
               return `
-                <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 space-y-1">
+                <div class="p-3.5 rounded-xl bg-[#0F0F0F] border border-slate-200/60 border-[#1F1F1F] space-y-1">
                   ${jp ? `<div class="text-xs font-bold text-slate-900 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jp)}</div>` : ''}
                   <div class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">${id}</div>
                 </div>
@@ -1834,12 +1834,12 @@
             const id = typeof m === 'object' ? m.id : (m.split ? m.split(':').slice(1).join(':') : m);
 
             return `
-              <div class="p-4 rounded-2xl bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/60 space-y-2 shadow-sm flex flex-col justify-between">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F]/90 border border-[#1F1F1F]/60 space-y-2 shadow-sm flex flex-col justify-between">
                 <div class="space-y-1.5">
-                  <h5 class="text-xs font-black text-sky-400 leading-[2.4]">${window.renderFuriganaSSW(faktor)}</h5>
+                  <h5 class="text-xs font-black text-[#EDEDED] leading-[2.4]">${window.renderFuriganaSSW(faktor)}</h5>
                   ${jp ? `<p class="text-[11px] font-bold text-slate-800 dark:text-slate-200 leading-[2.4]">${window.renderFuriganaSSW(jp)}</p>` : ''}
                 </div>
-                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed pt-1.5 border-t border-slate-100 dark:border-slate-700/50">${id}</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed pt-1.5 border-t border-slate-100 border-[#1F1F1F]/50">${id}</p>
               </div>
             `;
           }).join('')}
@@ -1855,8 +1855,8 @@
       html += `
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2">
           ${sub.poin_kunci.map(pk => `
-            <div class="p-3 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs text-slate-300 flex items-start gap-2 shadow-sm">
-              <span class="text-sky-400 font-bold">•</span>
+            <div class="p-3 rounded-xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-xs text-slate-300 flex items-start gap-2 shadow-sm">
+              <span class="text-[#8A8A8A] font-normal">•</span>
               <span class="leading-[2.4]">${window.renderFuriganaSSW(pk)}</span>
             </div>
           `).join('')}
@@ -1884,25 +1884,25 @@
 
     return `
       <div class="w-full max-w-4xl mx-auto px-1 pb-16 space-y-6 animate-in fade-in duration-200">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 gap-2">
-          <button onclick="window.bukaMenuSSW('hub')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 gap-2">
+          <button onclick="window.bukaMenuSSW('hub')" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
             ${ICONS.arrowLeft} <span>Kembali</span>
           </button>
-          <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
+          <span class="px-3 py-1 rounded-full bg-[#1F1F1F] border border-[#1F1F1F] text-[#EDEDED] text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
             Kurikulum OTAFF 5.0
           </span>
         </div>
 
         <div class="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
           ${babList.map(b => `
-            <button onclick="window.stateSSW.materi.babAktif = ${b.bab}; window.renderSSW();" class="px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${b.bab === babAktifNum ? 'bg-sky-500 border-sky-500 text-white shadow-sm' : 'bg-slate-50 dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-400 hover:text-slate-200'}">
+            <button onclick="window.stateSSW.materi.babAktif = ${b.bab}; window.renderSSW();" class="px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition border ${b.bab === babAktifNum ? 'bg-white border-white text-black font-mono font-medium shadow-sm' : 'bg-[#0F0F0F] border-[#1F1F1F] text-slate-400 hover:text-slate-200'}">
               Bab ${b.bab}
             </button>
           `).join('')}
         </div>
 
-        <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2.5">
-          <div class="flex items-center gap-2 text-xs font-bold text-sky-400 flex-wrap">
+        <div class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-2.5">
+          <div class="flex items-center gap-2 text-xs font-bold text-[#EDEDED] flex-wrap">
             <span>BAB ${babData.bab}</span>
             ${jpTitle ? `<span>•</span><span class="leading-[2.4]">${window.renderFuriganaSSW(jpTitle)}</span>` : ''}
           </div>
@@ -1912,9 +1912,9 @@
 
         <div class="space-y-4">
           ${(babData.sub_bab || []).map(sub => `
-            <div class="p-5 sm:p-6 rounded-3xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800/90 space-y-3.5">
+            <div class="p-5 sm:p-6 rounded-3xl bg-[#0F0F0F]/90 border border-[#1F1F1F] space-y-3.5">
               <div class="flex items-start gap-2.5">
-                <span class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20 font-mono text-xs font-bold text-sky-400 shrink-0 mt-0.5">${sub.id_sub}</span>
+                <span class="px-2 py-0.5 rounded bg-[#1F1F1F] border border-[#1F1F1F] font-mono text-xs font-bold text-white shrink-0 mt-0.5">${sub.id_sub}</span>
                 <h4 class="text-sm sm:text-base font-black text-slate-900 dark:text-white leading-[2.6]">${window.renderFuriganaSSW(sub.judul_sub)}</h4>
               </div>
               ${renderSubBabContent(sub)}
@@ -1929,11 +1929,11 @@
     function viewRumus() {
     return `
       <div class="w-full max-w-4xl mx-auto px-1 pb-16 space-y-6 animate-in fade-in duration-200">
-        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3 gap-2">
-          <button onclick="window.bukaMenuSSW('hub')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-500 hover:text-white text-slate-700 dark:text-slate-200 font-bold transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
+        <div class="flex items-center justify-between border-b border-[#1F1F1F] pb-3 gap-2">
+          <button onclick="window.bukaMenuSSW('hub')" class="px-3 py-1.5 rounded-xl bg-[#1F1F1F] hover:bg-white hover:text-black text-[#EDEDED] font-mono font-medium transition flex items-center gap-1.5 text-xs shadow-sm shrink-0 whitespace-nowrap">
             ${ICONS.arrowLeft} <span>Kembali</span>
           </button>
-          <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
+          <span class="px-3 py-1 rounded-full bg-[#1F1F1F] border border-[#1F1F1F] text-[#EDEDED] text-xs font-bold tracking-wide shrink-0 whitespace-nowrap">
             Kalkulator Produksi
           </span>
         </div>
@@ -1943,9 +1943,9 @@
           <p class="text-xs text-slate-400">Praktekkan rumus hitungan pabrik dengan istilah resmi berfurigana standar ujian OTAFF.</p>
         </div>
 
-        <div class="p-4 sm:p-5 rounded-2xl bg-sky-500/10 border border-sky-500/20 space-y-2 text-left shadow-sm">
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] space-y-2 text-left shadow-sm">
           <div class="flex items-center gap-2">
-            <span class="w-6 h-6 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center shrink-0">${ICONS.lightbulb}</span>
+            <span class="w-6 h-6 rounded-lg bg-[#1F1F1F] text-[#EDEDED] flex items-center justify-center shrink-0">${ICONS.lightbulb}</span>
             <h4 class="text-xs sm:text-sm font-black text-slate-900 dark:text-white">Panduan Pemula: Cara Mudah Paham Hitungan Pabrik</h4>
           </div>
           <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -1954,32 +1954,32 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4 flex flex-col justify-between shadow-sm">
+          <div class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-4 flex flex-col justify-between shadow-sm">
             <div class="space-y-4">
               <div>
-                <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-wider">Rumus 01</span>
+                <span class="text-[10px] font-mono font-bold text-[#EDEDED] uppercase tracking-wider">Rumus 01</span>
                 <h4 class="text-sm font-black text-slate-900 dark:text-white mt-1 leading-[2.6]">
                   ${window.renderFuriganaSSW("塩素[えんそ]希釈[きしゃく]計算[けいさん]（次亜塩素酸[じあえんそさん]ナトリウム）")}
                 </h4>
                 <p class="text-xs text-slate-400 mt-0.5">Menghitung takaran cairan klorin untuk membuat air disinfektan pencuci sayur atau peralatan.</p>
               </div>
 
-              <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 text-xs space-y-3">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs space-y-3">
                 <div>
-                  <span class="text-[10px] font-bold text-sky-400 uppercase tracking-wider block mb-1">Rumus Resmi OTAFF (Bahasa Jepang):</span>
+                  <span class="text-[10px] font-bold text-[#EDEDED] uppercase tracking-wider block mb-1">Rumus Resmi OTAFF (Bahasa Jepang):</span>
                   <div class="font-bold text-slate-800 dark:text-slate-200 leading-[2.6] text-[11px] sm:text-xs">
                     ${window.renderFuriganaSSW("必要[ひつよう]薬剤量[やくざいりょう](mL) = (目標[もくひょう]容量[ようりょう](L) × 目標[もくひょう]濃度[のうど](ppm)) ÷ (原液[げんえき]濃度[のうど](%) × 10)")}
                   </div>
                 </div>
 
-                <div class="pt-2.5 border-t border-sky-500/20">
-                  <span class="text-[10px] font-bold text-sky-400/90 uppercase tracking-wider block mb-0.5">Rumus Bahasa Indonesia (Arti Awam):</span>
+                <div class="pt-2.5 border-t border-[#1F1F1F]">
+                  <span class="text-[10px] font-bold text-[#EDEDED]/90 uppercase tracking-wider block mb-0.5">Rumus Bahasa Indonesia (Arti Awam):</span>
                   <div class="font-bold text-slate-700 dark:text-slate-200 text-[11px] sm:text-xs leading-relaxed">
                     Takaran Klorin (mL) = (Volume Target Air (L) × Target Kadar (ppm)) ÷ (Kadar Stok Klorin (%) × 10)
                   </div>
                 </div>
 
-                <div class="pt-2 border-t border-sky-500/15 space-y-1">
+                <div class="pt-2 border-t border-[#1F1F1F] space-y-1">
                   <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Arti Istilah Rumus:</span>
                   <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
                     <div>• <b class="text-slate-900 dark:text-white">必要薬剤量</b> : Jumlah cairan klorin yang harus dituangkan (satuan mL)</div>
@@ -1991,8 +1991,8 @@
                 </div>
               </div>
 
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs space-y-1.5">
-                <div class="flex items-center gap-1.5 font-bold text-sky-400 text-[11px]">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-xs space-y-1.5">
+                <div class="flex items-center gap-1.5 font-bold text-[#EDEDED] text-[11px]">
                   ${ICONS.clipboard} <span>Contoh Kasus Nyata di Ujian:</span>
                 </div>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[11px]">
@@ -2009,57 +2009,57 @@
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("目標[もくひょう]容量[ようりょう]")} (Volume Target - Liter):
                   </label>
-                  <input type="number" id="calc-vol" value="100" oninput="window.hitungKlorin()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-vol" value="100" oninput="window.hitungKlorin()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
                 <div>
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("目標[もくひょう]濃度[のうど]")} (Target Konsentrasi - ppm):
                   </label>
-                  <input type="number" id="calc-ppm" value="200" oninput="window.hitungKlorin()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-ppm" value="200" oninput="window.hitungKlorin()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
                 <div>
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("原液[げんえき]濃度[のうど]")} (Konsentrasi Stok Klorin - %):
                   </label>
-                  <input type="number" id="calc-stok" value="6" oninput="window.hitungKlorin()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-stok" value="6" oninput="window.hitungKlorin()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 text-center space-y-0.5 mt-2">
-              <span class="text-[11px] font-bold text-sky-400 block leading-[2.2]">
+            <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center space-y-0.5 mt-2">
+              <span class="text-[11px] font-bold text-[#EDEDED] block leading-[2.2]">
                 ${window.renderFuriganaSSW("必要[ひつよう]薬剤量[やくざいりょう]")} (Takaran Klorin Dituang):
               </span>
-              <span id="calc-res-klorin" class="text-2xl font-black text-sky-400">333.3 mL</span>
+              <span id="calc-res-klorin" class="text-2xl font-black text-[#EDEDED]">333.3 mL</span>
             </div>
           </div>
 
-          <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4 flex flex-col justify-between shadow-sm">
+          <div class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-4 flex flex-col justify-between shadow-sm">
             <div class="space-y-4">
               <div>
-                <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-wider">Rumus 02</span>
+                <span class="text-[10px] font-mono font-bold text-[#EDEDED] uppercase tracking-wider">Rumus 02</span>
                 <h4 class="text-sm font-black text-slate-900 dark:text-white mt-1 leading-[2.6]">
                   ${window.renderFuriganaSSW("歩留[ぶど]まり計算[けいさん] (Yield Rate)")}
                 </h4>
                 <p class="text-xs text-slate-400 mt-0.5">Persentase daging/produk bersih yang bisa dijual setelah dipisahkan dari tulang, kulit, atau kotoran.</p>
               </div>
 
-              <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 text-xs space-y-3">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs space-y-3">
                 <div>
-                  <span class="text-[10px] font-bold text-sky-400 uppercase tracking-wider block mb-1">Rumus Resmi OTAFF (Bahasa Jepang):</span>
+                  <span class="text-[10px] font-bold text-[#EDEDED] uppercase tracking-wider block mb-1">Rumus Resmi OTAFF (Bahasa Jepang):</span>
                   <div class="font-bold text-slate-800 dark:text-slate-200 leading-[2.6] text-[11px] sm:text-xs">
                     ${window.renderFuriganaSSW("歩留[ぶど]まり(%) = (製品[せいひん]重量[じゅうりょう] ÷ 原料[げんりょう]重量[じゅうりょう]) × 100")}
                   </div>
                 </div>
 
-                <div class="pt-2.5 border-t border-sky-500/20">
-                  <span class="text-[10px] font-bold text-sky-400/90 uppercase tracking-wider block mb-0.5">Rumus Bahasa Indonesia (Arti Awam):</span>
+                <div class="pt-2.5 border-t border-[#1F1F1F]">
+                  <span class="text-[10px] font-bold text-[#EDEDED]/90 uppercase tracking-wider block mb-0.5">Rumus Bahasa Indonesia (Arti Awam):</span>
                   <div class="font-bold text-slate-700 dark:text-slate-200 text-[11px] sm:text-xs leading-relaxed">
                     Yield / Rendemen (%) = (Berat Produk Jadi (kg/g) ÷ Berat Bahan Baku Mentah (kg/g)) × 100%
                   </div>
                 </div>
 
-                <div class="pt-2 border-t border-sky-500/15 space-y-1">
+                <div class="pt-2 border-t border-[#1F1F1F] space-y-1">
                   <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Arti Istilah Rumus:</span>
                   <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
                     <div>• <b class="text-slate-900 dark:text-white">歩留まり</b> : Tingkat rendemen / efisiensi hasil panen bersih (satuan %)</div>
@@ -2069,8 +2069,8 @@
                 </div>
               </div>
 
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs space-y-1.5">
-                <div class="flex items-center gap-1.5 font-bold text-sky-400 text-[11px]">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-xs space-y-1.5">
+                <div class="flex items-center gap-1.5 font-bold text-[#EDEDED] text-[11px]">
                   ${ICONS.clipboard} <span>Contoh Kasus Nyata di Ujian:</span>
                 </div>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[11px]">
@@ -2087,26 +2087,26 @@
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("製品[せいひん]重量[じゅうりょう]")} (Bobot Bersih Jadi - kg):
                   </label>
-                  <input type="number" id="calc-jadi" value="85" oninput="window.hitungYield()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-jadi" value="85" oninput="window.hitungYield()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
                 <div>
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("原料[げんりょう]重量[じゅうりょう]")} (Bobot Bahan Mentah - kg):
                   </label>
-                  <input type="number" id="calc-mentah" value="100" oninput="window.hitungYield()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-mentah" value="100" oninput="window.hitungYield()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 text-center space-y-0.5 mt-2">
-              <span class="text-[11px] font-bold text-sky-400 block leading-[2.2]">
+            <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center space-y-0.5 mt-2">
+              <span class="text-[11px] font-bold text-[#EDEDED] block leading-[2.2]">
                 ${window.renderFuriganaSSW("歩留[ぶど]まり")} (Persentase Efisiensi Bahan):
               </span>
-              <span id="calc-res-yield" class="text-2xl font-black text-sky-400">85.0%</span>
+              <span id="calc-res-yield" class="text-2xl font-black text-[#EDEDED]">85.0%</span>
             </div>
           </div>
 
-          <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4 flex flex-col justify-between shadow-sm">
+          <div class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-4 flex flex-col justify-between shadow-sm">
             <div class="space-y-4">
               <div>
                 <span class="text-[10px] font-mono font-bold text-rose-400 uppercase tracking-wider">Rumus 03</span>
@@ -2141,7 +2141,7 @@
                 </div>
               </div>
 
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs space-y-1.5">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-xs space-y-1.5">
                 <div class="flex items-center gap-1.5 font-bold text-rose-400 text-[11px]">
                   ${ICONS.clipboardRose} <span>Contoh Kasus Nyata di Ujian:</span>
                 </div>
@@ -2159,13 +2159,13 @@
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("不良品数[ふりょうひんすう]")} (Jumlah Produk Cacat - pcs):
                   </label>
-                  <input type="number" id="calc-cacat" value="15" oninput="window.hitungDefect()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-cacat" value="15" oninput="window.hitungDefect()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
                 <div>
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("総生産数[そうせいさんすう]")} (Total Seluruh Produksi - pcs):
                   </label>
-                  <input type="number" id="calc-total-prod" value="1000" oninput="window.hitungDefect()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-total-prod" value="1000" oninput="window.hitungDefect()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
               </div>
             </div>
@@ -2178,32 +2178,32 @@
             </div>
           </div>
 
-          <div class="p-6 rounded-3xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4 flex flex-col justify-between shadow-sm">
+          <div class="p-6 rounded-3xl bg-[#0F0F0F] border border-[#1F1F1F] space-y-4 flex flex-col justify-between shadow-sm">
             <div class="space-y-4">
               <div>
-                <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-wider">Rumus 04</span>
+                <span class="text-[10px] font-mono font-bold text-[#EDEDED] uppercase tracking-wider">Rumus 04</span>
                 <h4 class="text-sm font-black text-slate-900 dark:text-white mt-1 leading-[2.6]">
                   ${window.renderFuriganaSSW("所要時間[しょようじかん]計算[けいさん] (Estimasi Jam Operasi)")}
                 </h4>
                 <p class="text-xs text-slate-400 mt-0.5">Menghitung berapa jam mesin lini harus beroperasi untuk menyelesaikan target pesanan harian.</p>
               </div>
 
-              <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 text-xs space-y-3">
+              <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs space-y-3">
                 <div>
-                  <span class="text-[10px] font-bold text-sky-400 uppercase tracking-wider block mb-1">Rumus Resmi OTAFF (Bahasa Jepang):</span>
+                  <span class="text-[10px] font-bold text-[#EDEDED] uppercase tracking-wider block mb-1">Rumus Resmi OTAFF (Bahasa Jepang):</span>
                   <div class="font-bold text-slate-800 dark:text-slate-200 leading-[2.6] text-[11px] sm:text-xs">
                     ${window.renderFuriganaSSW("所要時間[しょようじかん](時間[じかん]) = 目標生産量[もくひょうせいさんりょう] ÷ 時間当[じかんあ]たり能力[のうりょく]")}
                   </div>
                 </div>
 
-                <div class="pt-2.5 border-t border-sky-500/20">
-                  <span class="text-[10px] font-bold text-sky-400/90 uppercase tracking-wider block mb-0.5">Rumus Bahasa Indonesia (Arti Awam):</span>
+                <div class="pt-2.5 border-t border-[#1F1F1F]">
+                  <span class="text-[10px] font-bold text-[#EDEDED]/90 uppercase tracking-wider block mb-0.5">Rumus Bahasa Indonesia (Arti Awam):</span>
                   <div class="font-bold text-slate-700 dark:text-slate-200 text-[11px] sm:text-xs leading-relaxed">
                     Waktu Operasi (Jam) = Target Jumlah Pesanan ÷ Kecepatan Produksi Mesin Per Jam
                   </div>
                 </div>
 
-                <div class="pt-2 border-t border-sky-500/15 space-y-1">
+                <div class="pt-2 border-t border-[#1F1F1F] space-y-1">
                   <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Arti Istilah Rumus:</span>
                   <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
                     <div>• <b class="text-slate-900 dark:text-white">所要時間</b> : Total durasi jam yang dibutuhkan mesin untuk beroperasi (satuan Jam)</div>
@@ -2213,8 +2213,8 @@
                 </div>
               </div>
 
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 text-xs space-y-1.5">
-                <div class="flex items-center gap-1.5 font-bold text-sky-400 text-[11px]">
+              <div class="p-3 rounded-2xl bg-[#1F1F1F]/80 border border-[#1F1F1F]/60 text-xs space-y-1.5">
+                <div class="flex items-center gap-1.5 font-bold text-[#EDEDED] text-[11px]">
                   ${ICONS.clipboard} <span>Contoh Kasus Nyata di Ujian:</span>
                 </div>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[11px]">
@@ -2231,22 +2231,22 @@
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("目標生産量[もくひょうせいさんりょう]")} (Target Pesanan - pcs):
                   </label>
-                  <input type="number" id="calc-target-pcs" value="5000" oninput="window.hitungKapasitas()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-target-pcs" value="5000" oninput="window.hitungKapasitas()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
                 <div>
                   <label class="text-[11px] font-bold text-slate-400 block mb-1 leading-[2.2]">
                     ${window.renderFuriganaSSW("時間当[じかんあ]たり能力[のうりょく]")} (Kecepatan Mesin - pcs/jam):
                   </label>
-                  <input type="number" id="calc-kapasitas-jam" value="800" oninput="window.hitungKapasitas()" class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white">
+                  <input type="number" id="calc-kapasitas-jam" value="800" oninput="window.hitungKapasitas()" class="w-full px-3.5 py-2 rounded-xl bg-[#1F1F1F] border border-[#1F1F1F] text-xs font-bold text-slate-900 dark:text-white">
                 </div>
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/20 text-center space-y-0.5 mt-2">
-              <span class="text-[11px] font-bold text-sky-400 block leading-[2.2]">
+            <div class="p-4 rounded-2xl bg-[#1F1F1F] border border-[#1F1F1F] text-center space-y-0.5 mt-2">
+              <span class="text-[11px] font-bold text-[#EDEDED] block leading-[2.2]">
                 ${window.renderFuriganaSSW("所要時間[しょようじかん]")} (Total Waktu Operasi):
               </span>
-              <span id="calc-res-kapasitas" class="text-2xl font-black text-sky-400">6.25 Jam</span>
+              <span id="calc-res-kapasitas" class="text-2xl font-black text-[#EDEDED]">6.25 Jam</span>
             </div>
           </div>
         </div>
